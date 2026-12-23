@@ -1,1133 +1,1069 @@
-<!DOCTYPE HTML>
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-  <meta charset="utf-8">
-  
-  <title>Xin Jin's（金鑫）Homepage</title>
-  <meta name="author" content="Xin Jin">
-  
-  
-  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Xin Jin's Homepage | 金鑫个人主页</title>
+<style>
+:root{--nav-bg:#1b1b1b;--nav-active:#000;--ink:#1a1a1a;--muted:#777;--line:#e6e6e6;--link:#1a6bc4;--link-hover:#0d4f99;--red:#d32121;--maxw:1120px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+.pub-item:target{background:#fffbe8;box-shadow:0 0 0 8px #fffbe8;transition:background .4s}
+body{margin:0;padding-top:52px;background:#fff;color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"PingFang SC","Microsoft YaHei",sans-serif;font-size:14px;line-height:1.65;text-align:justify;-webkit-font-smoothing:antialiased}
+.navbar{position:fixed;top:0;left:0;right:0;height:52px;background:var(--nav-bg);z-index:1000;box-shadow:0 1px 3px rgba(0,0,0,.18)}
+.navbar .inner{max-width:var(--maxw);margin:0 auto;height:100%;display:flex;align-items:center;gap:2px;padding:0 20px;overflow-x:auto}
+.navbar a{color:#f5f5f5;text-decoration:none;font-size:13px;font-weight:600;padding:16px 13px;white-space:nowrap;opacity:.85}
+.navbar a:hover{opacity:1;background:rgba(255,255,255,.08)}
+.navbar a.active{background:var(--nav-active);opacity:1}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px 80px}
+h1,h2,h3{font-weight:700;letter-spacing:-.01em}
+h1{font-size:34px;margin:0 0 2px}
+h2{font-size:27px;margin:0 0 12px}
+h3{font-size:17px;margin:16px 0 8px}
+p{margin:0 0 11px}
+a{color:var(--link);text-decoration:none}
+a:hover{color:var(--link-hover);text-decoration:underline}
+section{border-top:1px solid var(--line);padding:28px 0 4px;margin-top:6px}
+.hero{padding:42px 0 22px;border-top:none}
+.hero .name{font-size:38px;font-weight:800;display:flex;align-items:baseline;gap:16px;flex-wrap:wrap}
+.hero .cn-name{font-size:24px;font-weight:600;color:#444}
+.hero .title{font-size:20px;font-weight:400;color:var(--muted)}
+.about{display:grid;grid-template-columns:265px 1fr;gap:44px;padding:24px 0 8px;border-top:1px solid var(--line)}
+.portrait{display:block;width:100%;max-width:235px;height:auto;border:1px solid #eee;margin-bottom:16px}
+.side .affil{font-size:13px;line-height:1.6;margin-bottom:12px;text-align:left}
+.side .affil a{font-weight:600}
+.side .side-links{font-size:12.5px;line-height:1.7;margin-top:10px;text-align:left}
+.side .side-links p{margin:0 0 6px}
+.qr-box{margin-top:16px;font-size:11.5px;color:var(--muted);line-height:1.4}
+.qr-box img{display:block;width:110px;height:auto;border:1px solid #f0f0f0;margin-bottom:5px}
+.main-col .bio p{margin-bottom:11px}
+.main-col ul{margin:6px 0 12px;padding-left:22px}
+.main-col li{margin:3px 0}
+.red{color:var(--red);font-weight:700}
+.sec-body ul,.sec-body ol:not(.pub-list){margin:6px 0;padding-left:24px}
+.sec-body li{margin:7px 0}
+.sec-body li p{display:inline;margin:0}
+/* publications */
+.filter{display:flex;align-items:center;gap:10px;margin:0 0 12px;flex-wrap:wrap}
+.filter input{padding:6px 10px;border:1px solid #d6d6d6;border-radius:3px;font-size:13px;width:250px}
+.filter .hint{color:var(--muted);font-size:12px}
+.pub-list{list-style:none;padding-left:0!important;margin:0}
+.pub-item{display:flex;gap:18px;align-items:flex-start;padding:14px 0;border-bottom:1px solid #f2f2f2}
+.pub-item:last-child{border-bottom:none}
+.pub-thumb{flex:0 0 120px;width:120px}
+.pub-thumb img{width:120px;height:auto;max-height:90px;object-fit:contain;border:1px solid #f0f0f0;background:#fafafa}
+.pub-meta{flex:1;min-width:0}
+.pub-title{font-weight:700;font-size:14.5px;line-height:1.45;margin:0 0 4px}
+.pub-title p{margin:0;display:inline}
+.pub-authors,.pub-venue,.pub-extras,.pub-links{font-size:13px;margin:0 0 2px}
+.pub-authors p,.pub-venue p,.pub-extras p,.pub-links p{margin:0;display:inline}
+.pub-venue{color:#444;font-style:italic}
+.pub-extras{color:#666;font-size:12.5px}
+.pub-links{font-size:12.5px;margin-top:4px}
+.pub-links a{margin-right:6px}
+.pub-links img{display:none}
+.pub-links ul,.pub-title ul,.pub-authors ul,.pub-venue ul,.pub-extras ul{list-style:none;padding:0;margin:0;display:inline}
+.pub-links li,.pub-title li,.pub-authors li,.pub-venue li,.pub-extras li{display:inline;margin:0}
+.survey-list{list-style:none;padding-left:0!important;margin:0}
+.survey-list li{padding:12px 0;border-bottom:1px solid #f2f2f2}
+.survey-list li:last-child{border-bottom:none}
+.survey-list .s-title{font-weight:700;font-size:14.5px;line-height:1.5;margin:0 0 3px}
+.survey-list .s-meta{font-size:13px;color:#444;line-height:1.65}
+.survey-list .s-links{font-size:12.5px;margin-top:5px}
+.survey-list .s-links a{margin-right:10px}
+details.bio-en{margin-top:14px;border-top:1px dashed var(--line);padding-top:10px}
+details.bio-en summary{cursor:pointer;color:var(--link);font-weight:600;font-size:13px;user-select:none}
+details.bio-en[open] summary{margin-bottom:8px}
+details.bio-en p{font-size:13px;line-height:1.6;margin:0 0 8px}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:18px 0;color:var(--muted);font-size:12px;text-align:center}
+@media(max-width:860px){
+  .about{grid-template-columns:1fr;gap:20px}
+  .side{display:grid;grid-template-columns:150px 1fr;gap:16px;align-items:start}
+  .portrait{max-width:150px;margin-bottom:0}
+  .side .side-links{grid-column:1/-1}
+  .hero .name{font-size:30px}
+  h2{font-size:23px}
+}
+@media(max-width:560px){
+  .wrap{padding:0 16px 60px}
+  .side{grid-template-columns:1fr}
+  .pub-thumb{display:none}
+}
 
-  
-  <meta property="og:site_name" content="Xin Jin's（金鑫）Homepage"/>
+/* Lightbox for figure zoom */
+.pub-thumb img, .hero-media a.image-link{cursor:zoom-in}
+.lb-overlay{position:fixed;inset:0;z-index:99999;background:rgba(12,15,20,.92);display:none;align-items:center;justify-content:center;flex-direction:column;padding:56px 24px 44px;box-sizing:border-box}
+.lb-overlay.open{display:flex}
+.lb-overlay.zoomed{display:block;overflow:auto;text-align:center}
+.lb-overlay img{max-width:95vw;max-height:82vh;width:auto;height:auto;object-fit:contain;border-radius:6px;box-shadow:0 20px 60px rgba(0,0,0,.55);cursor:zoom-in;display:block;margin:0 auto;background:#fff}
+.lb-overlay.zoomed img{max-width:none;max-height:none;cursor:zoom-out;margin:0 auto}
+.lb-close{position:fixed;top:16px;right:26px;color:#fff;font-size:38px;line-height:1;background:none;border:0;cursor:pointer;font-family:inherit;opacity:.85;z-index:100000}
+.lb-close:hover{opacity:1}
+.lb-hint{color:#c7ccd4;font-size:12.5px;margin-top:14px;text-align:center;letter-spacing:.02em}
 
-  
-    <meta property="og:image" content="undefined"/>
-  
-
-  <link href="/favicon.png" rel="icon">
-  <link rel="alternate" href="/atom.xml" title="Xin Jin's（金鑫）Homepage" type="application/atom+xml">
-  <link rel="stylesheet" href="/css/style.css" media="screen" type="text/css">
-  <!--[if lt IE 9]><script src="//html5shiv.googlecode.com/svn/trunk/html5.js"></script><![endif]-->
-  
+/* ---- bilingual toggle ---- */
+html:not(.lang-zh) .zh{display:none!important}
+html.lang-zh .en{display:none!important}
+.lang-toggle{margin-left:auto;flex:0 0 auto;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.1);color:#f5f5f5;font-size:12px;font-weight:700;padding:5px 11px;border-radius:99px;cursor:pointer;letter-spacing:.02em;white-space:nowrap}
+.lang-toggle:hover{background:rgba(255,255,255,.22)}
+</style>
 </head>
-
-
 <body>
-  <header id="header" class="inner"><div class="alignleft">
-  <h1><a href="/">Xin Jin's（金鑫）Homepage</a></h1>
-  <h2><a href="/"></a></h2>
-</div>
-<nav id="main-nav" class="alignright">
-  <ul>
-    
-      <li><a href="/">Home</a></li>
-    
-      <li><a href="/2013/10/14/bio/">Bio</a></li>
-    
-      <li><a href="/archives">Archives</a></li>
-    
-  </ul>
-  <div class="clearfix"></div>
-</nav>
-<div class="clearfix"></div></header>
-  <div id="content" class="inner">
-    <div id="main-col" class="alignleft"><div id="wrapper">
-  <article class="post">
-  
-  <div class="post-content">
-    <header>
-      
-        <div class="icon"></div>
-        <time datetime="2022-09-02T00:00:00.000Z"><a href="/2022/09/02/bio/">Sep 2 2022</a></time>
-      
-      
-  
-    <h1 class="title"><a href="/2022/09/02/bio/">Biography of Xin Jin</a></h1>
-  
-
-    </header>
-    <div class="entry">
-      
-        <h1>Xin Jin (金  鑫) </h1>
-<p><strong>Ph.D., Associate Professor</strong><br>        <img src=".\downloads\pics\jinxin_with_WeChat.jpg", width='400'></p>
-<p>金鑫，博士，副教授，研究方向为计算美学、计算机视觉、人工智能安全，北京电子科技学院可视计算与安全实验室（victory-lab）主任，北京通用人工智能研究院（BIGAI）访问学者，中国计算机学会高级会员。</p>
-<p><strong>教育经历</strong>：2013年毕业于北京航空航天大学，虚拟现实技术与系统国家重点实验室，师从赵沁平院士，获得工学博士学位；2009-2010年，中国莲花山计算机视觉和信息科学研究院访问学生，合作导师：前UCLA教授，现国家战略科学家，北京大学智能学院、北京大学人工智能研究院、清华大学通用人工智能研究院（筹）、北京通用人工智能研究院（BIGAI）院长朱松纯；2018-2019年，清华大学信息科学技术学院院长、中国人工智能学会理事长戴琼海院士团队访问学者，合作导师：刘烨斌副教授。</p>
-<p><strong>科学研究</strong>：在计算机视觉、图像处理、人工智能、多媒体技术等领域的重要学术期刊与会议（ IEEE Trans-IP、IEEE Trans-MM、ACM Trans-MCCAP、ACM Trans-ITS, ACM Trans-IT、AAAI、ACM MM、CVPR、IJCAI、ECCV、ICME等）发表论文60余篇，获国家发明专利授权25项、计算机软件著作权64项、国际学术会议ROSENET2018/19最佳论文奖、ISAIR2017最佳学生论文奖等；主持或参与国家级科研项目9项，省部级及其他科研项目20余项。2019年到2022年在华为中央媒体技术院、西安电子科技大学、中国传媒大学、对外经贸大学、阿里巴巴集团、VALSE2022、CCIG2022、CNCC2020、PRCV2019做主题为视觉美学度量的学术报告。2016年、2019年先后在央广新媒体、中央电视广播总台做“虚拟现实与增强现实前沿”的学术报告。</p>
-<p><strong>科研任职</strong>：担任国家自然科学基金函评专家、人工智能顶会AAAI、IJCAI程序委员会委员、多媒体顶会ACM MM 2021 Session Chair；AAAI、CVPR、ICCV、IEEE VR、ISMAR、NIPS、IJCAI、ECCV等顶级会议、IEEE Trans-IP、IEEE Trans-MM、IEEE Trans-ITS、ACM Trans-MCCAP、PR等近20项SCI期刊审稿人；担任国际人工智能机器人协会（ISAIR）常务委员、中国图象图形学学会视觉大数据专委会常务委员、中国电子学会虚拟现实分会副秘书长、中国计算机学会计算机视觉专委会执行委员兼专委简报领域主编、中国自动化学会模式识别与机器智能专委会委员兼简报领域主编、中国人工智能学会模式识别专委会委员、中国电影美术学会虚拟空间专委会委员、全国信标委图形图像分委会计算机视觉工作组委员，参与了全国信标委国家标准《信息技术 计算机视觉 术语》的制定。</p>
-<p><strong>成果应用</strong>：其核心技术已经或正在应用于某头部手机厂商手机智能拍摄、某部委跨平台扫描图像处理、某部委档案图像智能处理、国家档案局照片档案智能着色与修复、证件照人像图像优化处理、数字娱乐智能换脸换妆换光、儿童绘画智能教育系统、泌尿系统肿瘤医学影像智能分析、皮肤病疗效AI测评、医院药房交付药物视频智能确认、中电科视频大数据盲处理、双信道3D图形验证码系统、中石化石油勘探电镜扫描图像智能分析等。</p>
-<p><strong><a href="http://www.victory-lab.net" target="_blank">victory-lab</a></strong> (My Research Group : VIsual CompuTing and infORmation securitY)<br><strong><a href="https://mp.weixin.qq.com/s/i2NPodZhIskjItLROAlM0A" target="_blank">victory-lab WeChat（实验室微信公众号）</a></strong>:<br><strong><a href="https://mp.weixin.qq.com/s/tOrcdx612Lp8GBLGtLmPhQ" target="_blank">Faculty（人员）</a></strong> <strong><a href="https://mp.weixin.qq.com/s/95OLGVD3hzRT5C421tg-9A" target="_blank">Graduate（研究生）</a></strong> <strong><a href="https://mp.weixin.qq.com/s/oIthk9fyve7MhITUA7aGGw" target="_blank">Publications（论文）</a></strong> <strong><a href="https://mp.weixin.qq.com/s/ky4rZ8Sc6yGLvNg8w1M9QQ" target="_blank">Talks（报告）</a></strong><br><img src=".\downloads\pics\WeChat.jpg", width='200'><br>Department of Cyber Security<br><a href="http://www.besti.edu.cn/" target="_blank">Beijing Electronic Science and Technology Institute(<strong>Besti</strong>)</a></p>
-<p><strong><a href="http://scholar.google.com/citations?user=UGPgvcUAAAA" target="_blank">My Google Scholar Citation Profile</a></strong><br><strong><a href="http://arxiv.org/a/jin_x_4" target="_blank">My ArXiv Homepage</a></strong><br><strong><a href="http://orcid.org/0000-0003-3873-1653" target="_blank">My ORCiD:0000-0003-3873-1653</a></strong><br><strong><a href="https://www.researchgate.net/profile/Xin_Jin26" target="_blank">My Researchgate Profile</a></strong><br><strong><a href="http://www.linkedin.com/pub/xin-jin/55/955/102" target="_blank">My Linkedin Public Profile</a></strong></p>
-<p><strong>Looking for collaboration with researchers from all over the world.</strong></p>
-<h2>Contact</h2>
-<p>jinxinbesti (at) foxmail.com, jinxin (at) besti.edu.cn<br>Office: (+86) 010 83635114<br>Room 413 Teaching Building, NO.7, Fufeng Rd. Fengtai District, Beijing, China, 100070</p>
-<p><strong>weixin(wechat) / <a href="http://weibo.com/jindatou" target="_blank">weibo</a>(sina) / facebook / twitter</strong>: jinxinbh<br><strong>QQ</strong>: jinxinbh@qq.com, <strong>GTalk</strong>: jindatou@gmail.com, <strong>Skype</strong>: jinxin.lhi</p>
-<h2>News</h2>
-<ul>
-<li><p>[6 Jul. 2022] One paper entitled “Pseudo-labelling and Meta Reweighting Learning for Image Aesthetic Quality Assessment.” has been accpeted by  IEEE Transactions on Intelligent Transportation Systems (<strong>TITS</strong>), which is a top journal on Intelligent Transportaion.</p>
-</li>
-<li><p>[29 Jun. 2022] One paper entitled “Attribute Controllable Beautiful Caucasian Face Generation by Aesthetics Driven Reinforcement Learning” has been accepted by the Technical Demos and Videos Program Track of <strong><a href="https://2022.acmmm.org/" target="_blank">ACM Multimedia (MM2022)</a></strong>, which is a <strong>CCF-A</strong> conference.</p>
-</li>
-<li><p>[29 Jun. 2022] One paper entitled “Reproducibility Companion Paper: Focusing on Persons: Colorizing Old Images Learning from Modern Historical Movies” has been accepted by the Reproducibility Track of <strong><a href="https://2022.acmmm.org/" target="_blank">ACM Multimedia (MM2022)</a></strong>, which is a <strong>CCF-A</strong> conference.</p>
-</li>
-<li><p>[31 May 2022] One paper entitled “Aesthetic Attribute Assessment of Images Numerically on Mixed Multi-attribute Datasets.” has been accpeted by  ACM Transactions on Multimedia Computing Communications and Applications (<strong>TOMM</strong>), which is a top journal on Multimedia.</p>
-</li>
-<li><p>[2 May 2022] One paper entitled “A Deep Drift-Diffusion Model for Image Aesthetic Score Distribution Prediction” has been accepted by IEEE Workshop on Artificial Intelligence for Art Creation (<a href="https://aiart2022.github.io/" target="_blank"><strong>AIART</strong></a>) of IEEE International Conference on Multimedia and Expo Workshop (<a href="https://2022.ieeeicme.org/" target="_blank"><strong>ICME</strong></a>), which is a <strong>CCF-B</strong> conference.</p>
-</li>
-</ul>
-<h2>Education</h2>
-<ul>
-<li><strong>Ph.D.</strong>, Sep. 2006~Jun. 2013<ul>
-<li>Computer Application Technology</li>
-<li>Supervised by<br> -<strong>Prof. <a href="http://www.informatik.uni-trier.de/~ley/pers/hd/z/Zhao:Qinping" target="_blank">Qinping Zhao</a></strong> (Academician of the Chinese Academy of engineering)<br> -<strong>Prof. <a href="http://arts.buaa.edu.cn/staff/chen/index.htm" target="_blank">Xiaowu Chen</a></strong><br> -<strong>Prof. <a href="http://www.stat.ucla.edu/~sczhu/" target="_blank">Song-Chun Zhu</a></strong> (UCLA, Top Scientist in Computer Vision)</li>
-<li><a href="http://arts.buaa.edu.cn/index.htm" target="_blank">Augmented Reality Technology &amp; Systems group (ARTS)</a></li>
-<li><a href="http://vrlab.buaa.edu.cn/" target="_blank">State Key Laboratory of Virtual Reality Technology and Systems (SKVRLAB)</a></li>
-<li><a href="http://scse.buaa.edu.cn" target="_blank">School of Computer Science and Engineering (SCSE)</a></li>
-<li><a href="http://www.buaa.edu.cn" target="_blank">Beihang University (BUAA)</a></li>
-</ul>
-</li>
-</ul>
-<ul>
-<li><strong>B.E.</strong>, Sep. 2002~Jun. 2006<ul>
-<li>Department of Computer Science and Technology (CS)</li>
-<li><a href="http://cist.buct.edu.cn/" target="_blank">College of Information Science &amp; Technology (CIST)</a></li>
-<li><a href="http://www.buct.edu.cn/" target="_blank">Beijing University of Chemical Technology (BUCT)</a></li>
-</ul>
-</li>
-</ul>
-<h2>Research Interests</h2>
-<ul>
-<li><p><strong>Visual Computing</strong></p>
-<ul>
-<li>Computer Vision, Augmented Reality, Scene Understanding</li>
-<li>Computational Photography, Computational Aesthetics and Visual Arts</li>
-<li>Illumination Estimation, Evaluation, Transfer and Synthesis</li>
-</ul>
-</li>
-<li><p><strong>Visual Media Security</strong></p>
-<ul>
-<li>Visual Media Encryption</li>
-<li>Privacy Preserving/Private/Blind Computer Vision</li>
-<li>Visual CAPTCHAs</li>
-</ul>
-</li>
-</ul>
-<h2>Ph.D Thesis</h2>
-<p>Perceiving and Representing Artistic Illumination of Face Images (in Chinese). Xin Jin, Beihang University, June, 2013. <strong><a href=".\downloads\papers\000-PhD\PhDThesis-XinJin-HD.pdf">[Pdf-HD]</a></strong>(58.3MB) <strong><a href=".\downloads\papers\000-PhD\PhDThesis-XinJin-LR.pdf">[Pdf-LR]</a></strong>(3.67MB)</p>
-<h2>Selected Publications</h2>
-<ol>
-<li><p><strong><a href="https://arxiv.org/abs/2208.04517" target="_blank">Attribute Controllable Beautiful Caucasian Face Generation by Aesthetics Driven Reinforcement Learning</a></strong> <font color="red"> [new] </font color></p>
-<ul>
-<li><strong>Xin Jin</strong>, Shu Zhao, Le Zhang*, Xin Zhao, Qiang Deng, Chaoen Xiao</li>
-<li>ACM International Conference on Multimedia (<strong>ACM MM</strong>), Lisbon, Portugal. 10-14 October, 2022</li>
-<li>Technical Demos and Videos Program Track</li>
-<li><strong>CCF-A</strong>, Top Conference on Multimedia</li>
-<li><strong><a href=".\downloads\papers\036-MM2022\BeautifulFace.pdf">[pdf]</a></strong>(2.11MB) <strong><a href="https://arxiv.org/abs/2208.04517" target="_blank">[arXiv]</a></strong>(2208.04517) <strong><a href=".\downloads\papers\036-MM2022\BeautifulFace.mp4">[mp4]</a></strong>(96MB)<br><img src=".\downloads\pics\MM2022.jpg", width='700'> </li>
-</ul>
-</li>
-<li><p><strong><a href="https://dl.acm.org/doi/10.1145/3474085.3481544" target="_blank">Focusing on Persons: Colorizing Old Images Learning from Modern Historical Movies</a></strong></p>
-<ul>
-<li><strong>Xin Jin</strong>, Zhonglan Li, Ke Liu, Dongqing Zou*, Xiaodong Li, Xingfan Zhu, Ziyin Zhou, Qilong Sun, Qingyu Liu</li>
-<li>ACM International Conference on Multimedia (<strong>ACM MM</strong>), Chengdu, China, 20-24 Oct. 2021.</li>
-<li>Industrial Track</li>
-<li><strong>CCF-A</strong>, Top Conference on Multimedia</li>
-<li><strong><a href=".\downloads\papers\035-MM2021b\HistoryNet.pdf">[pdf]</a></strong>(2.11MB) <strong><a href="https://arxiv.org/abs/2108.06515" target="_blank">[arXiv]</a></strong>(2108.06515)<br><img src=".\downloads\pics\MM2021b.jpg", width='700'> </li>
-</ul>
-</li>
-<li><p><strong><a href="https://dl.acm.org/doi/10.1145/3474085.3478557" target="_blank">Aesthetic Evaluation and Guidance for Mobile Photography</a></strong> </p>
-<ul>
-<li>Hao Lou, Heng Huang, Chaoen Xiao, <strong>Xin Jin* </strong> (Corresponding Author)</li>
-<li>ACM International Conference on Multimedia (<strong>ACM MM</strong>), Chengdu, China, 20-24 Oct. 2021.</li>
-<li>Technical Demos and Videos Program Track</li>
-<li><strong>CCF-A</strong>, Top Conference on Multimedia</li>
-<li><strong><a href=".\downloads\papers\034-MM2021a\AestheticDashboard.pdf">[pdf]</a></strong>(5.94MB)  <strong><a href=".\downloads\papers\034-MM2021a\AestheticDashboard.mp4">[mp4]</a></strong>(80.09MB)<br><img src=".\downloads\pics\MM2021a.jpg", width='700'></li>
-</ul>
-</li>
-<li><p><strong><a href="https://ieeexplore.ieee.org/document/8936378" target="_blank">Deep Multimodality Learning for UAV Video Aesthetic Quality Assessment</a></strong></p>
-<ul>
-<li>Qi Kuang, <strong>Xin Jin</strong>, Qinping Zhao and Bin Zhou</li>
-<li>IEEE Transactions on Multimedia (<strong>TMM</strong>), Vol. 22, No. 10, pp. 2623-2634, Oct. 2020.</li>
-<li>Top Journal on Multimedia, SCI</li>
-<li><strong><a href=".\downloads\papers\032-TMM2020\tmm-FINALVERSION5-kq.pdf">[pdf]</a></strong>(7.81MB) <strong><a href="https://github.com/BestiVictory/AVAQ" target="_blank">[Data]</a></strong></li>
-</ul>
-<p><img src=".\downloads\pics\TMM2020.jpg", width='700'> </p>
-</li>
-<li><p><strong><a href="https://ieeexplore.ieee.org/document/9162094" target="_blank">Confused Modulo Projection based Somewhat Homomorphic Encryption - Cryptosystem, Library and Applications on Secure Smart Cities</a></strong></p>
-<ul>
-<li><strong>Xin Jin</strong>, Hongyu Zhang, Xiaodong Li*, et al.</li>
-<li>IEEE Internet of Things Journal (<strong>IOTJ</strong>), Published Online: 7 Aug. 2020</li>
-<li>Top Journal on Internet of Things, SCI</li>
-<li><strong><a href=".\downloads\papers\033-IOTJ2020\IOTJ2020-final.pdf">[pdf]</a></strong>(2.91MB)</li>
-</ul>
-</li>
-<li><p><strong><a href="https://ojs.aaai.org//index.php/AAAI/article/view/6715" target="_blank">Look One and More: Distilling Hybrid Order Relational Knowledge for Cross-Resolution Image Recognition</a></strong></p>
-<ul>
-<li>Shiming Ge, Kangkai Zhang, Haolin Liu, Yingying Hua, Shengwei Zhao, <strong>Xin Jin</strong> * (Corresponding Author), Hao Wen</li>
-<li>AAAI Conference on Artificial Intelligence (<strong>AAAI</strong>), New York, USA, 7-12 Feb. 2020.</li>
-<li><strong>CCF-A</strong>, Top Conference on Artificial Intelligence<br><strong><a href="https://imsg.ac.cn/pdfs/2020-AAAI-Distilling%20Hybrid%20Order%20Relational%20Knowledge%20for%20Cross-Resolution%20Image%20Recognition.pdf" target="_blank">[pdf]</a></strong>(1.72MB)</li>
-</ul>
-</li>
-<li><p><strong><a href="https://arxiv.org/abs/1907.04983" target="_blank">Aesthetic Attributes Assessment of Images</a></strong></p>
-<ul>
-<li><strong>Xin Jin</strong>, Le Wu, Geng Zhao, Xiaodong Li, Xiaokun Zhang, Shiming Ge, Dongqing Zou, Bin Zhou and Xinghui Zhou.</li>
-<li>ACM International Conference on Multimedia (<strong>ACM MM</strong>), Nice, France, 21-25 Oct. 2019.</li>
-<li><strong>CCF-A</strong>, Top Conference on Multimedia</li>
-<li><strong><a href=".\downloads\papers\031-MM2019\MM2019-HighRes.pdf">[pdf-HD]</a></strong>(31.1MB) <strong><a href=".\downloads\papers\031-MM2019\MM2019-LowRes.pdf">[pdf-LR]</a></strong>(1.11MB) <strong><a href="https://arxiv.org/abs/1907.04983" target="_blank">[arXiv]</a></strong>(1907.04983) <strong><a href="https://github.com/BestiVictory/DPC-Captions" target="_blank">[Data]</a></strong> <strong><a href="https://github.com/BestiVictory/AMAN" target="_blank">[Code]</a></strong></li>
-</ul>
-<p><img src=".\downloads\pics\MM2019.jpg", width='700'> </p>
-</li>
-<li><p><strong><a href="https://dl.acm.org/doi/10.1145/3343031.3351012" target="_blank">Defending Against Adversarial Examples via Soft Decision Trees Embedding</a></strong></p>
-<ul>
-<li>Yingying Hua, Shiming Ge, Xindi Gao, <strong>Xin Jin</strong> and Dan Zeng.</li>
-<li>ACM International Conference on Multimedia (<strong>ACM MM</strong>), Nice, France, 21-25 Oct. 2019.</li>
-<li><strong>CCF-A</strong>, Top Conference on Multimedia<br><strong><a href="https://imsg.ac.cn/pdfs/2019-MM-Defending%20Against%20Adversarial%20Examples%20via%20Soft%20Decision%20Trees%20Embedding.pdf" target="_blank">[pdf]</a></strong>(2.47MB)</li>
-</ul>
-</li>
-<li><p><strong><a href="https://arxiv.org/abs/1708.07089" target="_blank">Predicting Aesthetic Score Distribution through Cumulative Jensen-Shannon Divergence</a></strong></p>
-<ul>
-<li><strong>Xin Jin</strong>, Le Wu, Xiaodong Li, Siyu Chen, Siwei Peng, Jingying Chi, Shiming Ge, Chenggen Song, Geng Zhao</li>
-<li>AAAI Conference on Artificial Intelligence (<strong>AAAI</strong>), New Orleans, Louisiana, USA. 2-7 Feb. pp.77-84, 2018.</li>
-<li><strong>CCF-A</strong>, Top Conference on Artificial Intelligence</li>
-<li><strong><a href=".\downloads\papers\028-AAAI2018\ScoreDestribution.pdf">[pdf]</a></strong>(0.987MB) <strong><a href="https://arxiv.org/abs/1708.07089" target="_blank">[arXiv]</a></strong>(1708.07089) <strong><a href="https://www.aaai.org/ocs/index.php/AAAI/AAAI18/paper/view/16074" target="_blank">[Official Online]</a></strong> <strong><a href=".\downloads\bibtex\AAAI2018.bib">[Bibtex]</a></strong> <strong><a href="https://github.com/BestiVictory/CJS-CNN" target="_blank">[Code]</a></strong><br><img src=".\downloads\pics\AAAI2018.jpg", width='700'> </li>
-</ul>
-</li>
-<li><p><strong><a href="https://www.victory-lab.net/?p=614" target="_blank">Learning Templates for Artistic Portrait Lighting Analysis</a></strong></p>
-<ul>
-<li>Xiaowu Chen, <strong>Xin Jin</strong>, Hongyu Wu, Qinping Zhao</li>
-<li>IEEE Transactions on Image Processing (<strong>TIP</strong>), Vol. 24, No. 2, pp. 608-618, Feb. 2015</li>
-<li><strong>CCF-A</strong>, Top Journal on Image Processing, SCI</li>
-<li><strong><a href=".\downloads\papers\010-TIP2014b\artlighting-TIP2014.pdf">[pdf]</a></strong>(8.9MB) <strong><a href=".\downloads\papers\010-TIP2014b\CCBR-YF-2015.mp4">[mp4]</a></strong>(3.06MB) <strong><a href="https://www.victory-lab.net/?p=614" target="_blank">[Project]</a></strong> <strong><a href=".\downloads\bibtex\TIP2015.bib">[Bibtex]</a></strong><br><img src=".\downloads\pics\ECCV2010.jpg", width='700'></li>
-</ul>
-</li>
-<li><p><strong><a href="https://www.victory-lab.net/?p=649" target="_blank">Geodesic Propagation for Semantic Labeling</a></strong></p>
-<ul>
-<li>Qing Li, Xiaowu Chen, Yafei Song, <strong>Xin Jin</strong>, and Qinping Zhao</li>
-<li>IEEE Transactions on Image Processing (<strong>TIP</strong>), Vol. 23, No.11, pp. 4812-4825, Nov. 2014</li>
-<li><strong>CCF-A</strong>, Top Journal on Image Processing, SCI</li>
-<li><strong><a href=".\downloads\papers\010-TIP2014a\Geodesic-Propagation-for-Semantic-Labeling.pdf">[pdf]</a></strong>(4.7MB) <strong><a href="https://www.victory-lab.net/?p=649" target="_blank">[Project]</a></strong> <strong><a href=".\downloads\bibtex\TIP2014.bib">[Bibtex]</a></strong><br><img src=".\downloads\pics\ECCV2012.jpg", width='700'></li>
-</ul>
-</li>
-<li><p><strong><a href="https://www.victory-lab.net/?p=580" target="_blank">Face Illumination Manipulation using a Single Reference Image by Adaptive Layer Decomposition</a></strong>  </p>
-<ul>
-<li>Xiaowu Chen *, Hongyu Wu, <strong>Xin Jin</strong> * (Corresponding Author) and Qinping Zhao</li>
-<li>IEEE Transactions on Image Processing (<strong>TIP</strong>), Vol. 2, No. 11, pp. 4249 - 4259, Nov. 2013</li>
-<li><strong>CCF-A</strong>, Top Journal on Image Processing, SCI</li>
-<li><strong><a href=".\downloads\papers\008-TIP2013\Ill.Man.-TIP2013-Final.pdf">[pdf]</a></strong>(38.7MB) <strong><a href=".\downloads\papers\008-TIP2013\VALSE2015.mp4">[mp4]</a></strong>(20.3M) <strong><a href="https://www.victory-lab.net/?p=580" target="_blank">[Project]</a></strong> <strong><a href=".\downloads\bibtex\TIP2013.bib">[Bibtex]</a></strong><br><img src=".\downloads\pics\CVPR2011.jpg", width='700'></li>
-</ul>
-</li>
-<li><p><strong><a href="https://www.victory-lab.net/?p=580" target="_blank">Face Illumination Transfer through Edge-preserving Filters</a></strong> </p>
-<ul>
-<li>Xiaowu Chen, Mengmeng Chen, <strong>Xin Jin</strong> * (Corresponding Author) and Qinping Zhao</li>
-<li>Computer Vision and Pattern Recognition (<strong>CVPR</strong>), Colorado Springs, June 20-25, pp.281-287, 2011</li>
-<li><strong>CCF-A</strong>, Top Conference on Computer Vision and Pattern Recognition</li>
-<li><strong><a href=".\downloads\papers\003-CVPR2011\CVPR2011-CameryReady.pdf">[pdf]</a></strong>(5.03MB) <strong><a href=".\downloads\papers\003-CVPR2011\0680-supp.avi">[avi]</a></strong>(3.46MB) <strong><a href="https://www.victory-lab.net/?p=580" target="_blank">[Project]</a></strong> <strong><a href=".\downloads\bibtex\CVPR2011.bib">[Bibtex]</a></strong></li>
-</ul>
-</li>
-<li><p><strong><a href="https://www.victory-lab.net/?p=631" target="_blank">Artistic Illumination Transfer for Portraits</a></strong> </p>
-<ul>
-<li>Xiaowu Chen, <strong>Xin Jin</strong> * (Corresponding Author), Qinping Zhao * and Hongyu Wu</li>
-<li>Eurographics Symposium on Rendering (<strong>EGSR</strong>). Paris, France, June 27-29, 2012</li>
-<li>Computer Graphics Forum (<strong>CGF</strong>), Vol. 31, NO. 4, pp.1425-1434, 2012</li>
-<li><strong>CCF-B</strong>, SCIE</li>
-<li><strong><a href=".\downloads\papers\006-EGSR2012\EGSR2012-CameraReady.pdf">[pdf]</a></strong>(43.3MB) <strong><a href=".\downloads\papers\006-EGSR2012\demo.avi">avi</a></strong>(30.8MB) <strong><a href=".\downloads\papers\006-EGSR2012\paper1013_multimedia_attachments.pdf">[att.]</a></strong>(6MB) <strong><a href=".\downloads\papers\006-EGSR2012\yalebresults.zip">zip</a></strong>(0.8MB) <strong><a href="https://www.victory-lab.net/?p=631" target="_blank">[Project]</a></strong>  <strong><a href=".\downloads\bibtex\CGF2012.bib">[Bibtex]</a></strong><br><img src=".\downloads\pics\EGSR2012.jpg", width='700'></li>
-</ul>
-</li>
-<li><p><strong><a href="https://www.victory-lab.net/?p=649" target="_blank">Supervised Geodesic Propagation for Semantic Label Transfer</a></strong></p>
-<ul>
-<li>Xiaowu Chen, Qing Li, Yafei Song, <strong>Xin Jin</strong> and Qinping Zhao</li>
-<li>European Conference on Computer Vision (<strong>ECCV</strong>), Firenze, Italy, October 7-13, pp.553-565 2012.</li>
-<li><strong>CCF-B</strong></li>
-<li><strong><a href=".\downloads\papers\007-ECCV2012\ECCV2012_paper759_camera_ready.pdf">[pdf]</a></strong>(0.8MB) <strong><a href=".\downloads\papers\007-ECCV2012\ECCV2012.mp4">[mp4]</a></strong>(10.5M) <strong><a href="https://www.victory-lab.net/?p=649" target="_blank">[Project]</a></strong> <strong><a href=".\downloads\bibtex\ECCV2012.bib">[Bibtex]</a></strong></li>
-</ul>
-</li>
-<li><p><strong><a href="https://www.victory-lab.net/?p=614" target="_blank">Learning Artistic Lighting Template from Portrait Photographs</a></strong></p>
-<ul>
-<li><strong>Xin Jin</strong>, Mingtian Zhao, Xiaowu Chen, Qinping Zhao, and Song-Chun Zhu</li>
-<li>European Conference on Computer Vision (<strong>ECCV</strong>), Heraklion, Crete, Greece, September 5-11, pp.101-114, 2010</li>
-<li><strong>CCF-B</strong></li>
-<li><strong><a href=".\downloads\papers\002-ECCV2010\lighting-ECCV2010.pdf">[pdf]</a></strong>(1.66MB) <strong><a href="https://www.victory-lab.net/?p=614" target="_blank">[Project]</a></strong> <strong><a href=".\downloads\bibtex\ECCV2010.bib">[Bibtex]</a></strong></li>
-</ul>
-</li>
-<li><p><strong><a href="https://www.victory-lab.net/?p=753" target="_blank">Efficient Privacy Preserving Viola-Jones Type Object Detection via Random Base Image Representation</a></strong> </p>
-<ul>
-<li>Xin Jin, Peng Yuan, Xiaodong Li, Chenggen Song, Shiming Ge, Geng Zhao, Yingya Chen.</li>
-<li>IEEE International Conference on Multimedia and Expo (<strong>ICME</strong>), Hong Kong, China, 10-14 July, 2017</li>
-<li><strong>CCF-B</strong></li>
-<li><strong><a href=".\downloads\papers\023-ICME2017\ICME2017-CR.pdf">[pdf]</a></strong>(0.7MB) <strong><a href="https://arxiv.org/abs/1702.08318" target="_blank">[arXiv]</a></strong>(1702.08318) <strong><a href="https://www.victory-lab.net/?p=753" target="_blank">[Project]</a></strong> <strong><a href=".\downloads\bibtex\ICME2017.bib">[Bibtex]</a></strong><br><img src=".\downloads\pics\ICME2017.jpg", width='700'></li>
-</ul>
-</li>
-<li><p><strong><a href="https://www.victory-lab.net/?p=784" target="_blank">3D Textured Model Encryption via 3D Lu Chaotic Mapping</a></strong> </p>
-<ul>
-<li>Xin Jin, Shuyun Zhu, Chaoen Xiao, Hongbo Sun, Xiaodong Li, Geng Zhao, Shiming Ge</li>
-<li>Science China Information Sciences (<strong>SCIS</strong>), Vol. 60, No. 12, pp.122107:1-9, December 2017. </li>
-<li><strong>CCF-B</strong>, SCIE</li>
-<li><strong><a href=".\downloads\papers\026-SCIS2017\SCIS2017-Online.pdf">[pdf]</a></strong>(3.17MB) <strong><a href="http://engine.scichina.com/publisher/scp/journal/SCIS/doi/10.1007/s11432-017-9266-1" target="_blank">[Published Online]</a></strong> <strong><a href=".\downloads\papers\026-SCIS2017\3DModelsSCIS2017.zip">[Data]</a></strong>  <strong><a href="https://www.victory-lab.net/?p=784" target="_blank">[Project]</a></strong>  <strong><a href=".\downloads\bibtex\SCIS2017.bib">[Bibtex]</a></strong><br><img src=".\downloads\pics\SCIS2018.jpg", width='700'></li>
-</ul>
-</li>
-<li><p><strong><a href="https://www.victory-lab.net/?p=706" target="_blank">Single Reference Image based Scene Relighting via Material Guided Filtering</a></strong> </p>
-<ul>
-<li>Xin Jin, Yannan Li, Ningning Liu, Xiaodong Li,Xianggang Jiang, Chaoen Xiao, Shiming Ge</li>
-<li>Optics and Laser Technology (<strong>JOLT</strong>), Vol. 110, pp.7-12, February 2019.</li>
-<li><strong>JCR-2</strong></li>
-<li><strong><a href="https://www.victory-lab.net/?p=706" target="_blank">[Project]</a></strong> <strong><a href="http://www.sciencedirect.com/science/article/pii/S0030399217311088" target="_blank">Published Online</a></strong> <strong><a href=".\downloads\bibtex\JOLT2017.bib">[Bibtex]</a></strong><br><img src=".\downloads\pics\ISAIR2017.png", width='700'></li>
-</ul>
-</li>
-<li><p><strong><a href="https://www.victory-lab.net/?p=706" target="_blank">Scene Relighting using a Single Reference Image through Material Constrained Layer Decomposition</a></strong> </p>
-<ul>
-<li>Xin Jin, Yannan Li, Ningning Liu, Xiaodong Li, Quan Zhou, Yulu Tian, Shiming Ge</li>
-<li>The 2nd International Symposium on Artificial Intelligence and Robotics (<strong>ISAIR</strong>), Kitakyushu, Japan, November 25-26, 2017</li>
-<li><strong><a href="https://shinoceanland.com/conference/isair2017/" target="_blank">Best Student Paper Award!</a></strong></li>
-<li><strong><a href=".\downloads\papers\024-ISAIR2017\ISAIR2017-HD.pdf">[pdf-HD]</a></strong>(37MB) <strong><a href=".\downloads\papers\024-ISAIR2017\ISAIR2017-LR.pdf">[pdf-LR]</a></strong>(1.16MB) <strong><a href=".\downloads\papers\024-ISAIR2017\Image-Relighting.mp4">[mp4]</a></strong>(6.63MB) <strong><a href="https://www.victory-lab.net/?p=706" target="_blank">[Project]</a></strong> <strong><a href=".\downloads\bibtex\ISAIR2017.bib">[Bibtex]</a></strong></li>
-</ul>
-</li>
-<li><p><strong><a href="https://www.victory-lab.net/?p=631" target="_blank">Lighting Virtual Objects in a Single Image via Coarse Scene Understanding</a></strong></p>
-<ul>
-<li>Xiaowu Chen, <strong>Xin Jin</strong> * (Corresponding Author) and Ke Wang</li>
-<li>Science China Information Sciences (<strong>SCIS</strong>). Vol. 57, NO. 9, pp.1-14, 2014</li>
-<li><strong>CCF-B</strong>, SCIE</li>
-<li><strong><a href=".\downloads\papers\009-SCSI2013\SCIS-2012-0136.R5.pdf">[pdf]</a></strong>(13.2MB) <strong><a href="https://www.victory-lab.net/?p=631" target="_blank">[Project]</a></strong> <strong><a href=".\downloads\bibtex\SCIS2014.bib">[Bibtex]</a></strong><br><img src=".\downloads\pics\CADCG2011.jpg", width='700'></li>
-</ul>
-</li>
-<li><p><strong><a href="https://www.victory-lab.net/?p=631" target="_blank">Single Image based Illumination Estimation for Lighting Virtual Object in Real Scene</a></strong></p>
-<ul>
-<li>Xiaowu Chen, Ke Wang and <strong>Xin Jin</strong> * (Corresponding Author)</li>
-<li>International CAD/Graphics Conference. Jinan, China, September 15-17, pp.450-455, 2011</li>
-<li><strong><a href=".\downloads\papers\005-CADGraphics2011\CadGraphics2011-CameraReady-91.pdf">[pdf]</a></strong>(4.34MB) <strong><a href=".\downloads\papers\005-CADGraphics2011\cadcg-lighting-demo.avi">[avi]</a></strong>(15.5MB) <strong><a href="https://www.victory-lab.net/?p=631" target="_blank">[Project]</a></strong> <strong><a href=".\downloads\bibtex\CADCG2011.bib">[Bibtex]</a></strong></li>
-</ul>
-</li>
-<li><p><strong><a href=".\downloads\papers\030-PRCV2018\PRCV2018.pdf">Predicting Aesthetic Radar Map using a Hierarchical Multi-task Network</a></strong> </p>
-<ul>
-<li>Xin Jin, Le Wu, Xinghui Zhou, Geng Zhao, Xiaokun Zhang, Xiaodong Li and Shiming Ge</li>
-<li>The 1st Chinese Conference on Pattern Recognition and Computer Vision (<strong>PRCV</strong>), Guangzhou, China, 23-26, November, pp. 41-50, 2018.</li>
-<li><strong><a href=".\downloads\papers\030-PRCV2018\PRCV2018.pdf">[pdf]</a></strong>(1.5MB) <strong><a href=".\downloads\bibtex\PRCV2018.bib">[Bibtex]</a></strong><br><img src=".\downloads\pics\PRCV2018.png", width='700'></li>
-</ul>
-</li>
-<li><p><strong><a href="https://www.victory-lab.net/?p=242" target="_blank">ILGNet: Inception Modules with Connected Local and Global Features for Efficient Image Aesthetic Quality Classification using Domain Adaptation</a></strong>  </p>
-<ul>
-<li>Xin Jin, Le Wu, Xiaodong Li, Xiaokun Zhang, Jingying Chi, Siwei Peng, Shiming Ge, Geng Zhao, Shuying Li</li>
-<li>IET Computer Vision (<strong>IET-CVI</strong>). Vol. 13, No. 2, pp. 206-212, March 2019.</li>
-<li><strong>CCF-C</strong></li>
-<li><strong><a href=".\downloads\papers\029-IETCVI2018\IETCVI2018.pdf">[pdf]</a></strong>(4.39MB)  <strong><a href="https://arxiv.org/abs/1610.02256" target="_blank">[arXiv]</a></strong>(1610.02256-v3) <strong><a href="https://www.victory-lab.net/?p=242" target="_blank">[Project]</a></strong> <strong><a href="https://github.com/BestiVictory/ILGnet" target="_blank">[Code]</a></strong> Conference short version: WCSP2016<br><img src=".\downloads\pics\WCSP2016.jpg", width='700'><br><img src=".\downloads\pics\IETCVI2018.jpg", width='700'></li>
-</ul>
-</li>
-<li><p><strong><a href="https://www.victory-lab.net/?p=242" target="_blank">Deep Image Aesthetics Classification using Inception Modules and Fine-tuning Connected Layer</a></strong> </p>
-<ul>
-<li>Xin Jin, Jingying Chi, Siwei Peng, Yulu Tian, Chaochen Ye and Xiaodong Li</li>
-<li>The 8th International Conference on Wireless Communications and Signal Processing (<strong>WCSP</strong>), Yangzhou, China, 13-15 October, 2016</li>
-<li><strong><a href=".\downloads\papers\019-WCSP2016a\ILGNet-Final.pdf">[pdf]</a></strong>(5.94MB) <strong><a href=".\downloads\papers\019-WCSP2016a\WCSP2016-ILGNet-presentation.pdf">[oral presentation]</a></strong>(19.1MB) <strong><a href="https://arxiv.org/abs/1610.02256" target="_blank">arXiv</a></strong>(1610.02256) <strong><a href="https://www.victory-lab.net/?p=242" target="_blank">[Project]</a></strong> <strong><a href="https://github.com/BestiVictory/ILGnet" target="_blank">[Code]</a></strong> <strong><a href=".\downloads\bibtex\WCSP2016-Aes.bib">[Bibtex]</a></strong></li>
-</ul>
-</li>
-<li><p><strong><a href="https://www.victory-lab.net/?p=249" target="_blank">Object Image Relighting through Patch Match Warping and Color Transfer</a></strong> </p>
-<ul>
-<li>Xin Jin, Yulu Tian, Chaochen Ye, Jingying Chi, Xiaodong Li*, Geng Zhao</li>
-<li>The 16th International Conference on Virtual Reality and Visualization (<strong>ICVRV</strong>), Hangzhou, China, 23-25 September, pp.235-241, 2016</li>
-<li><strong><a href=".\downloads\papers\022-ICVRV2016\ICVRV2016-Final.pdf">[pdf]</a></strong>(1.47MB) <strong><a href=".\downloads\papers\022-ICVRV2016\ICVRV2016-paper95-talk.pdf">[oral presentation]</a></strong>(4.45MB) <strong><a href="https://www.victory-lab.net/?p=687" target="_blank">[Project]</a></strong> <strong><a href=".\downloads\bibtex\ICVRV2016.bib">[Bibtex]</a></strong><br><img src=".\downloads\pics\ICVRV2016.jpg", width='700'> </li>
-</ul>
-</li>
-<li><p><strong><a href="https://www.victory-lab.net/?p=713" target="_blank">Color Image Encryption in Non-RGB Color Spaces</a></strong> </p>
-<ul>
-<li>Xin Jin, Sui Yin, Ningning Liu, Xiaodong Li, Geng Zhao, Shiming Ge</li>
-<li>Multimedia Tools and Applications (<strong>MTAP</strong>), Vol. 77, No. 12, pp 15851-15873, June 2018.</li>
-<li><strong>CCF-C</strong>, SCIE</li>
-<li><strong><a href=".\downloads\papers\027-MTA2017\MTA2017.pdf">[pdf]</a></strong>(20.4MB) <strong><a href=".\downloads\bibtex\MTAP2018.bib">[Bibtex]</a></strong><br><img src=".\downloads\pics\MTA2017.jpg", width='700'></li>
-</ul>
-</li>
-<li><p><strong><a href="https://www.victory-lab.net/?p=713" target="_blank">Color Image Encryption in YCbCr Space</a></strong> </p>
-<ul>
-<li>Xin Jin, Sui Yin, Xiaodong Li, Geng Zhao, Zhaohui Tian, Nan Sun, Shuyun Zhu</li>
-<li>The 8th International Conference on Wireless Communications and Signal Processing (<strong>WCSP</strong>), Yangzhou, China, 13-15 October, 2016</li>
-<li><strong><a href=".\downloads\papers\021-WCSP2016c\WCSP2016-YCbCrEnc.pdf">[pdf]</a></strong>(1.83MB) <strong><a href=".\downloads\papers\021-WCSP2016c\WCSP2016-YCbCrEnc-presentation.pdf">[oral presentation]</a></strong>(2.28MB) <strong><a href="https://www.victory-lab.net/?p=713" target="_blank">[Project]</a></strong> <strong><a href=".\downloads\bibtex\WCSP2016-YCbCr.bib">[Bibtex]</a></strong></li>
-</ul>
-</li>
-<li><p><strong><a href="https://www.victory-lab.net/?p=713" target="_blank">Color Image Encryption in CIE L*a*b* Space</a></strong></p>
-<ul>
-<li>Xin Jin, Yingya Chen, Shiming Ge, et al.</li>
-<li>The 6th International Conference on Applications and Techniques for Information Security (<strong>ATIS</strong>), Beijing, China, 4-6 November, pp.74-84, 2015</li>
-<li><strong><a href=".\downloads\papers\017-ATIS2015\ATIS2015-Paper.pdf">[pdf]</a></strong>(6.62MB) <strong><a href=".\downloads\papers\017-ATIS2015\ATIS2015-Presentation.pdf">[oral presentation]</a></strong>(15.2MB) <strong><a href="https://www.victory-lab.net/?p=713" target="_blank">[Project]</a></strong> <strong><a href=".\downloads\bibtex\ATIS2015.bib">[Bibtex]</a></strong><br><img src=".\downloads\pics\ATIS2015.jpg", width='700'></li>
-</ul>
-</li>
-<li><p><strong><a href="https://www.victory-lab.net/?p=545" target="_blank">Chaos-Based Image Encryption Scheme Combining DNA Coding and Entropy</a></strong></p>
-<ul>
-<li>Ping Zhen, Geng Zhao, Lequan Min and <strong>Xin Jin</strong> * (Corresponding Author)</li>
-<li>Multimedia Tools and Applications (<strong>MTAP</strong>), Vol. 75, No. 11, pp.6303-6319, June 2016</li>
-<li><strong>CCF-C</strong>, SCIE</li>
-<li><strong><a href=".\downloads\papers\013-MTA2015\EntropyImageEncryption-MTA15.pdf">[pdf]</a></strong>(2.06MB) <strong><a href="https://www.victory-lab.net/?p=545" target="_blank">[Project]</a></strong> <strong><a href=".\downloads\bibtex\MTAP2016.bib">[Bibtex]</a></strong><br><img src=".\downloads\pics\MTA2015.jpg", width='700'></li>
-</ul>
-</li>
-<li><p><strong><a href="https://www.victory-lab.net/?p=720" target="_blank">3D Point Cloud Encryption through Chaotic Mapping</a></strong> </p>
-<ul>
-<li>Xin Jin, Zhaoxing Wu, Chenggen Song, Chunwei Zhang, Xiaodong Li*</li>
-<li>The Pacific-Rim Conference on Multimedia (<strong>PCM</strong>), Xi&#39;an China, 15-16 September, 2016</li>
-<li><strong>CCF-C</strong></li>
-<li><strong><a href=".\downloads\papers\018-PCM2016\PCM2016-Final.pdf">[pdf]</a></strong>(1.47MB) <strong><a href=".\downloads\papers\018-PCM2016\PCM2016-poster.pdf">[poster]</a></strong>(1.21MB) <strong><a href="https://www.victory-lab.net/?p=720" target="_blank">[Project]</a></strong> <strong><a href=".\downloads\bibtex\PCM2016.bib">[Bibtex]</a></strong><br><img src=".\downloads\pics\PCM2016.jpg", width='700'></li>
-</ul>
-</li>
-<li><p><strong><a href="https://www.victory-lab.net/?p=737" target="_blank">PPViBe: Privacy Preserving Background Extractor via Secret Sharing in Multiple Cloud Servers</a></strong> </p>
-<ul>
-<li>Xin Jin, Yaming Wu, Xiaodong Li, Yuzhen Li, Geng Zhao, Kui Guo</li>
-<li>The 8th International Conference on Wireless Communications and Signal Processing (<strong>WCSP</strong>), Yangzhou, China, 13-15 October, 2016</li>
-<li><strong><a href=".\downloads\papers\020-WCSP2016b\PPViBe-WCSP2016.pdf">[pdf]</a></strong>(1.24MB) <strong><a href=".\downloads\papers\020-WCSP2016b\WCSP2016-PPViBe-presentation.pdf">[oral presentation]</a></strong>(2.58MB) <strong><a href="https://www.victory-lab.net/?p=737" target="_blank">[Project]</a></strong> <strong><a href=".\downloads\bibtex\WCSP2016-PPViBe.bib">[Bibtex]</a></strong></li>
-</ul>
-</li>
-<li><p><strong><a href="https://www.victory-lab.net/?p=743" target="_blank">Private Video Foreground Extraction through Chaotic Mapping based Encryption in the Cloud</a></strong></p>
-<ul>
-<li>Xin Jin, Kui Guo, Chenggen Song, Xiaodong Li, Geng Zhao, et al.</li>
-<li>The 22nd International Conference On Multimedia Modelling (<strong>MMM</strong>), 4-6 January, 2016 In Miami, USA</li>
-<li><strong>CCF-C</strong></li>
-<li><strong><a href=".\downloads\papers\015-MMM2016\MMM2016-Final.pdf">[pdf]</a></strong>(4.14MB) <strong><a href=".\downloads\papers\015-MMM2016\Poster-MMM2016-Final.pdf">[poster]</a></strong>(5.37MB) <strong><a href="https://www.internetsociety.org/sites/default/files/private-video-foreground-extraction-through-chaotic-mapping-based-encryption-cloud.pdf" target="_blank">[NDSS2016 Poster]</a></strong> <strong><a href="https://www.victory-lab.net/?p=743" target="_blank">[Project]</a></strong> <strong><a href=".\downloads\bibtex\MMM2016.bib">[Bibtex]</a></strong><br><img src=".\downloads\pics\MMM16.jpg", width='700'></li>
-</ul>
-</li>
-<li><p><strong><a href="https://www.victory-lab.net/?p=749" target="_blank">Privacy Preserving Face Identification in the Cloud through Sparse Representation</a></strong></p>
-<ul>
-<li>Xin Jin, Yan Liu, Xiaodong Li, Geng Zhao, et al.</li>
-<li>The 10th Chinese Conference on Biometric Recognition (<strong>CCBR</strong>), Tianjin, China, 13-15 November, pp.160-167, 2015</li>
-<li><strong><a href=".\downloads\papers\016-CCBR2015\CCBR2015-Final.pdf">pdf</a></strong>(694KB) <strong><a href=".\downloads\papers\016-CCBR2015\Poster-CCBR2015.pdf">[poster]</a></strong>(19.2MB) <strong><a href="https://www.internetsociety.org/sites/default/files/privacy-preserving-face-identification-cloud-through-sparse-representation.pdf" target="_blank">[NDSS2016 Poster]</a></strong> <strong><a href="https://www.victory-lab.net/?p=749" target="_blank">[Project]</a></strong> <strong><a href=".\downloads\bibtex\CCBR2015.bib">[Bibtex]</a></strong><br><img src=".\downloads\pics\CCBR2015.jpg", width='700'></li>
-</ul>
-</li>
-<li><p><strong><a href="https://www.victory-lab.net/?p=700" target="_blank">Cooperatively Resolving Occlusion between Real and Virtual in Multiple Video Sequences</a></strong> </p>
-<ul>
-<li><strong>Xin Jin</strong>, Xiaowu Chen, Bin Zhou, Hongchang Lin</li>
-<li>ChinaGrid Annual Conference. Dalian, China, August 22-23, pp. 234-240, 2011</li>
-<li><strong><a href=".\downloads\papers\004-ChinaGrid2011\occlusion-ChinaGrid2011.pdf">[pdf]</a></strong>(1.03MB) <strong><a href="https://www.victory-lab.net/?p=700" target="_blank">[Project]</a></strong> <strong><a href=".\downloads\bibtex\ChinaGrid2011.bib">[Bibtex]</a></strong><br><img src=".\downloads\pics\ChinaGrid2011.jpg", width='300'></li>
-</ul>
-</li>
-</ol>
-<h2>Posters and Workshop Papers</h2>
-<ol>
-<li><p><strong><a href="https://arxiv.org/abs/1708.02872" target="_blank">Privacy Preserving Face Retrieval in the Cloud for Mobile Users</a></strong></p>
-<ul>
-<li>Xin Jin, Shiming Ge, Chenggen Song</li>
-<li>Abuse Preventive Data Mining (<a href="http://www.apdm2017.conferences.academy/" target="_blank">APDM2017</a>, <strong>IJCAI</strong> Workshop), 19-25 August, 2017 Melbourne, Australia</li>
-<li>CCF-A, Top conference on Artificial Intelligence</li>
-<li><strong><a href=".\downloads\papers\025-APDM2017\APDM2017-IJCAI2017Workshop.pdf">pdf</a></strong>(1.09MB) <strong><a href="https://arxiv.org/abs/1708.02872" target="_blank">arXiv</a></strong>(1708.02872) <strong><a href=".\downloads\papers\025-APDM2017\APDM2017-Paper7-Talk.pdf">oral presentation</a></strong>(2.97MB)</li>
-</ul>
-</li>
-<li><p><strong><a href="https://www.ndss-symposium.org/ndss2017/ndss-2017-poster-session/ppvibe-privacy-preserving-background-extractor-secret-sharing-multiple-cloud-servers/" target="_blank">PPViBe: Privacy Preserving Background Extractor via Secret Sharing in Multiple Cloud Servers</a></strong> </p>
-<ul>
-<li>Xin Jin, Yaming Wu, Xiaodong Li, Yuzhen Li, Geng Zhao, Kui Guo</li>
-<li>The Network and Distributed System Security Symposium Poster (<a href="https://www.ndss-symposium.org/ndss2017/ndss-2017-poster-session/" target="_blank"><strong>NDSS</strong> Poster</a>), 26 February – 1 March 2017, In San Diego, California, USA</li>
-<li><strong><a href="http://wp.internetsociety.org/ndss/wp-content/uploads/sites/25/2017/09/NDSS-2017_Poster_Jin.pdf" target="_blank">pdf NDSS2017 Official Version</a></strong></li>
-</ul>
-</li>
-<li><p><strong><a href="https://www.ndss-symposium.org/ndss2016/ndss-2016-poster-session/" target="_blank">Private Moving Object Detection through Chaotic Mapping based Encryption in the Cloud</a></strong></p>
-<ul>
-<li>Xin Jin, Kui Guo, Chenggen Song, Xiaodong Li, Geng Zhao, et al.</li>
-<li>The Network and Distributed System Security Symposium Poster (<strong>NDSS</strong> Poster), 21-24 February 2016, In San Diego, California, USA</li>
-<li><strong><a href="http://wp.internetsociety.org/ndss/wp-content/uploads/sites/25/2017/09/private-video-foreground-extraction-through-chaotic-mapping-based-encryption-cloud.pdf" target="_blank">pdf NDSS2016 Official Version</a></strong></li>
-</ul>
-</li>
-<li><p><strong><a href="https://www.ndss-symposium.org/ndss2016/ndss-2016-poster-session/" target="_blank">Sparse Representation based Privacy Preserving Face Identification in the Cloud</a></strong></p>
-<ul>
-<li>Xin Jin, Yan Liu, Xiaodong Li, Geng Zhao, et al.</li>
-<li>The Network and Distributed System Security Symposium Poster (<strong>NDSS</strong> Poster), 21-24 February 2016, In San Diego, California, USA</li>
-<li><strong><a href="http://wp.internetsociety.org/ndss/wp-content/uploads/sites/25/2017/09/privacy-preserving-face-identification-cloud-through-sparse-representation.pdf" target="_blank">pdf NDSS2016 Official Version</a></strong></li>
-</ul>
-</li>
-</ol>
-<h2>Professional Membership</h2>
-<ul>
-<li><p><strong>Member of the standing committee of the <a href="http://www.csig.org.cn/" target="_blank">CSIG</a> Technical Committee of Vision Big Data</strong> (<strong><a href="http://bvd.csig.org.cn" target="_blank">CSIG-BVD</a></strong>), Oct. 2020-</p>
-</li>
-<li><p><strong><a href="http://www.ccf.org.cn/" target="_blank">CCF</a> Senior Member</strong>, Sep. 2020-</p>
-</li>
-<li><p><strong>Member of the <a href="http://www.csig.org.cn/" target="_blank">CSIG</a> Technical Committee of Vision Big Data</strong> (<strong><a href="http://bvd.csig.org.cn" target="_blank">CSIG-BVD</a></strong>), Nov. 2018-</p>
-</li>
-<li><p><strong>Member of the <a href="http://caai.cn/" target="_blank">CAAI</a> Technical Committee of Pattern Recognition</strong> (<strong><a href="http://www.nlpr.ia.ac.cn/caaipr/index.html" target="_blank">CAAI-PR</a></strong>), Nov. 2018-</p>
-</li>
-<li><p><strong>Member of Artificial Intelligence Branch of <a href="http://ciita.org.cn/" target="_blank">CIITA</a> (<a href="http://ciita.org.cn/13/87.shtml" target="_blank">CIITA-AI</a>) </strong>, July 2018-</p>
-</li>
-<li><p><strong><a href="http://www.bast.net.cn/art/2014/7/4/art_17443_297871.html" target="_blank">BJAAI</a></strong> member Beijing Association for Artificial Intelligence, May 2017-</p>
-</li>
-<li><p><strong>Council member of <a href="https://isair.site/" target="_blank">ISAIR</a></strong>: International Society for Artificial Intelligence and Robotics, Apr. 2018-</p>
-</li>
-<li><p><strong><a href="https://www.computer.org/" target="_blank">IEEE CS</a> member</strong>: IEEE Computer Society, Jan. 2018-</p>
-</li>
-<li><p><strong>Member of the <a href="http://www.caa.org.cn/" target="_blank">CAA</a> Technical Committee of Pattern Recognition and Machine Intelligence</strong> (<strong><a href="http://www.nlpr.ia.ac.cn/prmi-caa/" target="_blank">CAA-PRMI</a></strong>), Nov. 2017-</p>
-</li>
-<li><p><strong><a href="http://www.csig.org.cn/" target="_blank">CSIG</a> member</strong>: China Society of Image and Graphics, Nov. 2017-</p>
-</li>
-<li><p><strong><a href="http://www.caa.org.cn/" target="_blank">CAA</a> member</strong>: Chinese Association of Automation, Oct. 2017- </p>
-</li>
-<li><p><strong>Member of the <a href="http://www.ccf.org.cn/" target="_blank">CCF</a> Technical Committee of Computer Vision</strong> (<strong><a href="http://ccfcv.ccf.org.cn/" target="_blank">CCF-CV</a></strong>), Oct. 2017-</p>
-</li>
-<li><p><strong><a href="http://caai.cn/" target="_blank">CAAI</a> member</strong>: Chinese Association for Artificial Intelligence, Apr. 2017-</p>
-</li>
-<li><p><strong>Deputy Secretary General of Virtual/Augmented Reality Branch of <a href="http://www.cie-info.org.cn/" target="_blank">CIE</a> (CIE-VRAR)</strong>, Dec. 2016- </p>
-</li>
-<li><p><strong><a href="http://www.cie-info.org.cn/" target="_blank">CIE</a> member</strong>: Chinese Institute of Electronics Nov. 2016-</p>
-</li>
-<li><p><strong>VOOC (<a href="http://valser.org/" target="_blank">VALSE</a> Online Organization Committee)</strong> for Vision And Learning Seminar (<strong><a href="http://valser.org/" target="_blank">VALSE</a></strong>), Feb. 2016- </p>
-</li>
-<li><p>Reviewer for <strong><a href="http://www.nsfc.gov.cn/" target="_blank">National Natural Science Foundation of China</a></strong>, 2015-</p>
-</li>
-<li><p><strong><a href="http://www.ccf.org.cn/" target="_blank">CCF</a> member</strong>: China Computer Federation, Jan. 2014-</p>
-</li>
-<li><p><strong><a href="http://www.ccf.org.cn/" target="_blank">CCF</a> student member</strong>: China Computer Federation, Dec. 2012-Dec.2013</p>
-</li>
-</ul>
-<h2>Journal Services</h2>
-<ul>
-<li><p>Reviewer for <a href="https://www.journals.elsevier.com/pattern-recognition" target="_blank">Pattern Recognition (<strong>PR</strong>)</a>, 2020-</p>
-</li>
-<li><p><strong>Associate Editor</strong> for Elsevier Cognitive Robotics, 2020-</p>
-</li>
-<li><p>Reviewer for <a href="https://www.mdpi.com/journal/algorithms" target="_blank">Algorithms</a>, 2020-</p>
-</li>
-<li><p>Reviewer for <a href="https://ieee-iotj.org/" target="_blank">IEEE Internet of Things Journal (<strong>IOTJ</strong>)</a>, 2020-</p>
-</li>
-<li><p>Reviewer for <a href="https://ieee-sensors.org/sensors-journal/" target="_blank">IEEE Sensors</a>, 2020-</p>
-</li>
-<li><p>Reviewer for Journal of <a href="https://www.springer.com/journal/12652" target="_blank">Ambient Intelligence and Humanized Computing (AIHC)</a>, 2020-</p>
-</li>
-<li><p>Editorial Board Member for <a href="http://www.jee.ro/" target="_blank">Journal of Electrical Engineering (JEE)</a>, 2019-</p>
-</li>
-<li><p>Reviewer for <a href="https://signalprocessingsociety.org/publications-resources/ieee-transactions-multimedia" target="_blank">IEEE Transactions on Multimedia (<strong>TMM</strong>)</a>, 2019-</p>
-</li>
-<li><p>Reviewer for <a href="https://ieeeaccess.ieee.org/" target="_blank">IEEE Access</a>, 2019-</p>
-</li>
-<li><p>Reviewer for <a href="https://www.journals.elsevier.com/computers-and-electrical-engineering" target="_blank">Computers and Electrical Engineering (CEE)</a>, 2019-</p>
-</li>
-<li><p>Reviewer for <a href="https://www.journals.elsevier.com/optik" target="_blank">OPTIK</a>, 2018-</p>
-</li>
-<li><p>Reviewer for <a href="http://digital-library.theiet.org/content/journals/iet-ipr" target="_blank">IET Image Processing (IET-IPR)</a>, 2018-</p>
-</li>
-<li><p>Reviewer for <a href="http://digital-library.theiet.org/content/journals/iet-cvi" target="_blank">IET Computer Vision (IET-CVI)</a>, 2018-</p>
-</li>
-<li><p>Reviewer for <a href="https://link.springer.com/journal/11042" target="_blank">Multimedia Tools and Applications (MTAP)</a>, 2018-</p>
-</li>
-<li><p>Reviewer for <a href="www.kjdb.org">Science &amp; Technology Review (STR)</a>, in Chinese, 2018-</p>
-</li>
-<li><p>Editor for <a href="http://jcst.ict.ac.cn:8080/jcst/EN/volumn/home.shtml" target="_blank">Journal of Computer Science and Technology (JCST)</a>, 2018-</p>
-</li>
-<li><p>Reviewer for <a href="https://www.journals.elsevier.com/optics-and-laser-technology" target="_blank">Optics and Laser Technology (JOLT)</a>, 2018-</p>
-</li>
-<li><p>Reviewer for <a href="http://digital-library.theiet.org/content/journals/el" target="_blank">IET Electronics Letters (IET-EL)</a>, 2017-</p>
-</li>
-<li><p>Reviewer for <a href="http://www.springer.com/computer/journal/11704" target="_blank">Frontier of Computer Science (FCS)</a>, 2016- </p>
-</li>
-<li><p>Reviewer for <a href="http://www.signalprocessingsociety.org/publications/periodicals/image-processing/" target="_blank">IEEE Transactions on Image Processing (<strong>TIP</strong>)</a> 2014-</p>
-</li>
-<li><p>Reviewer for <a href="http://engine.scichina.com/publisher/scp/journal/SSI?slug=Overview" target="_blank">SCIENTIA SINICA Informationis (SSI)</a>, in Chinese, 2014-</p>
-</li>
-<li><p>Reviewer for <a href="http://engine.scichina.com/publisher/scp/journal/SCIS" target="_blank">Science China Information Science (SCIS)</a>  2014-</p>
-</li>
-</ul>
-<h2>Conference Services</h2>
-<ul>
-<li><p>PC member for <a href="https://aaai.org/Conferences/AAAI-23/" target="_blank">AAAI Conference on Artificial Intelligence (<strong>AAAI</strong>) 2023</a> </p>
-</li>
-<li><p>PC member for <a href="https://aaai.org/Conferences/AAAI-22/" target="_blank">AAAI Conference on Artificial Intelligence (<strong>AAAI</strong>) 2022</a> </p>
-</li>
-<li><p>Reviewer for <a href="http://ismar21.org/" target="_blank">IEEE International Symposium on Mixed and Augmented Reality (<strong>ISMAR</strong>) 2021</a></p>
-</li>
-<li><p>TPC member for <a href="http://www.ic-wcsp.org/" target="_blank">International Conference on Wireless Communications and Signal Processing (WCSP) 2021</a> </p>
-</li>
-<li><p>Reviewer for <a href="http://www.prcv.cn/" target="_blank">Chinese Conference on Pattern Recognition and Computer Vision (PRCV) 2021</a>  </p>
-</li>
-<li><p>PC member for <a href="https://cicai.caai.cn/" target="_blank">CAAI International Conference on Artificial Intelligence (CICAI) 2021</a></p>
-</li>
-<li><p>PC member for <a href="http://brain.korea.ac.kr/acpr/" target="_blank">Asian Conference on Computer Vision (ACCV) 2021</a></p>
-</li>
-<li><p>Reviewer for <a href="http://iccv2021.thecvf.com/" target="_blank">IEEE International Conference on Computer Vision (<strong>ICCV</strong>) 2021</a></p>
-</li>
-<li><p>Reviewer for <a href="http://ieeevr.org/2021/" target="_blank">IEEE Virtual Reality (<strong>IEEE VR</strong>) 2021</a></p>
-</li>
-<li><p>Reviewer for <a href="http://cvpr2021.thecvf.com/" target="_blank">Computer Vision and Pattern Recognition (<strong>CVPR</strong>) 2021</a></p>
-</li>
-<li><p>PC member for <a href="https://aaai.org/Conferences/AAAI-21/" target="_blank">AAAI Conference on Artificial Intelligence (<strong>AAAI</strong>) 2021</a></p>
-</li>
-<li><p>Reviewer for <a href="http://ismar20.org/" target="_blank">IEEE International Symposium on Mixed and Augmented Reality (<strong>ISMAR</strong>) 2020</a></p>
-</li>
-<li><p>Reviewer for <a href="http://accv2020.kyoto/" target="_blank">Asian Conference on Computer Vision (ACCV) 2020</a></p>
-</li>
-<li><p>Reviewer for <a href="http://www.prcv.cn/" target="_blank">Chinese Conference on Pattern Recognition and Computer Vision (PRCV) 2020</a></p>
-</li>
-<li><p>PC member for <a href="http://wacv2021.thecvf.com/" target="_blank">IEEE/CVF Winter Conference on Applications of Computer Vision (WACV) 2021</a></p>
-</li>
-<li><p>PC member for <a href="https://www.ijcai20.org/" target="_blank">International Joint Conference on Artificial Intelligence (<strong>IJCAI</strong>) 2020</a></p>
-</li>
-<li><p>Reviewer for <a href="https://eccv2020.eu/" target="_blank">European Conference on Computer Vision (<strong>ECCV</strong>) 2020</a></p>
-</li>
-<li><p>Co-chair of Big Data Networking Symposium of <a href="http://iwcmc.org/2020/" target="_blank">International Conference on Wireless Communications and Mobile Computing (IWCMC), 2020</a></p>
-</li>
-<li><p>Reviewer for <a href="http://cvpr2020.thecvf.com/" target="_blank">Computer Vision and Pattern Recognition (<strong>CVPR</strong>) 2020</a></p>
-</li>
-<li><p>PC member for <a href="https://aaai.org/Conferences/AAAI-20/" target="_blank">AAAI Conference on Artificial Intelligence (<strong>AAAI</strong>) 2020</a></p>
-</li>
-<li><p>Area Chair for <a href="https://isair.site/" target="_blank">International Symposium on Artificial Intelligence and Robotics (ISAIR) 2020</a></p>
-</li>
-<li><p>Steering Committee Member for <a href="http://rosenets.org" target="_blank">EAI International Conference on Robotic Sensor Networks (ROSENET) 2020</a></p>
-</li>
-<li><p>TPC member for <a href="http://www.conf-icnc.org/2020/" target="_blank">International Conference on Computing, Networking and Communications (ICNC): Wireless Networks 2020</a></p>
-</li>
-<li><p>Reviewer for <a href="https://www.ismar19.org/" target="_blank">IEEE International Symposium Mixed and Augmented Reality (ISMAR) 2019</a></p>
-</li>
-<li><p>TC member for <a href="http://www.icsrt.org/" target="_blank">International Conference on Service Robotics Technologies (ICSRT) 2020</a></p>
-</li>
-<li><p>PC member for <a href="http://www.icpcsee.org/" target="_blank">International Conference of Pioneering Computer Scientists, Engineers and Educators (ICPCSEE) 2019</a></p>
-</li>
-<li><p>Reviewer for <a href="http://www.prcv2019.com/#/" target="_blank">Chinese Conference on Pattern Recognition and Computer Vision (PRCV) 2019</a></p>
-</li>
-<li><p>Reviewer for <a href="http://iccv2019.thecvf.com/" target="_blank">IEEE International Conference on Computer Vision (<strong>ICCV</strong>) 2019</a></p>
-</li>
-<li><p>PC member for <a href="https://www.acpr2019.org/" target="_blank">Asian Conference on Pattern Recognition (ACPR) 2019</a></p>
-</li>
-<li><p>Reviewer for <a href="http://cvpr2019.thecvf.com/" target="_blank">Computer Vision and Pattern Recognition (<strong>CVPR</strong>) 2019</a></p>
-</li>
-<li><p>TC member for <a href="http://www.icsrt.org/" target="_blank">International Conference on Service Robotics Technologies (ICSRT) 2019</a></p>
-</li>
-<li><p>Special Session Chair for <a href="https://isair.site/" target="_blank">International Symposium on Artificial Intelligence and Robotics (ISAIR) 2019</a></p>
-</li>
-<li><p>Reviewer for <a href="http://www.acmsigmmbj.org/icimcs2018/" target="_blank">International Conference on Internet Multimedia Computing and Service (ICIMCS) 2018</a></p>
-</li>
-<li><p>PC member for <a href="http://ccbr2018.xju.edu.cn/" target="_blank">Chinese Conference on Biometric Recognition (CCBR) 2018</a></p>
-</li>
-<li><p>Reviewer for <a href="https://nips.cc/Conferences/2018" target="_blank">Neural Information Processing Systems (<strong>NIPS</strong>) 2018</a></p>
-</li>
-<li><p>TC member for <a href="http://www.icsrt.org/" target="_blank">International Conference on Service Robotics Technologies (ICSRT) 2018</a></p>
-</li>
-<li><p>TPC member for <a href="http://rosenets.org/2018/show/home" target="_blank">EAI International Conference on Robotic Sensor Networks (ROSENET) 2018</a></p>
-</li>
-<li><p>Publicity Chair and Special Session Chair for <a href="https://isair.site/" target="_blank">International Symposium on Artificial Intelligence and Robotics (ISAIR) 2018</a></p>
-</li>
-<li><p>PC member for <a href="http://acpr2017.njust.edu.cn/" target="_blank">Asian Conference on Pattern Recognition (ACPR) 2017</a></p>
-</li>
-<li><p>TPC member for <a href="http://www.ic-wcsp.org/" target="_blank">International Conference on Wireless Communications and Signal Processing (WCSP) 2017</a> </p>
-</li>
-<li><p>TPC member for <a href="http://www.ic-wcsp.org/" target="_blank">International Conference on Wireless Communications and Signal Processing (WCSP) 2016</a> </p>
-</li>
-<li><p>Main track Program Chair for <a href="http://rosenets.org/2017/show/home" target="_blank">EAI International Conference on Robotic Sensor Networks (ROSENET) 2017</a></p>
-</li>
-<li><p>TPC member for <a href="http://www.ita2017.org/" target="_blank">International Conference on Information Technology and Applications (ITA) 2017</a> </p>
-</li>
-<li><p>PC member for <a href="https://shinoceanland.com/conference/isair2017/" target="_blank">International Symposium on Artificial Intelligence and Robotics (ISAIR) 2017</a></p>
-</li>
-<li><p>TPC member for <a href="http://www.ic-wcsp.org/" target="_blank">International Conference on Wireless Communications and Signal Processing (WCSP) 2016</a> </p>
-</li>
-<li><p>Reviewer for <a href="https://www.vrst2016.lrz.de/" target="_blank">ACM Virtual Reality Software and Technology (VRST) 2016</a> </p>
-</li>
-<li><p>Reviewer for <a href="http://vrlab.buaa.edu.cn/vrst2015/" target="_blank">ACM Virtual Reality Software and Technology (VRST) 2015</a> </p>
-</li>
-<li><p>Reviewer for <a href="http://cg.cs.tsinghua.edu.cn/pg2015/" target="_blank">Pacific Graphics (<strong>PG</strong>) 2015</a></p>
-</li>
-<li><p>Reviewer for <a href="http://www.eurographics2015.ch" target="_blank">Eurographics (<strong>EG</strong>) 2015</a> </p>
-</li>
-<li><p>Reviewer for <a href="http://eg2014.unistra.fr" target="_blank">Eurographics (<strong>EG</strong>) 2014</a></p>
-</li>
-</ul>
-<h2>Experiences</h2>
-<ul>
-<li><p>Jan. 2019~Present,  <strong>Associate Professor</strong> </p>
-<ul>
-<li>Beijing Electronic Science and Technology Institute</li>
-</ul>
-</li>
-<li><p>Oct. 2013~Dec. 2018,  <strong>Assistant Professor &amp; Co-Founder of Victory Group</strong> </p>
-<ul>
-<li><a href="https://www.victory-lab.net/" target="_blank">VICTORY Group of Besti</a> (VIsual CompuTing and infORmation securitY)</li>
-<li>Key Laboratory of Information Security, BESTI</li>
-</ul>
-</li>
-<li><p>Nov. 2009~Jun. 2013, <strong>Team Leader</strong></p>
-<ul>
-<li>Lighting and Segmentation Team (3 PhD &amp; 5 graduate students)</li>
-<li><a href="http://arts.buaa.edu.cn" target="_blank">ARTS Group</a> at SKVRLAB, Beihang University</li>
-</ul>
-</li>
-<li><p>Mar. 2009~Nov. 2009, <strong>Assistant Researcher</strong></p>
-<ul>
-<li>Lotus Hill Institute for Computer Vision and Information Science (LHI)</li>
-<li>Team of Computational Visual Arts</li>
-<li>Supervised by <strong>Prof. <a href="http://www.stat.ucla.edu/~sczhu/" target="_blank">Song-Chun Zhu</a></strong> (UCLA)</li>
-</ul>
-</li>
-<li><p>Sep. 2006~Mar. 2009, <strong>Deputy Team Leader</strong> </p>
-<ul>
-<li>Augmented Reality Team (2 PhD &amp; 3 graduate &amp; 3 undergraduate students)</li>
-<li>SKVRLAB, Beihang University</li>
-</ul>
-</li>
-</ul>
-<h2>Invited Talks</h2>
-<ul>
-<li><p>Aesthetic Assessment of Images and Videos<br>-Huawei<br>-Aug. 03 2021, Dongguan, China</p>
-</li>
-<li><p>Aesthetic Assessment of Images and Videos<br>-<a href="https://gzyjy.xidian.edu.cn" target="_blank">GIT Xidian University</a><br>-Apr. 14 2021, Online, China</p>
-</li>
-<li><p>Aesthetic Assessment of Images and Videos<br>-<a href="https://www.cuc.edu.cn" target="_blank">CUC</a><br>-Feb. 28 2021, Beijing, China</p>
-</li>
-<li><p>Aesthetic Assessment of Images and Videos<br>-<a href="http://www.uibe.edu.cn" target="_blank">UIBE</a><br>-Feb. 28 2021, Beijing, China</p>
-</li>
-<li><p>Aesthetic Assessment of Images and Videos<br>-Alibaba<br>-Nov. 05 2020, Beijing, China</p>
-</li>
-<li><p>Aesthetic Assessment of Images and Videos<br>-CNCC 2020<br>-Oct. 22 2020, Hangzhou, China</p>
-</li>
-<li><p>Visual Aesthetics of Robots<br>-PRCV 2019<br>-Nov. 09 2019, Xi&#39;an, China</p>
-</li>
-<li><p>Frontiers of Virtual Reality and Augmented Reality<br>-CCTV<br>-Apr. 24 2019, Beijing, China</p>
-</li>
-<li><p>Deep Learning for Crypto Analysis and Design<br>-State Key Lab. of Cryptology<br>-Jun. 26, 2018, Beijing, China</p>
-</li>
-<li><p>Introduction to Deep Learning and Image Recognition<br>-Navinfo<br>-Sep. 23 2016, Beijing, China</p>
-</li>
-<li><p>Introduction to Virtual Reality and Augmented Reality<br>-CNR<br>-May 23, 2016, Beijing, China</p>
-</li>
-<li><p>Learning Templates for Artistic Portrait Lighting Analysis<br> -CCBR Youth<br> -Nov. 11 2015, Tianjin, China</p>
-</li>
-<li><p><strong><a href="http://valser.org/article-85-1.html" target="_blank">Artistic Illumination Assessment &amp; Manipulation for Portraits</a></strong><br> -<a href="http://valseonline.org" target="_blank">Valse</a> Webinar 2015-31<br> -Oct. 11 2015<br> -<strong><a href="http://valse.mmcheng.net/ftp/20151008/Valse_Webinar_20151008_JinXin.pdf" target="_blank">Slides</a></strong>(8.51MB)<br> -<strong><a href="http://www.iqiyi.com/w_19rsx4gdlx.html#vfrm=8-8-0-1" target="_blank">video</a></strong>(iqiyi online)</p>
-</li>
-<li><p>Secure Computing Visual Media<br> -State Key Laboratory of Information Security, Institute of Information Engineering, Chinese Academy of Science<br> -Oct. 11 2014, Xijiao Hotel, Beijing</p>
-</li>
-</ul>
-<h2>Current Projects &amp; Funds</h2>
-<ul>
-<li><p>[In Charge] Jan. 2021~Dec. 2024 <strong>NSFC</strong></p>
-<ul>
-<li>Towards Explainable Computational Model of Visual Aesthetic Appreciation</li>
-</ul>
-</li>
-<li><p>[In Charge] Apr. 2019~Apr. 2021 <strong>SKLVR Funds</strong></p>
-<ul>
-<li>Intelligent Aesthetics in Virtual Reality</li>
-</ul>
-</li>
-<li><p>[Co-In Charge] Jul. 2018~Jul. 2020 <strong>SKLC Funds</strong></p>
-<ul>
-<li>AI for Crypto Design</li>
-</ul>
-</li>
-<li><p>[In Charge] Jan. 2018~Dec. 2019 <strong>BKLFS Funds</strong></p>
-<ul>
-<li>Food Grading via Learning from Image Bigdata</li>
-</ul>
-</li>
-<li><p>[In Charge] Jun. 2018~Jul. 2019 <strong>CETC Funds</strong></p>
-<ul>
-<li>Blind Computing of Government Video Bigdata</li>
-</ul>
-</li>
-<li><p>[Participating] Jan. 2018~Dec. 2020 <strong>NSFC</strong></p>
-<ul>
-<li>The Standard of Chaotic Cipher </li>
-</ul>
-</li>
-</ul>
-<h2>Past Projects &amp; Funds</h2>
-<ul>
-<li><p>[In Charge] May 2018~Oct. 2019 <strong>Central Univ. Funds</strong></p>
-<ul>
-<li>Multi-type Deep Neural Networks for Cryptanalysis</li>
-</ul>
-</li>
-<li><p>[In Charge] May. 2015~May. 2018   <strong>SAAC</strong></p>
-<ul>
-<li>Big Data Driven for Automatic Repair and Annotation of Digital Photo Achieves</li>
-</ul>
-</li>
-<li><p>[Co-In Charge] Apr. 2017~Apr. 2018   <strong>Besti Funds</strong></p>
-<ul>
-<li>Computer Science and Technology</li>
-</ul>
-</li>
-<li><p>[In Charge] Jan. 2015~Dec. 2017       <strong>NSFC</strong></p>
-<ul>
-<li>Content based Image Illumination Template Learning and Aesthetic Quality Assessment</li>
-</ul>
-</li>
-<li><p>[Participating] Jan. 2017~Dec. 2018 <strong>NSFC</strong></p>
-<ul>
-<li>High Dimensional Chaotic Sequence Cipher and its Application in Video Hardware Encryption</li>
-</ul>
-</li>
-<li><p>[In Charge] May. 2016~May. 2018   <strong>SKLVR Funds</strong> </p>
-<ul>
-<li>Crowd-sourcing Driven Aesthetic Quality Assessment     </li>
-</ul>
-</li>
-<li><p>[In Charge] Jul. 2016~Jul. 2017   <strong>Central Univ. Funds</strong> </p>
-<ul>
-<li>Visual Media Encryption in the Cloud</li>
-</ul>
-</li>
-<li><p>[In Charge] Mar. 2014~Mar. 2016   <strong>Central Univ. Funds</strong></p>
-<ul>
-<li>Privacy Preserving Secure Image Processing in the Cloud</li>
-</ul>
-</li>
-<li><p>[In Charge] Oct. 2009~Sep 2016    <strong>CAAC-ITRB Funds</strong></p>
-<ul>
-<li>Deep Learning based Analysis of Coward Activity in the Air Port</li>
-</ul>
-</li>
-<li><p>[Participated] Jan. 2010 ~ Jun. 2013      <strong>NSFC Key Project</strong></p>
-<ul>
-<li>Analysis and Representation of Large-scale Light Field Data</li>
-</ul>
-</li>
-<li><p>[Participated] Mar. 2011 ~ Jun. 2013   <strong> **SF</strong> </p>
-<ul>
-<li>Illumination Synthesis and Composition in Aerial images under Varying Illumination</li>
-</ul>
-</li>
-<li><p>[Participated] Aug. 2009 ~ May 2011   <strong>863 Program</strong></p>
-<ul>
-<li>Video-based Virtual Scene Generating System</li>
-</ul>
-</li>
-<li><p>[Participated] Jan. 2009 ~ Dec. 2011      <strong>NSFC</strong></p>
-<ul>
-<li>Realism Assessment of Mixed Reality Scene</li>
-</ul>
-</li>
-<li><p>[Participated] Aug. 2006 ~ Dec. 2008   <strong>863 Program</strong></p>
-<ul>
-<li>Collaborative Augmented Reality</li>
-</ul>
-</li>
-</ul>
-<h2>Products</h2>
-<ol>
-<li><p><a href="http://mp.weixin.qq.com/s/rF7_yEh5uKIOKHq9v72JmQ" target="_blank">ARDraw: Augmented Reality powered Painter for Children Education</a> <font color="red"> [new] </font color></p>
-<p>-<a href="http://shouji.baidu.com/software/23954867.html" target="_blank">Android version-Baidu Mobile</a>[Jun. 10 2018]<br>-<a href="https://itunes.apple.com/cn/app/ar%E7%A5%9E%E7%AC%94%E9%A9%AC%E8%89%AF/id1375829724?mt=8" target="_blank">iOS version-App. Store</a>[Jun. 10 2018]<br>-<a href=".\downloads\products\ARDrawDemo.mp4">Video Demo</a>(5MB)<br><img src=".\downloads\pics\ARDraw2018.jpg", width='700'></p>
-</li>
-<li><p><a href="http://mp.weixin.qq.com/s/DpPsWfsMXGHEg2Bpmskg_w" target="_blank">Makeup Transfer: One key transfer beautiful makeup you wanted to your own face!</a></p>
-<p>-<a href="https://itunes.apple.com/cn/app/%E8%BF%81%E8%BF%81%E9%9D%99%E5%A6%86/id1410094501?mt=8" target="_blank">iOS version-App. Store</a>[Jan. 8, 2017]<br><img src=".\downloads\pics\MakeupTransferAPP2018.jpg", width='700'></p>
-</li>
-</ol>
-<h2>Honors and Awards</h2>
-<ul>
-<li><p>Outstanding Scientific Research Award, 1st Prize, Besti, 2021</p>
-</li>
-<li><p>Outstanding Scientific Research Award, 1st Prize, Besti, 2020</p>
-</li>
-<li><p>Outstanding Scientific Research Award, 1st Prize, Besti, 2019</p>
-</li>
-<li><p>Outstanding Scientific Research Award, 1st Prize, Besti, 2018</p>
-</li>
-<li><p>Outstanding Scientific Research Award, 1st Prize, Besti, 2017</p>
-</li>
-<li><p>Outstanding Teaching Award, 3rd Prize, Besti, 2017</p>
-</li>
-<li><p>Outstanding Research Papers Award of Graduate Student, Beihang University, 2013</p>
-</li>
-<li><p>Outstanding Achievement Award of Higher School Scientific Research, Technological Invention Award, 1st Prize.<br>Rank 9/Student Rank 4. No. 2012-119. Project: Video/Image Driven Virtual Scene Synthesis</p>
-</li>
-<li><p>National Graduate Scholarship, China, 2012 (3/315 Ph.D. Students in SCSE, Beihang University, $4,821)</p>
-</li>
-<li><p>Top 10 Research Papers (Conference) Award of Graduate Student, Beihang University, 2012</p>
-</li>
-<li><p>Outstanding Research Papers Award of Graduate Student, Beihang University, 2011</p>
-</li>
-<li><p>29th ACM International Collegiate Programming Contest (ICPC), Asia-Beijing Regional, Final, 2004</p>
-</li>
-<li><p>Second Prize, 2th Math Modeling Contest, BUCT, 2003</p>
-</li>
-<li><p>Renmin Scholarship, multiple times, BUCT, 2002~2006</p>
-</li>
-</ul>
-<h2>Previous Graduate Students</h2>
-<ol>
-<li><p>Xinghui Zhou, Aesthetic Image QA based on Deep Learning. June 2020, Master, Ph.D. Candidate, UCTC, China</p>
-</li>
-<li><p>Haoyang Yu, Blind Video Processing Method Based on Modular Component Homomorphism. June 2020, Master, Ph.D. Candidate, BUPT, China</p>
-</li>
-<li><p>Rui Han, 3D Reconstruction based Facial Illumination Analysis and Re-rendering. June 2020, Master, XX Office</p>
-</li>
-<li><p>Xinxin Li, Illumination Estimation based on Deep Learning. June 2020, Master, Zhongxing, Xi&#39;an</p>
-</li>
-<li><p>Mingxue Yu, Semantic guided HD Image Generation. June 2020, Master, Weichai, Weifang </p>
-</li>
-<li><p>Mengyuan Li, Face and Finger Vein Score Layer Fusion Based on Sequential Decision. June 2020, Master, XX Office</p>
-</li>
-<li><p>Le Wu, Aesthetic Image Captioning based on Deep Learning. June 2019, Master, XX Office</p>
-</li>
-<li><p>Xing Sun, Sun Orientation Estimation and Illumination Retrival based on Deep Learning. June 2019, Master, Xingtang Communication, Beijing</p>
-</li>
-<li><p>Yannan Li, Facial Illumination Transfer based on Deep Nerual Networks. June 2019, Master, The People&#39;s Bank Of China, Tianjin</p>
-</li>
-<li><p>Qing Han, Secure Face Recognition in the Cloud. June 2019, Master, Qunar, Beijing</p>
-</li>
-<li><p>Zhaohui Tian, Deep Learning based CAPTCHA Attack and 3D CAPTCHA. June 2019, Master, JD.com, Beijing</p>
-</li>
-<li><p>Shuyun Zhu, 3D Model Encryption via Chaos. June 2018, Master, Navinfo, Beijing</p>
-</li>
-<li><p>Nan Sun, Aesthetic Attributes Assessment of Images. June 2018, Master, XX Office</p>
-</li>
-<li><p>Sui Yin, Non RGB Color Image Encryption. June 2018, Master, XX Office</p>
-</li>
-<li><p>Jingying Chi, Deep Image Aesthetic Assessment. June 2017, Master, Xiaomi, Beijing</p>
-</li>
-<li><p>Yulu Tian, Virtual Image Relighting. June 2017, Master, XX Office</p>
-</li>
-<li><p>Peng Yuan, Private Image Convolution. June 2017, Master, XX Office</p>
-</li>
-<li><p>Yaming Wu, Abnormal Detection in School Surveillance Video. June 2017, Master, Fiberhome, Xi&#39;an</p>
-</li>
-<li><p>Chaochen Ye, Deep Illumination Estimation and Intrinsic Image Decomposition. June 2017, Master, XX Office</p>
-</li>
-<li><p>Kui Guo, Private Moving Object Extraction for Video Surveillance in the Cloud. June 2016, Master, XX Office</p>
-</li>
-<li><p>Yingya Chen, Efficient Private Object Detection in the Cloud. June 2016, Master, XX Office</p>
-</li>
-<li><p>Yan Liu, Privacy Preserving Face Identification in the Cloud. March 2016, Master, Bank of China, Xi’an</p>
-</li>
-<li><p>Yuzhen Li, Spread Spectrum Communication System via Chaotic Sequence. March 2016, Master, State Grid, Shanghai </p>
-</li>
-<li><p>Sishui Ye, Image Aesthetics using Deep Leaning. March 2016, Master, 58, Shanghai</p>
-</li>
-<li><p>Ping Zhen, Public Key Cryptography based on Chebyshev Polynomials. June, 2016, Ph.D. State Grid, Beijing </p>
-</li>
-<li><p>Guangzheng Wei, Chaotic Mapping and DNA Encoding based Image Encryption. June, 2015, Master, XX Office</p>
-</li>
-</ol>
-<h2>Previous Undergraduate Students</h2>
-<ol>
-<li><p>Renhan Xu, Augmented Reality Magic Draw. June 2018. XX Office</p>
-</li>
-<li><p>Qiliang Jiang, Portrait Shooting Assissant via Deep Learning. June 2018. XX Office</p>
-</li>
-<li><p>Xinyu Xu, Encrypted Cloud Storage Tools. June 2018. XX Office</p>
-</li>
-<li><p>Zhanhong Lin, Smart Photo Album. June 2017. XX Office</p>
-</li>
-<li><p>Lu Cha, AR Draw on Mobile Phone. June 2017. XX Office</p>
-</li>
-<li><p>Zijian Jia, 3D CAPTCHAR on Mobile Phone. June 2017. XX Office</p>
-</li>
-<li><p>Zhaoxing Wu, 3D Point Cloud Encryption. June 2017. XX Office</p>
-</li>
-<li><p>Xingyu Su, UAV Control for Image Processing in Mobile Phone. June 2017. XX Office</p>
-</li>
-<li><p>Chunwei Zhang, AR CAPTCHAR in Mobile Phone. June 2017. XX Office</p>
-</li>
-<li><p>Jiaxing Chi, Suveillance video Summarization and Synopsis. June 2016. XX Office</p>
-</li>
-<li><p>Jun Wu, Crowdsourcing based Online Challenge Plantform on Photography. June 2016. XX Office</p>
-</li>
-<li><p>Yuan Yao, Kinect based Real-time 3D Reconstruction. June, 2016. XX Office</p>
-</li>
-<li><p>Yi Zheng, Robot Photographer. June, 2016. XX Office</p>
-</li>
-<li><p>Ziyi Wang, Color Image Enctyption. June, 2015. XX Office</p>
-</li>
-<li><p>Hongbin Wu, Data Driven Image Relighting. June, 2015. XX Office</p>
-</li>
-</ol>
-<h2>Past News</h2>
-<ul>
-<li><p>[11 Aug. 2021] One paper entitled “Focusing on Persons: Colorizing Old Images Learning from Modern Historical Movies” has been accepted by <strong><a href="https://2021.acmmm.org/" target="_blank">ACM Multimedia (MM2021)</a></strong> Industrial Track, which is a <strong>CCF-A</strong> conference.</p>
-</li>
-<li><p>[29 Jul. 2021] One paper entitled “Aesthetic Dashboard: Rich Aesthetic Evaluation and Guidance for Mobile Photography” has been accepted by <strong><a href="https://2021.acmmm.org/" target="_blank">ACM Multimedia (MM2021)</a></strong> Technical Demos and Videos Program Track, which is a <strong>CCF-A</strong> conference.</p>
-</li>
-<li><p>[16 Oct. 2020] I have been selected as a member of the standing committee of <a href="http://bvd.csig.org.cn/" target="_blank">CSIG-BVD</a>.</p>
-</li>
-<li><p>[25 Sep. 2020] I have been certified as <a href="http://www.ccf.org.cn/" target="_blank"><strong>CCF</strong></a> Senior Membership.</p>
-</li>
-<li><p>[18 Sep. 2020] I have been supported by <strong>NSFC 2020</strong> on Explainable Computational Model of Visual Aesthetic Appreciation.</p>
-</li>
-<li><p>[04 Sep. 2020] I have been selected as an associate editor for Elsevier Cognitive Robotics (a new journal).</p>
-</li>
-<li><p>[05 Aug. 2020] One paper entitled “Confused Modulo Projection based Somewhat Homomorphic Encryption - Cryptosystem, Library and Applications on Secure Smart Cities.” has been accpeted by  IEEE Internet of Things Journal (<strong>IOTJ</strong>), which is a top journal on IOT according to CAS-JCR (IF = 9.936).</p>
-</li>
-<li><p>[13 Dec. 2019] Our dataset on Aesthetic Attribute Captions is opened online: <a href="https://github.com/BestiVictory/DPC-Captions" target="_blank">DPC-Cations</a>, which was proposed by our <a href="https://arxiv.org/abs/1907.04983" target="_blank">ACM Multimedia 2019 paper</a>.</p>
-</li>
-<li><p>[06 Dec. 2019] One paper entitled “Deep Multimodality Learning for UAV Video Aesthetic Quality Assessment” has been accpeted by IEEE Transactions on Multimedia (<strong>TMM</strong>), which is a top journal on multimedia.</p>
-</li>
-<li><p>[11 Nov. 2019] One paper entitled “Look One and More: Distilling Hybrid Order Relational Knowledge for Cross-Resolution Image Recognition” has been accepted by <strong><a href="https://aaai.org/Conferences/AAAI-20/" target="_blank">AAAI Conference on Artificial Intelligence (AAAI2020)</a></strong>, which is a <strong>CCF-A</strong> conference.</p>
-</li>
-<li><p>[23 Oct. 2019] One paper entitled “Double-Blinded Finder: A Two-Side Secure Children Face Recognition System” has been accepted by Wireless Networks (WINET),  which is a <strong>CCF-C</strong> SCIE journal.</p>
-</li>
-<li><p>[19 Sep. 2019] One paper entitled “Efficient Blind Face Recognition in the Cloud” has been accepted by Multimedia Tools and Applications (MTAP), which is a <strong>CCF-C</strong> SCIE journal.</p>
-</li>
-<li><p>[01 Jul. 2019] One paper entitled “Aesthetic Attributes Assessment of Images” has been accepted by <strong><a href="https://www.acmmm.org/2019/" target="_blank">ACM Multimedia (MM2019)</a></strong>, which is a <strong>CCF-A</strong> conference.</p>
-</li>
-<li><p>[01 Jul. 2019] One paper entitled “Defending Against Adversarial Examples via Soft Decision Tree Embedding” has been accepted by <strong><a href="https://www.acmmm.org/2019/" target="_blank">ACM Multimedia (MM2019)</a></strong>, which is a <strong>CCF-A</strong> conference.</p>
-</li>
-<li><p>[01 Jun. 2019] One paper entitled “Image Aesthetic Quality Assessment: A Survey” was reprinted by Xinhua Digest (No.18, 2018).</p>
-</li>
-<li><p>[02 Feb. 2019] One paper entitled  “Secure Face Retrieval for Group Mobile Users” has been accepted by Soft Computing (SOCO), which is a <strong>CCF-C</strong> SCIE journal.</p>
-</li>
-<li><p>[06 Dec. 2018] One paper entitled  “Two open-source projects for image aesthetic quality assessment” has been accepted by SCIENCE CHINA Information Sciences (SCIS), which is a <strong>CCF-B</strong> SCIE journal.</p>
-</li>
-<li><p>[20 Sep. 2018] One paper entitled <a href="http://www.kjdb.org/CN/abstract/abstract15003.shtml" target="_blank">“Recent advances on blind vision” has been published in Science &amp; Technology Review (in Chinese)</a></p>
-</li>
-<li><p>[09 Aug. 2018] One paper entitled “A Secure and Efficient Face-Recognition Scheme based on Deep Neural Network and Homomorphic Encryption” has been accepted as an oral paper by International Conference on Virtual Reality and Visualization (<a href="http://www.icvrv.org/" target="_blank">ICVRV</a>), Qingdao, China, 22-24, October, 2018.</p>
-</li>
-<li><p>[08 Aug. 2018] One paper entitled “Sun Orientation Estimation from a Single Image using Short-cuts in DCNN” has been accepted by Optics and Laser Technology (JOLT), which is a <strong>JCR-2</strong> SCIE journal.</p>
-</li>
-<li><p>[02 Aug. 2018] One paper entitled “Predicting Aesthetic Radar Map using a Hierarchical Multi-task Network” has been accepted by The 1st Chinese Conference on Pattern Recognition and Computer Vision (<a href="https://prcv-conf.org/2018/en/" target="_blank">PRCV</a>), Guangzhou, China, 23-26, November, 2018.</p>
-</li>
-<li><p>[02 Aug. 2018] One co-authored paper entitled “Weighted Linear Multiple Kernel Learning for Saliency Detection” has won the Best Paper Award of <a href="http://rosenets.org/2018/show/home" target="_blank">ROSENET2018</a>.</p>
-</li>
-<li><p>[20 July 2018] One paper entitled “IDEA: A New Dataset for Image Aesthetic Scoring” has been accepted by Multimedia Tools and Applications (MTAP), which is a CCF-C SCIE journal.</p>
-</li>
-<li><p>[26 May 2018] One paper entitled <a href="http://www.kjdb.org/CN/abstract/abstract14866.shtml" target="_blank">“Image Aesthetic Quality Assessment: A Survey” has been published in Science &amp; Technology Review (in Chinese)</a>.</p>
-</li>
-<li><p>[22 May 2018] One paper entitled “ILGNet: Inception Modules with Connected Local and Global Features for Efficient Image Aesthetic Quality Classification using Domain Adaptation” has been accepted by IET Computer Vision (IET-CVI), which is a <strong>CCF-C</strong> SCIE journal.</p>
-</li>
-<li><p>[12 May 2018] Three papers have been accepted by EAI International Conference on Robotic Sensor Networks (<a href="http://rosenets.org/2018/show/home" target="_blank">ROSENET2018</a>), Kitakyushu, Japan, 25–26, August, 2018</p>
-</li>
-<li><p>[11 Apr. 2018] I have been selected as a council member for <a href="https://shinoceanland.com/" target="_blank">International Society for Artificial Intelligence and Robotics (ISAIR)</a></p>
-</li>
-<li><p>[16 Mar. 2018] Three papers have been accepted by International Symposium on Artificial Intelligence and Robotics (<a href="https://isair.site/" target="_blank">ISAIR2018</a>), Nanjing, China, 17-19, November, 2018</p>
-</li>
-<li><p>[18 Dec. 2017] The deadline of <a href="https://isair.site/" target="_blank">ISAIR2018</a> Special Session on Computational Aesthetics and Visual Arts Analysis <a href=".\downloads\cfp\ISAIR2018_SpecialSection_XinJIN-Mar.1.pdf">[CFP]</a> has been extended to March 1. To ensure that your accepted papers are recommonded to SCI journals, please submit your papers before this date. This is the confirmed deadline. There will be no extension in the furture. Looking forward to see you in Nanjing in November 2018. </p>
-</li>
-<li><p>[02 Dec. 2017] One paper entitled “Image Editing by Object-Aware Optimal Boundary Searching and Mixed-Domain Composition” has been accepted by Computational Visual Media (<a href="http://www.springer.com/computer/image+processing/journal/41095" target="_blank">CVMJ</a>).</p>
-</li>
-<li><p>[25 Nov. 2017] I have been selected as the <a href="http://www.caa.org.cn/" target="_blank">CAA</a> Technical Committee of Pattern Recognition and Machine Intelligence Member (<a href="http://www.nlpr.ia.ac.cn/prmi-caa/" target="_blank">CAA-PRMI</a>).</p>
-</li>
-<li><p>[09 Nov. 2017] Call for papers: <a href="https://isair.site/" target="_blank">ISAIR2018</a> Sepcial Session on Computational Aesthetics and Visual Arts Analysis. <a href=".\downloads\cfp\ISAIR2018_SpecialSection_XinJIN.pdf">[CFP]</a>. All of the accepted papers will be recommended to special issues in sustainability-related SCI indexed journals. I am the chair of this session. Welcome to submit your papers.</p>
-</li>
-<li><p>[08 Nov. 2017] One paper entitled “Predicting Aesthetic Score Distribution through Cumulative Jensen-Shannon Divergence” has been accepted by AAAI Conference on Artificial Intelligence <a href="http://www.aaai.org/Conferences/AAAI/aaai18.php" target="_blank">(AAAI2018)</a>, which is a <strong>CCF-A</strong> conference.</p>
-</li>
-<li><p>[08 Nov. 2017] One paper entitled “Single Reference Image based Scene Relighting via Material Guided Filtering” has been accepted by Optics and Laser Technology (JOLT), which is a <strong>JCR-2</strong> SCIE journal.</p>
-</li>
-<li><p>[03 Nov. 2017] I join the China Society of Image and Graphics (CSIG).</p>
-</li>
-<li><p>[24 Oct. 2017] I join the Chinese Association of Automation (CAA).</p>
-</li>
-<li><p>[21 Oct. 2017] One paper entitled “3D Textured Model Encryption via 3D Lu Chaotic Mapping” has been accepted by Science China Information Sciences (SCIS), which is a <strong>CCF-B</strong> SCIE journal.</p>
-</li>
-<li><p>[11 Oct. 2017] I have been selected as the CCF Technical Committee of Computer Vision Member (<a href="http://ccfcv.ccf.org.cn/" target="_blank">CCF-CV</a>) in <a href="http://ccf-cccv.org/2017/" target="_blank">CCCV2017</a>, Tianjin, China.</p>
-</li>
-<li><p>[04 Oct. 2017] 中文主页上线：<a href="http://www.escience.cn/people/jinxin" target="_blank"><a href="http://www.escience.cn/people/jinxin">http://www.escience.cn/people/jinxin</a></a>, 还在完善中，欢迎访问！</p>
-</li>
-<li><p>[28 Aug. 2017] One paper entitled “Color Image Encryption in Non-RGB Color Spaces” has been accepted by Multimedia Tools and Applications (MTAP), which is a CCF-C SCIE journal. </p>
-</li>
-<li><p>[20 Aug. 2017] One workshop paper entitled “Privacy Preserving Face Retrieval in the Cloud for Mobile Users” was presented at IJCAI 2017 workshop (Abuse Preventive Data Mining (<a href="http://www.apdm2017.conferences.academy/accepted.html" target="_blank">APDM2017</a>, IJCAI Workshop), Melbourne, Australia)</p>
-</li>
-<li><p>[17 Aug. 2017] One NSFC project entitled “The Standard of Chaotic Cipher” I particpate has been approved.</p>
-</li>
-<li><p>[17 Aug. 2017] New record of the aesthetic classification accuracy on the <a href="https://computervisiononline.com/dataset/1105138637" target="_blank">AVA</a> dataset by our group: 82.66%.</p>
-</li>
-<li><p>[24 Jul. 2017] One paper has been selected as <a href="https://shinoceanland.com/conference/isair2017/" target="_blank">ISAIR2017</a>  Best Student Paper Award.</p>
-</li>
-<li><p>[16 Jul. 2017] One paper has been nominated for <a href="https://shinoceanland.com/conference/isair2017/" target="_blank">ISAIR2017</a>  Best Paper Awards.</p>
-</li>
-<li><p>[09 Jul. 2017] One paper has been accepted by International Symposium on Artificial Intelligence and Robotics (ISAIR), Kitakyushu, Japan, 25-26, November, 2017</p>
-</li>
-<li><p>[15 Jun. 2017] One paper has been accepted by Abuse Preventive Data Mining (APDM, IJCAI Workshop), Melbourne, Australia 19-25 August, 2017</p>
-</li>
-<li><p>[08 Jun. 2017] One App named “AR Draw” has been available on Android Market.</p>
-</li>
-<li><p>[25 Mar. 2017] Two papers have been accepted by IEEE International Conference on Multimedia and Expo (ICME), Hong Kong, China, 10-14 July, 2017 (CCF-B).</p>
-</li>
-<li><p>[02 Feb. 2017] Two posters have been accepted by the Network and Distributed System Security Symposium (NDSS Poster), San Diego, California, USA 26 February – 1 March, 2017</p>
-</li>
-<li><p>[23 Jan. 2017] The second baby of mine was born in Beijing.</p>
-</li>
-<li><p>[08 Jan. 2017] One App named “Makeup Transfer” has been available on App Store.</p>
-</li>
-</ul>
-<p><strong>Update</strong> : August 21 2021 by Xin Jin</p>
-
-      
+<nav class="navbar" role="navigation"><div class="inner">
+<a href="#HOME" class="active"><span class="en">Home</span><span class="zh">首页</span></a><a href="#SURVEYS" class=""><span class="en">Surveys</span><span class="zh">计算美学综述</span></a><a href="#EDUCATION" class=""><span class="en">Education</span><span class="zh">教育经历</span></a><a href="#PUBLICATIONS" class=""><span class="en">Publications</span><span class="zh">论文</span></a><a href="#TALKS" class=""><span class="en">Invited Talks</span><span class="zh">特邀报告</span></a><a href="#HONORS" class=""><span class="en">Honors &amp; Awards</span><span class="zh">荣誉与奖励</span></a><a href="#STANDARDS" class=""><span class="en">Standards</span><span class="zh">标准</span></a><a href="#MEMBERSHIPS" class=""><span class="en">Memberships</span><span class="zh">学术任职</span></a><a href="#PRODUCTS" class=""><span class="en">Products</span><span class="zh">产品</span></a><a href="#CONTACT" class=""><span class="en">Contact</span><span class="zh">联系方式</span></a>
+<button class="lang-toggle" id="langToggle" type="button" title="Switch Language / 切换语言">中文</button>
+</div></nav>
+<div class="wrap" id="HOME">
+  <section class="hero"><div class="name">Xin Jin<span class="cn-name">（金鑫，北京电子科技学院）</span></div></section>
+  <div class="about" id="ABOUT">
+    <div class="side">
+      <img src="downloads/pics/jinxin_portrait.jpg" class="portrait" alt="Xin Jin">
+      <div class="affil"><div class="en">Full Professor, Computational Aesthetics<br>
+        <strong>Founding Director</strong>, Computational Aesthetics Laboratory (CALab)<br>
+        <a href="http://www.besti.edu.cn/" target="_blank" rel="noopener">Beijing Electronic Science and Technology Institute (Besti)</a><br>
+        <strong>Head</strong>, AI Culture and Art Laboratory<br>
+        <a href="https://www.bigai.ai/" target="_blank" rel="noopener">Beijing Institute for General Artificial Intelligence (BIGAI)</a></div><div class="zh">计算美学教授<br>
+        <strong>创始人/主任</strong>，计算美学实验室（CALab）<br>
+        <a href="http://www.besti.edu.cn/" target="_blank" rel="noopener">北京电子科技学院</a><br>
+        <strong>负责人</strong>，AI文化艺术实验室<br>
+        <a href="https://www.bigai.ai/" target="_blank" rel="noopener">北京通用人工智能研究院（BIGAI）</a></div></div>
+      <div class="side-links"><div class="en"><p><strong><a href="http://scholar.google.com/citations?user=UGPgvcUAAAA" target="_blank" rel="noopener">My Google Scholar Citation Profile</a></strong><br/><strong><a href="http://arxiv.org/a/jin_x_4" target="_blank" rel="noopener">My ArXiv Homepage</a></strong><br/><strong><a href="http://orcid.org/0000-0003-3873-1653" target="_blank" rel="noopener">My ORCiD:0000-0003-3873-1653</a></strong><br/><strong><a href="https://www.researchgate.net/profile/Xin_Jin26" target="_blank" rel="noopener">My Researchgate Profile</a></strong><br/><strong><a href="http://www.linkedin.com/pub/xin-jin/55/955/102" target="_blank" rel="noopener">My Linkedin Public Profile</a></strong></p></div><div class="zh"><p><strong><a href="http://scholar.google.com/citations?user=UGPgvcUAAAA" target="_blank" rel="noopener">我的 Google Scholar 引用主页</a></strong><br/><strong><a href="http://arxiv.org/a/jin_x_4" target="_blank" rel="noopener">我的 ArXiv 主页</a></strong><br/><strong><a href="http://orcid.org/0000-0003-3873-1653" target="_blank" rel="noopener">我的 ORCiD：0000-0003-3873-1653</a></strong><br/><strong><a href="https://www.researchgate.net/profile/Xin_Jin26" target="_blank" rel="noopener">我的 ResearchGate 主页</a></strong><br/><strong><a href="http://www.linkedin.com/pub/xin-jin/55/955/102" target="_blank" rel="noopener">我的 LinkedIn 公开主页</a></strong></p></div></div>
+      <div class="qr-box"><img src="downloads/pics/WeChat.jpg" alt="CALab WeChat QR"><span>计算美学实验室微信公众号<br>WeChat QRCode of CALab</span></div>
     </div>
-    <footer>
-      
-        
-        
-      
-      <div class="clearfix"></div>
-    </footer>
+    <div class="main-col">
+      <div class="bio">
+        <p><strong>金鑫，博士，教授，博导。</strong>北京电子科技学院计算美学实验室（CALab）主任，北京通用人工智能研究院AI文化艺术实验室负责人、北大-阿里妈妈人工智能创新实验室联合主任、重庆人工智能学院人工智能艺术博士导师团队负责人，中国科学技术大学兼职博导。2013年获得北京航空航天大学计算机博士学位，师从赵沁平院士；2009-10年莲花山计算机视觉研究院访问学生，师从朱松纯教授；2018-19年清华大学访问学者。</p>
+<p>致力于推动计算美学的发展，百度词条“计算美学”创建人。提出摄影、绘画、视频、音乐等艺术领域的系列计算美学模型，其中<strong>AI辅助构图技术落地华为Pura 80系列手机及后续机型，其Ultra型号获得《时代》周刊2025最佳发明称号</strong>。主持国家自然科学基金2项，核心技术应用于中组部、外交部、中兵器、中石化、中电科、中央台等国家部委与央企，承担华为、蚂蚁、字节、阿里等公司的横向科研项目10余项。在多媒体技术、计算机视觉、图像处理、计算机图形学、人工智能等领域的重要学术期刊与会议发表论文100余篇，包括TIP、TMM、TITS、TOMM、SIGGRAPH Asia、ACM MM、AAAI、IJCAI、CVPR、NeurIPS、ICLR等，获最佳学术论文奖4项。获国家发明专利授权70余项、2025年华为技术成果应用奖、2025年度北京图象图形学学会优秀导师奖、2024年国家档案局优秀科技成果三等奖、2023年金海鸥影视荣誉作品杰出技术贡献奖、2023年中国电影美术学会荣誉盛典学术理论贡献奖等，担任2025腾讯视频电视剧《悬镜》AI研发指导。</p>
+        <p><strong>Xin Jin, Ph.D., Professor &amp; Ph.D. Supervisor</strong>, is the head and founder of the Computational Aesthetics Laboratory at Beijing Electronic Science and Technology Institute and the head of the AI Culture and Art Laboratory at the Beijing Institute for General Artificial Intelligence (BIGAI). His primary research interests include computational aesthetics and AI art. He has proposed various computational aesthetics models, datasets, and benchmarks for photography, painting and drawing, video, and music. The AI-assisted composition technology has been deployed in the Huawei Pura 80 Series, one of whose models (the Pura 80 Ultra) has been selected for <em>Time’s Best Inventions of 2025</em>. He has published over 100 papers in leading journals and conferences across multimedia technology, computer vision, image processing, computer graphics, and artificial intelligence, including TIP, TMM, TITS, TOMM, SIGGRAPH Asia, ACM MM, AAAI, IJCAI, CVPR, NeurIPS, and ICLR.</p>
+      </div>
+      <div style="margin-top:14px"><div class="en"><h3>Computational Aesthetics and AI Arts</h3><ul>
+<li>Image, Painting, Video and Music Aesthetic Assessment</li>
+<li>Aesthetic Process Modeling and Aesthetic Brain Perception</li>
+<li>AI-assisted Composition, Photography and Visual Arts Generation</li>
+<li>Multimodal Aesthetic Evaluation and AI Art Creation</li>
+</ul></div><div class="zh"><h3>计算美学与人工智能艺术</h3><ul>
+<li>图像、绘画、视频与音乐美学评价</li>
+<li>审美过程建模与审美脑感知</li>
+<li>AI辅助构图、摄影与视觉艺术生成</li>
+<li>多模态美学评价与人工智能艺术创作</li>
+</ul></div></div>
+      <p class="red" style="margin-top:14px"><span class="en"><strong>Looking for collaboration with researchers from all over the world.</strong></span><span class="zh"><strong>欢迎与世界各地的研究者开展合作。</strong></span></p>
+    </div>
   </div>
-</article>
+  <section id="CONTACT"><h2><span class="en">Contact</span><span class="zh">联系方式</span></h2><div class="sec-body"><div class="en"><p>jinxinbesti (at) foxmail.com, jinxin (at) besti.edu.cn, jinxin (at) bigai.ai<br/>Office: (+86) 010 83635114<br/>NO.7, Fufeng Rd. Fengtai District, Beijing, China, 100070</p></div><div class="zh"><p>jinxinbesti (at) foxmail.com, jinxin (at) besti.edu.cn, jinxin (at) bigai.ai<br/>办公室：(+86) 010 83635114<br/>中国北京市丰台区富丰路7号，邮编 100070</p></div></div></section>
 
-
-
-
-<nav id="pagination">
-  
-  
-  <div class="clearfix"></div>
-</nav></div></div>
-    <aside id="sidebar" class="alignright">
-  <div class="search">
-  <form action="//google.com/search" method="get" accept-charset="utf-8">
-    <input type="search" name="q" results="0" placeholder="Search">
-    <input type="hidden" name="q" value="site:jinxin.me">
-  </form>
+<section id="SURVEYS">
+<h2><span class="en">Computational Aesthetics Surveys &amp; Reports</span><span class="zh">计算美学综述</span></h2>
+<div class="sec-body">
+<ul class="survey-list">
+<li>
+<div class="en"><div class="s-title">Xin Jin. Computational Aesthetics Research Report — December 2026.</div><div class="s-meta">A comprehensive survey of computational aesthetics covering definitions and disciplinary boundaries, historical development, tasks and methods, datasets/benchmarks, representative teams at home and abroad, and open scientific questions.</div></div>
+<div class="zh"><div class="s-title">金鑫。计算美学研究报告-2026年12月</div><div class="s-meta">基于公开资料的系统调研报告，涵盖计算美学的定义与学科边界、发展脉络、任务与方法、数据集与基准、国内外代表性团队及关键科学问题。</div></div>
+<div class="s-links"><a href="surveys/2026-12-computational-aesthetics-report.html" target="_blank" rel="noopener"><span class="en">[Open Report]</span><span class="zh">[打开报告网页]</span></a></div>
+</li>
+<li>
+<div class="en"><div class="s-title">Ganqing Luo, Chuan Li, Liaoruxing Zhang, Xin Jin* (Corresponding Author). Special and General Computational Aesthetics.</div><div class="s-meta">The 2nd CCF China Computational Art Conference (CCAC, Jinan), pp. 256–274, October 17–18, 2026.</div></div>
+<div class="zh"><div class="s-title">罗赣清，李川，张廖如星，金鑫*（通讯作者）。狭义计算美学与广义计算美学。</div><div class="s-meta">第二届CCF中国计算艺术大会（CCAC 济南），pp.256-274，2026年10月17日-18日。</div></div>
+<div class="s-links"><a href="surveys/2026-10-special-and-general-computational-aesthetics.pdf" target="_blank" rel="noopener">[pdf]</a></div>
+</li>
+<li>
+<div class="en"><div class="s-title">Xin Jin, Bin Zhou* (Corresponding Author), Dongqing Zou, Xiaodong Li, Hongbo Sun, Le Wu. Trends in Image Aesthetic Quality Assessment.</div><div class="s-meta">Science &amp; Technology Review, 2018, Vol. 36, No. 9: 36–45; fully reprinted in Xinhua Digest, 2018, No. 18: 843–855 (Chinese Core Journal).</div></div>
+<div class="zh"><div class="s-title">金鑫，周彬*（通讯作者），邹冬青，李晓东，孙红波，吴乐。图像美学质量评价技术发展趋势。</div><div class="s-meta">科技导报，2018年，第36卷，第9期：36-45。新华文摘全文转载，2018年，第18期：843-855（中文核心期刊）。</div></div>
+<div class="s-links"><a href="surveys/2018-image-aesthetic-quality-assessment-trends.pdf" target="_blank" rel="noopener">[pdf]</a><span class="en"> (Xinhua Digest reprinted edition + Science &amp; Technology Review original, merged, 23 pages)</span><span class="zh">（新华文摘转载版 + 科技导报原版合并，共 23 页）</span></div>
+</li>
+</ul>
 </div>
+</section>
 
-  
-
-  
-<div class="widget tag">
-  <h3 class="title">Tags</h3>
-  <ul class="entry">
-  
-    <li><a href="/tags/bio/">bio</a><small>1</small></li>
-  
-  </ul>
+<section id="EDUCATION">
+<h2><span class="en">Education</span><span class="zh">教育经历</span></h2>
+<div class="sec-body">
+<div class="en"><ul>
+<li><strong>Sep. 2006 – Jun. 2013</strong> — <strong>Ph.D. in Computer Application Technology</strong>, <a href="http://vrlab.buaa.edu.cn/" target="_blank" rel="noopener">State Key Laboratory of Virtual Reality Technology and Systems</a>, <a href="http://scse.buaa.edu.cn" target="_blank" rel="noopener">School of Computer Science and Engineering</a>, <a href="http://www.buaa.edu.cn" target="_blank" rel="noopener">Beihang University (BUAA)</a><br>Supervisor: <a href="http://www.informatik.uni-trier.de/~ley/pers/hd/z/Zhao:Qinping" target="_blank" rel="noopener">Prof. Qinping Zhao</a> (Academician of the Chinese Academy of Engineering)</li>
+<li><strong>Mar. 2009 – Mar. 2010</strong> — <strong>Visiting Student</strong>, Computational Visual Arts Group, Lotus Hill Institute for Computer Vision and Information Science (LHI)<br>Supervisor: <a href="https://zhusongchun.net/" target="_blank" rel="noopener">Prof. Song-Chun Zhu</a> (<a href="https://www.ucla.edu/" target="_blank" rel="noopener">UCLA</a>)</li>
+<li><strong>Sep. 2002 – Jun. 2006</strong> — <strong>B.Eng. in Computer Science and Technology</strong>, <a href="http://cist.buct.edu.cn/" target="_blank" rel="noopener">College of Information Science &amp; Technology</a>, <a href="http://www.buct.edu.cn/" target="_blank" rel="noopener">Beijing University of Chemical Technology (BUCT)</a></li>
+</ul></div><div class="zh"><ul>
+<li><strong>2006.09－2013.06</strong>　北京航空航天大学，计算机学院，虚拟现实技术与系统全国重点实验室，计算机应用技术专业，工学博士，导师：赵沁平院士</li>
+<li><strong>2009.03－2010.03</strong>　莲花山计算机视觉和信息科学研究院，计算视觉艺术组，访问学生，导师：<a href="https://zhusongchun.net/" target="_blank" rel="noopener">朱松纯教授</a>（<a href="https://www.ucla.edu/" target="_blank" rel="noopener">UCLA</a>）</li>
+<li><strong>2002.09－2006.06</strong>　北京化工大学，信息科学与技术学院，计算机科学与技术专业，工学学士</li>
+</ul></div>
 </div>
+</section>
 
-</aside>
-    <div class="clearfix"></div>
-  </div>
-  <footer id="footer" class="inner"><div class="alignleft">
-  
-  &copy; 2022 Xin Jin
-  
+<section id="EXPERIENCES">
+<h2><span class="en">Experiences</span><span class="zh">工作经历</span></h2>
+<div class="sec-body"><div class="en"><h3>Academic Positions</h3>
+<ul>
+<li><strong>Dec. 2024 – Present</strong> — <strong>Professor</strong>, Department of Cyberspace Security, <a href="http://www.besti.edu.cn/" target="_blank" rel="noopener">Beijing Electronic Science and Technology Institute (Besti)</a></li>
+<li><strong>Dec. 2018 – Dec. 2024</strong> — <strong>Associate Professor</strong>, Department of Cyberspace Security, <a href="http://www.besti.edu.cn/" target="_blank" rel="noopener">Beijing Electronic Science and Technology Institute (Besti)</a></li>
+<li><strong>Jul. 2013 – Dec. 2018</strong> — <strong>Lecturer</strong>, Department of Computer Science and Technology, <a href="http://www.besti.edu.cn/" target="_blank" rel="noopener">Beijing Electronic Science and Technology Institute (Besti)</a></li>
+<li><strong>Sep. 2024 – Present</strong> — <strong>Discipline Inspection Commissioner</strong>, Faculty Party Branch, Department of Cyberspace Security, <a href="http://www.besti.edu.cn/" target="_blank" rel="noopener">Beijing Electronic Science and Technology Institute (Besti)</a></li>
+<li><strong>Apr. 2023 – Jun. 2026</strong> — <strong>Director</strong>, Content Security Teaching and Research Section, Department of Cyberspace Security, <a href="http://www.besti.edu.cn/" target="_blank" rel="noopener">Beijing Electronic Science and Technology Institute (Besti)</a></li>
+<li><strong>Jul. 2013 – Present</strong> — <strong>Founder &amp; Director</strong>, Computational Aesthetics Laboratory (CALab), <a href="http://www.besti.edu.cn/" target="_blank" rel="noopener">Beijing Electronic Science and Technology Institute (Besti)</a></li>
+</ul>
+<h3>Important Academic Appointments &amp; Cross-Platform Positions</h3>
+<ul>
+<li><strong>Dec. 2026 – Present</strong> — <strong>Adjunct Ph.D. Supervisor</strong>, <a href="https://www.ustc.edu.cn/" target="_blank" rel="noopener">University of Science and Technology of China (USTC)</a></li>
+<li><strong>Apr. 2026 – Present</strong> — <strong>Co-Director</strong>, PKU–Alimama Joint Laboratory of AI Innovation</li>
+<li><strong>Mar. 2026 – Present</strong> — <strong>Head</strong>, AI Art Ph.D. Supervisor Group, Chongqing Institute of Artificial Intelligence</li>
+<li><strong>Sep. 2025 – Present</strong> — <strong>Joint Ph.D. Supervisor</strong>, Talent Training Program of the Collaborative Consortium for General Artificial Intelligence</li>
+<li><strong>Sep. 2025 – Present</strong> — <strong>Head</strong>, AI Culture and Art Laboratory, <a href="https://www.bigai.ai/" target="_blank" rel="noopener">Beijing Institute for General Artificial Intelligence (BIGAI)</a> (reporting to Prof. Song-Chun Zhu, President)</li>
+<li><strong>May 2022 – Aug. 2025</strong> — <strong>Head</strong>, Music Artificial Intelligence Group, Beijing Institute for General Artificial Intelligence (BIGAI) (reporting to Prof. Song-Chun Zhu, President)</li>
+<li><strong>Jul. 2018 – Jul. 2019</strong> — <strong>Visiting Scholar</strong>, Department of Automation, <a href="https://www.tsinghua.edu.cn/" target="_blank" rel="noopener">Tsinghua University</a> (host: Prof. Yebin Liu)</li>
+</ul>
+</div><div class="zh"><h3>工作经历</h3>
+<ul>
+<li><strong>2024.12至今</strong>　北京电子科技学院，网络空间安全系，教授</li>
+<li><strong>2018.12－2024.12</strong>　北京电子科技学院，网络空间安全系，副教授</li>
+<li><strong>2013.07－2018.12</strong>　北京电子科技学院，计算机科学与技术系，讲师</li>
+<li><strong>2024.09至今</strong>　北京电子科技学院，网络空间安全系，教工党支部纪检委员</li>
+<li><strong>2023.04－2026.06</strong>　北京电子科技学院，网络空间安全系，内容安全教研室主任</li>
+<li><strong>2013.07至今</strong>　北京电子科技学院，计算美学实验室（CALab）创始人/主任</li>
+</ul>
+<h3>重要学术兼职与跨平台任职</h3>
+<ul>
+<li><strong>2026.12至今</strong>　中国科学技术大学兼职博导</li>
+<li><strong>2026.04至今</strong>　北大-阿里妈妈人工智能创新联合实验室联合主任</li>
+<li><strong>2026.03至今</strong>　重庆人工智能学院人工智能艺术博士导师组负责人</li>
+<li><strong>2025.09至今</strong>　通用人工智能协同攻关合作体人才培养计划联培导师（博士生导师）</li>
+<li><strong>2025.09至今</strong>　北京通用人工智能研究院AI文化艺术实验室负责人，汇报人：朱松纯院长</li>
+<li><strong>2022.05－2025.08</strong>　北京通用人工智能研究院音乐人工智能组负责人，汇报人：朱松纯院长</li>
+<li><strong>2018.07－2019.07</strong>　清华大学，自动化系，访问学者，合作导师：刘烨斌教授</li>
+</ul></div></div>
+</section>
+
+<section id="THESIS">
+<h2><span class="en">Ph.D Thesis</span><span class="zh">博士学位论文</span></h2>
+<div class="sec-body">
+<div class="en"><p>Perceiving and Representing Artistic Illumination of Face Images (in Chinese). Xin Jin, Beihang University, June, 2013. <strong><a href="downloads/papers/000-PhD/PhDThesis-XinJin-HD.pdf" target="_blank" rel="noopener">[Pdf-HD]</a></strong>(58.3MB) <strong><a href="downloads/papers/000-PhD/PhDThesis-XinJin-LR.pdf" target="_blank" rel="noopener">[Pdf-LR]</a></strong>(3.67MB)</p></div><div class="zh"><p>《人脸图像艺术光照的感知与表示》（中文），金鑫，北京航空航天大学，2013年6月。<strong><a href="downloads/papers/000-PhD/PhDThesis-XinJin-HD.pdf" target="_blank" rel="noopener">[高清PDF]</a></strong>(58.3MB) <strong><a href="downloads/papers/000-PhD/PhDThesis-XinJin-LR.pdf" target="_blank" rel="noopener">[压缩PDF]</a></strong>(3.67MB)</p></div>
 </div>
-<div class="clearfix"></div></footer>
-  <script src="//ajax.googleapis.com/ajax/libs/jquery/2.0.3/jquery.min.js"></script>
-<script src="/js/jquery.imagesloaded.min.js"></script>
-<script src="/js/gallery.js"></script>
+</section>
 
+<section id="PUBLICATIONS">
+<h2><span class="en">Selected Publications</span><span class="zh">代表性论文</span></h2>
+<div class="sec-body">
+<div class="filter"><input type="text" id="pubFilter" placeholder="Filter by title / venue / year…"><span class="hint"><span class="en">44 selected papers</span><span class="zh">44 篇代表性论文</span></span></div><ol class="pub-list"><li class="pub-item" id="PUB-44">
+<div class="pub-thumb"><img src="downloads/pics/AAAI2027_BeyondTheBeat.png" alt="" loading="lazy"></div>
+<div class="pub-meta">
+<div class="pub-title">Beyond the Beat: Integrating Lyrics and Music for Emotion and Semantic Aware Dance Generation</div>
+<div class="pub-authors">Xinhao Cai, Minghang Zheng, <strong>Xin Jin</strong>, Song-Chun Zhu, Yang Liu</div>
+<div class="pub-venue">Annual AAAI Conference on Artificial Intelligence (<strong>AAAI</strong>), Montréal, Canada, 16–23 February, 2027</div>
+<div class="pub-extras"><strong>CCF-A</strong>, Top International Conference on Artificial Intelligence</div>
 
+<div class="pub-links"><a href="papers/44-beyond-the-beat-integrating-lyrics-and-music.html" target="_blank" rel="noopener"><strong>[Project Page]</strong></a> <strong><a href="downloads/bibtex/pub_44.bib" target="_blank" rel="noopener">[Bibtex]</a></strong></div>
+</div>
+</li>
+<li class="pub-item" id="PUB-01">
+<div class="pub-thumb"><img src="downloads/pics/teaser_01.png" alt="" loading="lazy"></div>
+<div class="pub-meta">
+<div class="pub-title">VAC-Bench: From Text Similarity to Norm Conformance in Video Aesthetic Captioning Evaluation</div>
+<div class="pub-authors">Tengfei Shi, Zhenyu Wu, Qianqian Qiao, Hong Mo, Wenfeng Song, Xuehao Wang, Heng Huang, Yihang Bo, Han Sun, Xin Jin*, Aimin Hao</div>
+<div class="pub-venue">ACM International Conference on Multimedia (ACM MM), Rio de Janeiro, Brazil, 10–14 November, 2026</div>
+<div class="pub-extras">CCF-A</div>
 
+<div class="pub-links"><a href="papers/01-vac-bench-from-text-similarity-to-norm-conforman.html" target="_blank" rel="noopener"><strong>[Project Page]</strong></a> <a href="downloads/papers/01-vac-bench-from-text-similarity-to-norm-con.pdf" target="_blank" rel="noopener">[pdf]</a>(6.4MB) <strong><a href="downloads/bibtex/pub_01.bib" target="_blank" rel="noopener">[Bibtex]</a></strong></div>
+</div>
+</li>
+<li class="pub-item" id="PUB-41">
+<div class="pub-thumb"><img src="downloads/pics/teaser_41.png" alt="" loading="lazy"></div>
+<div class="pub-meta">
+<div class="pub-title">SCOPE: Lightweight and Interpretable Portrait Aesthetic QoE Assessment via Explicit Attributes</div>
+<div class="pub-authors">Huirong Zhu, <strong>Xin Jin*</strong>, Yunfei He, Zhengqiao Liu</div>
+<div class="pub-venue">The 4th Workshop on Quality of Experience in Visual Multimedia Applications (QoEVMA), <strong>ACM International Conference on Multimedia (ACM MM)</strong>, Rio de Janeiro, Brazil, 10–14 November, 2026</div>
+<div class="pub-extras"><strong>Best Paper Award</strong> · CCF-A</div>
+<div class="pub-links"><a href="downloads/papers/41-scope-lightweight-and-interpretable-portrait-aes.pdf" target="_blank" rel="noopener">[pdf]</a>(3.61MB) <a href="papers/41-scope-lightweight-and-interpretable-portrait-aest.html" target="_blank" rel="noopener"><strong>[Project Page]</strong></a> <strong><a href="downloads/bibtex/pub_02.bib" target="_blank" rel="noopener">[Bibtex]</a></strong></div>
+</div>
+</li>
+<li class="pub-item" id="PUB-06">
+<div class="pub-thumb"><img src="downloads/pics/teaser_06.png" alt="" loading="lazy"></div>
+<div class="pub-meta">
+<div class="pub-title">Music-to-Dance Generation via Atomic Movements</div>
+<div class="pub-authors">Xinhao Cai, Yixuan Sun, Minghang Zheng, Qingchao Chen, Xin Jin, Song-Chun Zhu, Yang Liu</div>
+<div class="pub-venue">European Conference on Computer Vision (ECCV), Malmö, Sweden, 8–12 September, 2026</div>
+<div class="pub-extras">CCF-B</div>
 
-<link rel="stylesheet" href="/fancybox/jquery.fancybox.css" media="screen" type="text/css">
-<script src="/fancybox/jquery.fancybox.pack.js"></script>
-<script type="text/javascript">
-(function($){
-  $('.fancybox').fancybox();
-})(jQuery);
+<div class="pub-links"><a href="papers/06-music-to-dance-generation-via-atomic-movements.html" target="_blank" rel="noopener"><strong>[Project Page]</strong></a> <a href="https://arxiv.org/abs/2607.13978" target="_blank" rel="noopener">[arXiv]</a>(2607.13978) <a href="downloads/papers/06-music-to-dance-generation-via-atomic-movem.pdf" target="_blank" rel="noopener">[pdf]</a>(2.8MB) <strong><a href="downloads/bibtex/pub_03.bib" target="_blank" rel="noopener">[Bibtex]</a></strong></div>
+</div>
+</li>
+<li class="pub-item" id="PUB-05">
+<div class="pub-thumb"><img src="downloads/pics/teaser_05.png" alt="" loading="lazy"></div>
+<div class="pub-meta">
+<div class="pub-title">VGA-BenchV2: An Expanded Unified Benchmark and Multi-Model Framework for Evaluating Video Aesthetics and Generation Quality</div>
+<div class="pub-authors">Longteng Jiang, Dandan Zheng, Qianqian Qiao, Heng Huang, Huaye Wang, Yihang Bo, Bao Peng, Jingdong Chen*, Jun Zhou, Xin Jin*</div>
+<div class="pub-venue">International Joint Conference on Artificial Intelligence (IJCAI), Bremen, Germany, 15–21 August, 2026</div>
+<div class="pub-extras">CCF-B</div>
+
+<div class="pub-links"><a href="papers/05-vga-benchv2-an-expanded-unified-benchmark-and-mu.html" target="_blank" rel="noopener"><strong>[Project Page]</strong></a> <a href="https://arxiv.org/abs/2608.25452" target="_blank" rel="noopener">[arXiv]</a>(2608.25452) <a href="downloads/papers/05-vga-benchv2-an-expanded-unified-benchmark.pdf" target="_blank" rel="noopener">[pdf]</a>(13.3MB) <strong><a href="downloads/bibtex/pub_04.bib" target="_blank" rel="noopener">[Bibtex]</a></strong></div>
+</div>
+</li>
+<li class="pub-item" id="PUB-07">
+<div class="pub-thumb"><img src="downloads/pics/teaser_07.png" alt="" loading="lazy"></div>
+<div class="pub-meta">
+<div class="pub-title">Better Composition: Photography Guidance by Simple Instructions</div>
+<div class="pub-authors">Liaoruxing Zhang, Wenbo Yuan, Xin Jin*, Shurong Jiang, Longteng Jiang</div>
+<div class="pub-venue">IEEE International Conference on Multimedia &amp; Expo (ICME), Bangkok, Thailand, 5–9 July, 2026</div>
+<div class="pub-extras">CCF-B</div>
+
+<div class="pub-links"><a href="papers/07-better-composition-photography-guidance-by-simpl.html" target="_blank" rel="noopener"><strong>[Project Page]</strong></a> <a href="downloads/papers/07-better-composition-photography-guidance-by.pdf" target="_blank" rel="noopener">[pdf]</a>(19.8MB) <strong><a href="downloads/bibtex/pub_05.bib" target="_blank" rel="noopener">[Bibtex]</a></strong></div>
+</div>
+</li>
+<li class="pub-item" id="PUB-02">
+<div class="pub-thumb"><img src="downloads/pics/teaser_02.png" alt="" loading="lazy"></div>
+<div class="pub-meta">
+<div class="pub-title">VGA-Bench: A Unified Benchmark and Multi-Model Framework for Video Aesthetics and Generation Quality Evaluation</div>
+<div class="pub-authors">Longteng Jiang, Dandan Zheng, Qianqian Qiao, Heng Huang, Huaye Wang, Yihang Bo, Bao Peng, Jingdong Chen*, Jun Zhou, Xin Jin*</div>
+<div class="pub-venue">IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), Denver, USA, 3–7 June, 2026</div>
+<div class="pub-extras">CCF-A</div>
+
+<div class="pub-links"><a href="papers/02-vga-bench-a-unified-benchmark-and-multi-model-fr.html" target="_blank" rel="noopener"><strong>[Project Page]</strong></a> <a href="https://arxiv.org/abs/2604.10127" target="_blank" rel="noopener">[arXiv]</a>(2604.10127) <a href="downloads/papers/02-vga-bench-a-unified-benchmark-and-multi-mo.pdf" target="_blank" rel="noopener">[pdf]</a>(3.2MB) <strong><a href="downloads/bibtex/pub_06.bib" target="_blank" rel="noopener">[Bibtex]</a></strong></div>
+</div>
+</li>
+<li class="pub-item" id="PUB-03">
+<div class="pub-thumb"><img src="downloads/pics/teaser_03.png" alt="" loading="lazy"></div>
+<div class="pub-meta">
+<div class="pub-title">Learning AND–OR Templates for Compositional Representation in Art and Design</div>
+<div class="pub-authors">Liaoruxing Zhang, Xin Jin*, Wenbo Yuan, Chenyu Fan, Song-Chun Zhu</div>
+<div class="pub-venue">International Conference on Learning Representations (ICLR), Rio de Janeiro, Brazil, 23–27 April, 2026</div>
+<div class="pub-extras">CCF-A</div>
+
+<div class="pub-links"><a href="papers/03-learning-and-or-templates-for-compositional-repr.html" target="_blank" rel="noopener"><strong>[Project Page]</strong></a> <a href="downloads/papers/03-learning-and-or-templates-for-compositiona.pdf" target="_blank" rel="noopener">[pdf]</a>(45.0MB) <strong><a href="downloads/bibtex/pub_07.bib" target="_blank" rel="noopener">[Bibtex]</a></strong></div>
+</div>
+</li>
+<li class="pub-item" id="PUB-04">
+<div class="pub-thumb"><img src="downloads/pics/teaser_04.png" alt="" loading="lazy"></div>
+<div class="pub-meta">
+<div class="pub-title">Video Echoed in Music: Semantic, Temporal, and Rhythmic Alignment for Video-to-Music Generation</div>
+<div class="pub-authors">Xinyi Tong, Yiran Zhu, Jishang Chen, Chunru Zhan, Tianle Wang, Sirui Zhang, Nian Liu, Tiezheng Ge, Duo Xu, Xin Jin, Feng Yu, Song-Chun Zhu</div>
+<div class="pub-venue">AAAI Conference on Artificial Intelligence (AAAI), Oral, Singapore, 20–27 January, 2026</div>
+<div class="pub-extras">CCF-A</div>
+
+<div class="pub-links"><a href="papers/04-video-echoed-in-music-semantic-temporal-and-rhyt.html" target="_blank" rel="noopener"><strong>[Project Page]</strong></a> <a href="https://arxiv.org/abs/2511.09585" target="_blank" rel="noopener">[arXiv]</a>(2511.09585) <a href="downloads/papers/04-video-echoed-in-music-semantic-temporal-an.pdf" target="_blank" rel="noopener">[pdf]</a>(3.0MB) <strong><a href="downloads/bibtex/pub_08.bib" target="_blank" rel="noopener">[Bibtex]</a></strong></div>
+</div>
+</li>
+<li class="pub-item" id="PUB-08">
+<div class="pub-thumb"><img src="downloads/pics/teaser_08.png" alt="" loading="lazy"></div>
+<div class="pub-meta">
+<div class="pub-title">VADB: A Large-Scale Video Aesthetic Database with Professional and Multi-Dimensional Annotations</div>
+<div class="pub-authors">Qianqian Qiao, Dandan Zheng, Yihang Bo, Bao Peng, Heng Huang, Longteng Jiang, Huaye Wang, Jingdong Chen, Jun Zhou, Xin Jin</div>
+<div class="pub-venue">Advances in Neural Information Processing Systems (NeurIPS), Datasets and Benchmarks Track, San Diego, USA, 2–7 December, 2025</div>
+<div class="pub-extras">CCF-A</div>
+
+<div class="pub-links"><a href="papers/08-vadb-a-large-scale-video-aesthetic-database-with.html" target="_blank" rel="noopener"><strong>[Project Page]</strong></a> <a href="https://arxiv.org/abs/2510.25238" target="_blank" rel="noopener">[arXiv]</a>(2510.25238) <a href="downloads/papers/08-vadb-a-large-scale-video-aesthetic-databas.pdf" target="_blank" rel="noopener">[pdf]</a>(31.5MB) <strong><a href="downloads/bibtex/pub_09.bib" target="_blank" rel="noopener">[Bibtex]</a></strong></div>
+</div>
+</li>
+<li class="pub-item" id="PUB-09">
+<div class="pub-thumb"><img src="downloads/pics/teaser_09.png" alt="" loading="lazy"></div>
+<div class="pub-meta">
+<div class="pub-title">APDDv2: Aesthetics of Paintings and Drawings Dataset with Artist Labeled Scores and Comments</div>
+<div class="pub-authors">Xin Jin, Qianqian Qiao, Yi Lu, Huaye Wang, Heng Huang, Shan Gao, Jianfei Liu, Rui Li</div>
+<div class="pub-venue">Advances in Neural Information Processing Systems (NeurIPS), Datasets and Benchmarks Track, Vancouver, Canada, 9–15 December, 2024</div>
+<div class="pub-extras">CCF-A</div>
+
+<div class="pub-links"><a href="papers/09-apddv2-aesthetics-of-paintings-and-drawings-data.html" target="_blank" rel="noopener"><strong>[Project Page]</strong></a> <a href="https://arxiv.org/abs/2411.08545" target="_blank" rel="noopener">[arXiv]</a>(2411.08545) <a href="downloads/papers/09-apddv2-aesthetics-of-paintings-and-drawing.pdf" target="_blank" rel="noopener">[pdf]</a>(35.9MB) <strong><a href="downloads/bibtex/pub_10.bib" target="_blank" rel="noopener">[Bibtex]</a></strong></div>
+</div>
+</li>
+<li class="pub-item" id="PUB-12">
+<div class="pub-thumb"><img src="downloads/pics/teaser_12.png" alt="" loading="lazy"></div>
+<div class="pub-meta">
+<div class="pub-title">Dance Montage through Style Transfer and Music Generation</div>
+<div class="pub-authors">Minyan Luo, Yuxin Zhang, Peng Xu, Tianle Wang, Yihang Bo, Xin Jin, Weiming Dong</div>
+<div class="pub-venue">ACM SIGGRAPH Asia, Art Papers, Tokyo, Japan, 3–6 December, 2024</div>
+<div class="pub-extras">CCF-A</div>
+
+<div class="pub-links"><a href="papers/12-dance-montage-through-style-transfer-and-music-g.html" target="_blank" rel="noopener"><strong>[Project Page]</strong></a> <a href="downloads/papers/12-dance-montage-through-style-transfer-and-m.pdf" target="_blank" rel="noopener">[pdf]</a>(6.2MB) <strong><a href="downloads/bibtex/pub_11.bib" target="_blank" rel="noopener">[Bibtex]</a></strong></div>
+</div>
+</li>
+<li class="pub-item" id="PUB-13">
+<div class="pub-thumb"><img src="downloads/pics/teaser_13.png" alt="" loading="lazy"></div>
+<div class="pub-meta">
+<div class="pub-title">Unlimited Vision: Professional Composition by Yourself</div>
+<div class="pub-authors">Xin Jin, Liaoruxing Zhang*, Longteng Jiang, Dandan Li</div>
+<div class="pub-venue">ACM International Conference on Multimedia (ACM MM), Melbourne, Australia, pp.11264–11266, 28 October–1 November, 2024</div>
+<div class="pub-extras">CCF-A</div>
+
+<div class="pub-links"><a href="papers/13-unlimited-vision-professional-composition-by-you.html" target="_blank" rel="noopener"><strong>[Project Page]</strong></a> <a href="downloads/papers/13-unlimited-vision-professional-composition.pdf" target="_blank" rel="noopener">[pdf]</a>(6.3MB) <strong><a href="downloads/bibtex/pub_12.bib" target="_blank" rel="noopener">[Bibtex]</a></strong></div>
+</div>
+</li>
+<li class="pub-item" id="PUB-10">
+<div class="pub-thumb"><img src="downloads/pics/teaser_10.png" alt="" loading="lazy"></div>
+<div class="pub-meta">
+<div class="pub-title">Paintings and Drawings Aesthetics Assessment with Rich Attributes for Various Artistic Categories</div>
+<div class="pub-authors">Xin Jin, Qianqian Qiao, Yi Lu, Huaye Wang, Shan Gao, Heng Huang, Guangdong Li</div>
+<div class="pub-venue">International Joint Conference on Artificial Intelligence (IJCAI), Jeju, South Korea, 3–9 August, 2024</div>
+<div class="pub-extras">CCF-B</div>
+
+<div class="pub-links"><a href="papers/10-paintings-and-drawings-aesthetics-assessment-wit.html" target="_blank" rel="noopener"><strong>[Project Page]</strong></a> <a href="https://arxiv.org/abs/2405.02982" target="_blank" rel="noopener">[arXiv]</a>(2405.02982) <a href="downloads/papers/10-paintings-and-drawings-aesthetics-assessme.pdf" target="_blank" rel="noopener">[pdf]</a>(10.9MB) <strong><a href="downloads/bibtex/pub_13.bib" target="_blank" rel="noopener">[Bibtex]</a></strong></div>
+</div>
+</li>
+<li class="pub-item" id="PUB-11">
+<div class="pub-thumb"><img src="downloads/pics/teaser_11.png" alt="" loading="lazy"></div>
+<div class="pub-meta">
+<div class="pub-title">Diff-BGM: A Diffusion Model for Video Background Music Generation</div>
+<div class="pub-authors">Sizhe Li, Yiming Qin, Minghang Zheng, Xin Jin, Yang Liu</div>
+<div class="pub-venue">IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), Seattle, USA, 17–21 June, 2024</div>
+<div class="pub-extras">CCF-A</div>
+
+<div class="pub-links"><a href="papers/11-diff-bgm-a-diffusion-model-for-video-background-.html" target="_blank" rel="noopener"><strong>[Project Page]</strong></a> <a href="https://arxiv.org/abs/2405.11913" target="_blank" rel="noopener">[arXiv]</a>(2405.11913) <a href="downloads/papers/11-diff-bgm-a-diffusion-model-for-video-backg.pdf" target="_blank" rel="noopener">[pdf]</a>(1.9MB) <strong><a href="downloads/bibtex/pub_14.bib" target="_blank" rel="noopener">[Bibtex]</a></strong></div>
+</div>
+</li>
+<li class="pub-item" id="PUB-14">
+<div class="pub-thumb"><img src="downloads/pics/teaser_14.png" alt="" loading="lazy"></div>
+<div class="pub-meta">
+<div class="pub-title">An Order-Complexity Aesthetic Assessment Model for Aesthetic-aware Music Recommendation</div>
+<div class="pub-authors">Xin Jin, Wu Zhou, Jinyu Wang, Duo Xu*, Yongsen Zheng</div>
+<div class="pub-venue">ACM International Conference on Multimedia (ACM MM), Ottawa, Canada, pp.6938–6947, 29 October–3 November, 2023</div>
+<div class="pub-extras">CCF-A</div>
+
+<div class="pub-links"><a href="papers/14-an-order-complexity-aesthetic-assessment-model-f.html" target="_blank" rel="noopener"><strong>[Project Page]</strong></a> <a href="https://arxiv.org/abs/2402.08300" target="_blank" rel="noopener">[arXiv]</a>(2402.08300) <a href="downloads/papers/14-an-order-complexity-aesthetic-assessment-m.pdf" target="_blank" rel="noopener">[pdf]</a>(2.1MB) <strong><a href="downloads/bibtex/pub_15.bib" target="_blank" rel="noopener">[Bibtex]</a></strong></div>
+</div>
+</li>
+<li class="pub-item" id="PUB-15">
+<div class="pub-thumb"><img src="downloads/pics/teaser_15.png" alt="" loading="lazy"></div>
+<div class="pub-meta">
+<div class="pub-title">Aesthetics-Driven Virtual Time-Lapse Photography Generation</div>
+<div class="pub-authors">Lihua Lu, Hui Wei, Xin Jin*, YiHao Zhang, Boyan Dong, Longteng Jiang, Xiaohui Zhang, Ruyang Li, Yaqian Zhao</div>
+<div class="pub-venue">ACM International Conference on Multimedia (ACM MM), Ottawa, Canada, pp.8534–8542, 29 October–3 November, 2023</div>
+<div class="pub-extras">CCF-A</div>
+
+<div class="pub-links"><a href="papers/15-aesthetics-driven-virtual-time-lapse-photography.html" target="_blank" rel="noopener"><strong>[Project Page]</strong></a> <a href="downloads/papers/15-aesthetics-driven-virtual-time-lapse-photo.pdf" target="_blank" rel="noopener">[pdf]</a>(3.4MB) <strong><a href="downloads/bibtex/pub_16.bib" target="_blank" rel="noopener">[Bibtex]</a></strong></div>
+</div>
+</li>
+<li class="pub-item" id="PUB-42">
+<div class="pub-thumb"><img src="downloads/pics/teaser_42.png" alt="" loading="lazy"></div>
+<div class="pub-meta">
+<div class="pub-title">Image Recoloring for Color Blindness Considering Naturalness and Harmony</div>
+<div class="pub-authors"><strong>Xin Jin</strong>, Yiqing Rong, Dongqing Zou, Wu Zhou, Xiaokun Zhang</div>
+<div class="pub-venue">The 8th International Symposium on Artificial Intelligence and Robotics (<strong>ISAIR</strong>), Beijing, China, 21–22 October, 2023</div>
+<div class="pub-extras"><strong>Best Presentation Award</strong></div>
+<div class="pub-links"><a href="downloads/papers/42-image-recoloring-for-color-blindness-considering.pdf" target="_blank" rel="noopener">[pdf]</a>(0.44MB) <a href="papers/42-image-recoloring-for-color-blindness-considering-naturalness-and-harmony.html" target="_blank" rel="noopener"><strong>[Project Page]</strong></a> <strong><a href="downloads/bibtex/pub_17.bib" target="_blank" rel="noopener">[Bibtex]</a></strong></div>
+</div>
+</li>
+<li class="pub-item" id="PUB-17">
+<div class="pub-thumb"><img src="downloads/pics/teaser_17.png" alt="" loading="lazy"></div>
+<div class="pub-meta">
+<div class="pub-title">An Order-Complexity Model for Aesthetic Quality Assessment of Symbolic Homophony Music Scores</div>
+<div class="pub-authors">Xin Jin, Wu Zhou, Jinyu Wang, Duo Xu*, Yiqing Rong, Shuai Cui</div>
+<div class="pub-venue">IEEE International Conference on Multimedia &amp; Expo (ICME), Brisbane, Australia, pp.1289–1294, 10–14 July, 2023</div>
+<div class="pub-extras">CCF-B</div>
+
+<div class="pub-links"><a href="papers/17-an-order-complexity-model-for-aesthetic-quality-.html" target="_blank" rel="noopener"><strong>[Project Page]</strong></a> <a href="https://arxiv.org/abs/2301.05908" target="_blank" rel="noopener">[arXiv]</a>(2301.05908) <a href="downloads/papers/17-an-order-complexity-model-for-aesthetic-qu.pdf" target="_blank" rel="noopener">[pdf]</a>(1.6MB) <strong><a href="downloads/bibtex/pub_18.bib" target="_blank" rel="noopener">[Bibtex]</a></strong></div>
+</div>
+</li>
+<li class="pub-item" id="PUB-16">
+<div class="pub-thumb"><img src="downloads/pics/teaser_16.png" alt="" loading="lazy"></div>
+<div class="pub-meta">
+<div class="pub-title">Aesthetic Attribute Assessment of Images Numerically on Mixed Multi-attribute Datasets</div>
+<div class="pub-authors">Xin Jin, Xinning Li, Hao Lou*, Chenyu Fan, Qiang Deng, Chaoen Xiao*, Shuai Cui, Amit Kumar Singh</div>
+<div class="pub-venue">ACM Transactions on Multimedia Computing, Communications, and Applications (TOMM), Vol. 18, No. 3s, pp.1–16, 20 March 2023</div>
+<div class="pub-extras">CCF-B</div>
+
+<div class="pub-links"><a href="papers/16-aesthetic-attribute-assessment-of-images-numeric.html" target="_blank" rel="noopener"><strong>[Project Page]</strong></a> <a href="https://arxiv.org/abs/2207.01806" target="_blank" rel="noopener">[arXiv]</a>(2207.01806) <a href="downloads/papers/16-aesthetic-attribute-assessment-of-images-n.pdf" target="_blank" rel="noopener">[pdf]</a>(6.7MB) <strong><a href="downloads/bibtex/pub_19.bib" target="_blank" rel="noopener">[Bibtex]</a></strong></div>
+</div>
+</li>
+<li class="pub-item" id="PUB-18">
+<div class="pub-thumb"><img src="downloads/pics/MM2022.jpg" alt="" loading="lazy"></div>
+<div class="pub-meta">
+<div class="pub-title"><strong>Attribute Controllable Beautiful Caucasian Face Generation by Aesthetics Driven Reinforcement Learning</strong></div>
+<div class="pub-authors"><strong>Xin Jin</strong>, Shu Zhao, Le Zhang*, Xin Zhao, Qiang Deng, Chaoen Xiao</div>
+<div class="pub-venue">ACM International Conference on Multimedia (<strong>ACM MM</strong>), Lisbon, Portugal. 10-14 October, 2022</div>
+<div class="pub-extras">Technical Demos and Videos Program Track &nbsp;·&nbsp; <strong>CCF-A</strong>, Top Conference on Multimedia</div>
+<div class="pub-links"><strong><a href="downloads/papers/036-MM2022/BeautifulFace.pdf" target="_blank" rel="noopener">[pdf]</a></strong>(2.11MB) <strong><a href="https://arxiv.org/abs/2208.04517" target="_blank" rel="noopener">[arXiv]</a></strong>(2208.04517) <strong><a href="downloads/papers/036-MM2022/BeautifulFace.mp4" target="_blank" rel="noopener">[mp4]</a></strong>(96MB) <strong><a href="downloads/bibtex/pub_20.bib" target="_blank" rel="noopener">[Bibtex]</a></strong><br/>  <a href="papers/18-attribute-controllable-beautiful-caucasian-face-.html" target="_blank" rel="noopener"><strong>[Project Page]</strong></a></div>
+</div>
+</li>
+<li class="pub-item" id="PUB-19">
+<div class="pub-thumb"><img src="downloads/pics/MM2021b.jpg" alt="" loading="lazy"></div>
+<div class="pub-meta">
+<div class="pub-title"><strong>Focusing on Persons: Colorizing Old Images Learning from Modern Historical Movies</strong></div>
+<div class="pub-authors"><strong>Xin Jin</strong>, Zhonglan Li, Ke Liu, Dongqing Zou*, Xiaodong Li, Xingfan Zhu, Ziyin Zhou, Qilong Sun, Qingyu Liu</div>
+<div class="pub-venue">ACM International Conference on Multimedia (<strong>ACM MM</strong>), Chengdu, China, 20-24 Oct. 2021.</div>
+<div class="pub-extras">Industrial Track &nbsp;·&nbsp; <strong>CCF-A</strong>, Top Conference on Multimedia</div>
+<div class="pub-links"><strong><a href="downloads/papers/035-MM2021b/HistoryNet.pdf" target="_blank" rel="noopener">[pdf]</a></strong>(2.11MB) <strong><a href="https://arxiv.org/abs/2108.06515" target="_blank" rel="noopener">[arXiv]</a></strong>(2108.06515) <strong><a href="downloads/bibtex/pub_21.bib" target="_blank" rel="noopener">[Bibtex]</a></strong><br/>  <a href="papers/19-focusing-on-persons-colorizing-old-images-learni.html" target="_blank" rel="noopener"><strong>[Project Page]</strong></a></div>
+</div>
+</li>
+<li class="pub-item" id="PUB-20">
+<div class="pub-thumb"><img src="downloads/pics/MM2021a.jpg" alt="" loading="lazy"></div>
+<div class="pub-meta">
+<div class="pub-title"><strong>Aesthetic Evaluation and Guidance for Mobile Photography</strong> </div>
+<div class="pub-authors">Hao Lou, Heng Huang, Chaoen Xiao, <strong>Xin Jin* </strong> (Corresponding Author)</div>
+<div class="pub-venue">ACM International Conference on Multimedia (<strong>ACM MM</strong>), Chengdu, China, 20-24 Oct. 2021.</div>
+<div class="pub-extras">Technical Demos and Videos Program Track &nbsp;·&nbsp; <strong>CCF-A</strong>, Top Conference on Multimedia</div>
+<div class="pub-links"><strong><a href="downloads/papers/034-MM2021a/AestheticDashboard.pdf" target="_blank" rel="noopener">[pdf]</a></strong>(5.94MB)  <strong><a href="downloads/papers/034-MM2021a/AestheticDashboard.mp4" target="_blank" rel="noopener">[mp4]</a></strong>(80.09MB) <strong><a href="downloads/bibtex/pub_22.bib" target="_blank" rel="noopener">[Bibtex]</a></strong><br/> <a href="papers/20-aesthetic-evaluation-and-guidance-for-mobile-pho.html" target="_blank" rel="noopener"><strong>[Project Page]</strong></a></div>
+</div>
+</li>
+<li class="pub-item" id="PUB-21">
+<div class="pub-thumb"><img src="downloads/pics/TMM2020.jpg" alt="" loading="lazy"></div>
+<div class="pub-meta">
+<div class="pub-title"><strong>Deep Multimodality Learning for UAV Video Aesthetic Quality Assessment</strong></div>
+<div class="pub-authors">Qi Kuang, <strong>Xin Jin</strong>, Qinping Zhao and Bin Zhou</div>
+<div class="pub-venue">IEEE Transactions on Multimedia (<strong>TMM</strong>), Vol. 22, No. 10, pp. 2623-2634, Oct. 2020.</div>
+<div class="pub-extras">Top Journal on Multimedia, SCI</div>
+<div class="pub-links"><strong><a href="downloads/papers/032-TMM2020/tmm-FINALVERSION5-kq.pdf" target="_blank" rel="noopener">[pdf]</a></strong>(7.81MB) <strong><a href="https://github.com/BestiVictory/AVAQ" target="_blank" rel="noopener">[Data]</a></strong> <a href="papers/21-deep-multimodality-learning-for-uav-video-aesthe.html" target="_blank" rel="noopener"><strong>[Project Page]</strong></a> <a href="https://arxiv.org/abs/2011.02356" target="_blank" rel="noopener">[arXiv]</a>(2011.02356) <strong><a href="downloads/bibtex/pub_23.bib" target="_blank" rel="noopener">[Bibtex]</a></strong></div>
+</div>
+</li>
+<li class="pub-item" id="PUB-22">
+<div class="pub-thumb"><img src="downloads/pics/AAAI2020_LookOneAndMore.jpg" alt="" loading="lazy"></div>
+<div class="pub-meta">
+<div class="pub-title"><strong>Look One and More: Distilling Hybrid Order Relational Knowledge for Cross-Resolution Image Recognition</strong></div>
+<div class="pub-authors">Shiming Ge, Kangkai Zhang, Haolin Liu, Yingying Hua, Shengwei Zhao, <strong>Xin Jin</strong> * (Corresponding Author), Hao Wen</div>
+<div class="pub-venue">AAAI Conference on Artificial Intelligence (<strong>AAAI</strong>), New York, USA, 7-12 Feb. 2020.</div>
+<div class="pub-links"><strong>CCF-A</strong>, Top Conference on Artificial Intelligence <strong><a href="downloads/bibtex/pub_24.bib" target="_blank" rel="noopener">[Bibtex]</a></strong><br/><strong><a href="https://imsg.ac.cn/pdfs/2020-AAAI-Distilling%20Hybrid%20Order%20Relational%20Knowledge%20for%20Cross-Resolution%20Image%20Recognition.pdf" target="_blank" rel="noopener">[pdf]</a></strong>(1.72MB) <a href="papers/22-look-one-and-more-distilling-hybrid-order-relati.html" target="_blank" rel="noopener"><strong>[Project Page]</strong></a> <a href="https://arxiv.org/abs/2409.05384" target="_blank" rel="noopener">[arXiv]</a>(2409.05384)</div>
+</div>
+</li>
+<li class="pub-item" id="PUB-23">
+<div class="pub-thumb"><img src="downloads/pics/MM2019.jpg" alt="" loading="lazy"></div>
+<div class="pub-meta">
+<div class="pub-title"><strong>Aesthetic Attributes Assessment of Images</strong></div>
+<div class="pub-authors"><strong>Xin Jin</strong>, Le Wu, Geng Zhao, Xiaodong Li, Xiaokun Zhang, Shiming Ge, Dongqing Zou, Bin Zhou and Xinghui Zhou.</div>
+<div class="pub-venue">ACM International Conference on Multimedia (<strong>ACM MM</strong>), Nice, France, 21-25 Oct. 2019.</div>
+<div class="pub-extras"><strong>CCF-A</strong>, Top Conference on Multimedia</div>
+<div class="pub-links"><strong><a href="downloads/papers/031-MM2019/MM2019-HighRes.pdf" target="_blank" rel="noopener">[pdf-HD]</a></strong>(31.1MB) <strong><a href="downloads/papers/031-MM2019/MM2019-LowRes.pdf" target="_blank" rel="noopener">[pdf-LR]</a></strong>(1.11MB) <strong><a href="https://arxiv.org/abs/1907.04983" target="_blank" rel="noopener">[arXiv]</a></strong>(1907.04983) <strong><a href="https://github.com/BestiVictory/DPC-Captions" target="_blank" rel="noopener">[Data]</a></strong> <strong><a href="https://github.com/BestiVictory/AMAN" target="_blank" rel="noopener">[Code]</a></strong> <a href="papers/23-aesthetic-attributes-assessment-of-images.html" target="_blank" rel="noopener"><strong>[Project Page]</strong></a> <strong><a href="downloads/bibtex/pub_25.bib" target="_blank" rel="noopener">[Bibtex]</a></strong></div>
+</div>
+</li>
+<li class="pub-item" id="PUB-43">
+<div class="pub-thumb"><img src="downloads/pics/teaser_43.png" alt="" loading="lazy"></div>
+<div class="pub-meta">
+<div class="pub-title">Double-Blinded Finder: A Two-Side Privacy-Preserving Approach for Finding Missing Children</div>
+<div class="pub-authors"><strong>Xin Jin</strong>, Shiming Ge, Chenggen Song, Xiaodong Li, Jicheng Lei, Chuanqiang Wu, Haoyang Yu</div>
+<div class="pub-venue">The 3rd EAI International Conference on Robotic Sensor Networks (<strong>ROSENET</strong>), Kitakyushu, Japan, 17 August, 2019</div>
+<div class="pub-extras"><strong>Best Paper Award</strong></div>
+<div class="pub-links"><a href="downloads/papers/43-double-blinded-finder-a-two-side-privacy-preserving.pdf" target="_blank" rel="noopener">[pdf]</a>(0.53MB) <a href="papers/43-double-blinded-finder-a-two-side-privacy-preserving-approach.html" target="_blank" rel="noopener"><strong>[Project Page]</strong></a> <strong><a href="downloads/bibtex/pub_26.bib" target="_blank" rel="noopener">[Bibtex]</a></strong></div>
+</div>
+</li>
+<li class="pub-item" id="PUB-37">
+<div class="pub-thumb"><img src="downloads/pics/WCSP2016.jpg" alt="" loading="lazy"></div>
+<div class="pub-meta">
+<div class="pub-title"><strong>ILGNet: Inception Modules with Connected Local and Global Features for Efficient Image Aesthetic Quality Classification using Domain Adaptation</strong> </div>
+<div class="pub-authors">Xin Jin, Le Wu, Xiaodong Li, Xiaokun Zhang, Jingying Chi, Siwei Peng, Shiming Ge, Geng Zhao, Shuying Li</div>
+<div class="pub-venue">IET Computer Vision (<strong>IET-CVI</strong>). Vol. 13, No. 2, pp. 206-212, March 2019.</div>
+<div class="pub-extras"><strong>CCF-C</strong></div>
+<div class="pub-links"><strong><a href="downloads/papers/029-IETCVI2018/IETCVI2018.pdf" target="_blank" rel="noopener">[pdf]</a></strong>(4.39MB)  <strong><a href="https://arxiv.org/abs/1610.02256" target="_blank" rel="noopener">[arXiv]</a></strong>(1610.02256-v3) <strong><a href="https://github.com/BestiVictory/ILGnet" target="_blank" rel="noopener">[Code]</a></strong> Conference short version: WCSP2016 <strong><a href="downloads/bibtex/pub_27.bib" target="_blank" rel="noopener">[Bibtex]</a></strong><br/><br/><img ,="" src="downloads/pics/IETCVI2018.jpg" width="700"/> <a href="papers/37-ilgnet-inception-modules-with-connected-local-an.html" target="_blank" rel="noopener"><strong>[Project Page]</strong></a></div>
+</div>
+</li>
+<li class="pub-item" id="PUB-32">
+<div class="pub-thumb"><img src="downloads/pics/ISAIR2017.png" alt="" loading="lazy"></div>
+<div class="pub-meta">
+<div class="pub-title"><strong>Single Reference Image based Scene Relighting via Material Guided Filtering</strong> </div>
+<div class="pub-authors">Xin Jin, Yannan Li, Ningning Liu, Xiaodong Li,Xianggang Jiang, Chaoen Xiao, Shiming Ge</div>
+<div class="pub-venue">Optics and Laser Technology (<strong>JOLT</strong>), Vol. 110, pp.7-12, February 2019.</div>
+<div class="pub-extras"><strong>JCR-2</strong></div>
+<div class="pub-links"><strong><a href="http://www.sciencedirect.com/science/article/pii/S0030399217311088" target="_blank" rel="noopener">Published Online</a></strong> <strong><a href="downloads/bibtex/pub_28.bib" target="_blank" rel="noopener">[Bibtex]</a></strong><br/> <a href="papers/32-single-reference-image-based-scene-relighting-vi.html" target="_blank" rel="noopener"><strong>[Project Page]</strong></a> <a href="https://arxiv.org/abs/1708.07066" target="_blank" rel="noopener">[arXiv]</a>(1708.07066)</div>
+</div>
+</li>
+<li class="pub-item" id="PUB-36">
+<div class="pub-thumb"><img src="downloads/pics/PRCV2018.png" alt="" loading="lazy"></div>
+<div class="pub-meta">
+<div class="pub-title"><strong>Predicting Aesthetic Radar Map using a Hierarchical Multi-task Network</strong> </div>
+<div class="pub-authors">Xin Jin, Le Wu, Xinghui Zhou, Geng Zhao, Xiaokun Zhang, Xiaodong Li and Shiming Ge</div>
+<div class="pub-venue">The 1st Chinese Conference on Pattern Recognition and Computer Vision (<strong>PRCV</strong>), Guangzhou, China, 23-26, November, pp. 41-50, 2018.</div>
+<div class="pub-links"><strong><a href="downloads/papers/030-PRCV2018/PRCV2018.pdf" target="_blank" rel="noopener">[pdf]</a></strong>(1.5MB) <strong><a href="downloads/bibtex/pub_29.bib" target="_blank" rel="noopener">[Bibtex]</a></strong><br/> <a href="papers/36-predicting-aesthetic-radar-map-using-a-hierarchi.html" target="_blank" rel="noopener"><strong>[Project Page]</strong></a></div>
+</div>
+</li>
+<li class="pub-item" id="PUB-24">
+<div class="pub-thumb"><img src="downloads/pics/AAAI2018.jpg" alt="" loading="lazy"></div>
+<div class="pub-meta">
+<div class="pub-title"><strong>Predicting Aesthetic Score Distribution through Cumulative Jensen-Shannon Divergence</strong></div>
+<div class="pub-authors"><strong>Xin Jin</strong>, Le Wu, Xiaodong Li, Siyu Chen, Siwei Peng, Jingying Chi, Shiming Ge, Chenggen Song, Geng Zhao</div>
+<div class="pub-venue">AAAI Conference on Artificial Intelligence (<strong>AAAI</strong>), New Orleans, Louisiana, USA. 2-7 Feb. pp.77-84, 2018.</div>
+<div class="pub-extras"><strong>CCF-A</strong>, Top Conference on Artificial Intelligence</div>
+<div class="pub-links"><strong><a href="downloads/papers/028-AAAI2018/ScoreDestribution.pdf" target="_blank" rel="noopener">[pdf]</a></strong>(0.987MB) <strong><a href="https://arxiv.org/abs/1708.07089" target="_blank" rel="noopener">[arXiv]</a></strong>(1708.07089) <strong><a href="https://www.aaai.org/ocs/index.php/AAAI/AAAI18/paper/view/16074" target="_blank" rel="noopener">[Official Online]</a></strong> <strong><a href="downloads/bibtex/pub_30.bib" target="_blank" rel="noopener">[Bibtex]</a></strong> <strong><a href="https://github.com/BestiVictory/CJS-CNN" target="_blank" rel="noopener">[Code]</a></strong><br/>  <a href="papers/24-predicting-aesthetic-score-distribution-through-.html" target="_blank" rel="noopener"><strong>[Project Page]</strong></a></div>
+</div>
+</li>
+<li class="pub-item" id="PUB-33">
+<div class="pub-thumb"><img src="downloads/pics/teaser_33.png" alt="" loading="lazy"></div>
+<div class="pub-meta">
+<div class="pub-title"><strong>Scene Relighting using a Single Reference Image through Material Constrained Layer Decomposition</strong> </div>
+<div class="pub-authors">Xin Jin, Yannan Li, Ningning Liu, Xiaodong Li, Quan Zhou, Yulu Tian, Shiming Ge</div>
+<div class="pub-venue">The 2nd International Symposium on Artificial Intelligence and Robotics (<strong>ISAIR</strong>), Kitakyushu, Japan, November 25-26, 2017</div>
+<div class="pub-extras"><strong><a href="https://shinoceanland.com/conference/isair2017/" target="_blank" rel="noopener">Best Student Paper Award!</a></strong></div>
+<div class="pub-links"><strong><a href="downloads/papers/024-ISAIR2017/ISAIR2017-HD.pdf" target="_blank" rel="noopener">[pdf-HD]</a></strong>(37MB) <strong><a href="downloads/papers/024-ISAIR2017/ISAIR2017-LR.pdf" target="_blank" rel="noopener">[pdf-LR]</a></strong>(1.16MB) <strong><a href="downloads/papers/024-ISAIR2017/Image-Relighting.mp4" target="_blank" rel="noopener">[mp4]</a></strong>(6.63MB) <strong><a href="downloads/bibtex/pub_31.bib" target="_blank" rel="noopener">[Bibtex]</a></strong> <a href="papers/33-scene-relighting-using-a-single-reference-image-.html" target="_blank" rel="noopener"><strong>[Project Page]</strong></a></div>
+</div>
+</li>
+<li class="pub-item" id="PUB-38">
+<div class="pub-thumb"><img src="downloads/pics/teaser_38.png" alt="" loading="lazy"></div>
+<div class="pub-meta">
+<div class="pub-title"><strong>Deep Image Aesthetics Classification using Inception Modules and Fine-tuning Connected Layer</strong> </div>
+<div class="pub-authors">Xin Jin, Jingying Chi, Siwei Peng, Yulu Tian, Chaochen Ye and Xiaodong Li</div>
+<div class="pub-venue">The 8th International Conference on Wireless Communications and Signal Processing (<strong>WCSP</strong>), Yangzhou, China, 13-15 October, 2016</div>
+<div class="pub-links"><strong><a href="downloads/papers/019-WCSP2016a/ILGNet-Final.pdf" target="_blank" rel="noopener">[pdf]</a></strong>(5.94MB) <strong><a href="downloads/papers/019-WCSP2016a/WCSP2016-ILGNet-presentation.pdf" target="_blank" rel="noopener">[oral presentation]</a></strong>(19.1MB) <strong><a href="https://arxiv.org/abs/1610.02256" target="_blank" rel="noopener">arXiv</a></strong>(1610.02256) <strong><a href="https://github.com/BestiVictory/ILGnet" target="_blank" rel="noopener">[Code]</a></strong> <strong><a href="downloads/bibtex/pub_32.bib" target="_blank" rel="noopener">[Bibtex]</a></strong> <a href="papers/38-deep-image-aesthetics-classification-using-incep.html" target="_blank" rel="noopener"><strong>[Project Page]</strong></a></div>
+</div>
+</li>
+<li class="pub-item" id="PUB-39">
+<div class="pub-thumb"><img src="downloads/pics/ICVRV2016.jpg" alt="" loading="lazy"></div>
+<div class="pub-meta">
+<div class="pub-title"><strong>Object Image Relighting through Patch Match Warping and Color Transfer</strong> </div>
+<div class="pub-authors">Xin Jin, Yulu Tian, Chaochen Ye, Jingying Chi, Xiaodong Li*, Geng Zhao</div>
+<div class="pub-venue">The 16th International Conference on Virtual Reality and Visualization (<strong>ICVRV</strong>), Hangzhou, China, 23-25 September, pp.235-241, 2016</div>
+<div class="pub-links"><strong><a href="downloads/papers/022-ICVRV2016/ICVRV2016-Final.pdf" target="_blank" rel="noopener">[pdf]</a></strong>(1.47MB) <strong><a href="downloads/papers/022-ICVRV2016/ICVRV2016-paper95-talk.pdf" target="_blank" rel="noopener">[oral presentation]</a></strong>(4.45MB) <strong><a href="downloads/bibtex/pub_33.bib" target="_blank" rel="noopener">[Bibtex]</a></strong><br/>  <a href="papers/39-object-image-relighting-through-patch-match-warp.html" target="_blank" rel="noopener"><strong>[Project Page]</strong></a></div>
+</div>
+</li>
+<li class="pub-item" id="PUB-25">
+<div class="pub-thumb"><img src="downloads/pics/ECCV2010.jpg" alt="" loading="lazy"></div>
+<div class="pub-meta">
+<div class="pub-title"><strong>Learning Templates for Artistic Portrait Lighting Analysis</strong></div>
+<div class="pub-authors">Xiaowu Chen, <strong>Xin Jin</strong>, Hongyu Wu, Qinping Zhao</div>
+<div class="pub-venue">IEEE Transactions on Image Processing (<strong>TIP</strong>), Vol. 24, No. 2, pp. 608-618, Feb. 2015</div>
+<div class="pub-extras"><strong>CCF-A</strong>, Top Journal on Image Processing, SCI</div>
+<div class="pub-links"><strong><a href="downloads/papers/010-TIP2014b/artlighting-TIP2014.pdf" target="_blank" rel="noopener">[pdf]</a></strong>(8.9MB) <strong><a href="downloads/papers/010-TIP2014b/CCBR-YF-2015.mp4" target="_blank" rel="noopener">[mp4]</a></strong>(3.06MB) <strong><a href="downloads/bibtex/pub_34.bib" target="_blank" rel="noopener">[Bibtex]</a></strong><br/> <a href="papers/25-learning-templates-for-artistic-portrait-lightin.html" target="_blank" rel="noopener"><strong>[Project Page]</strong></a></div>
+</div>
+</li>
+<li class="pub-item" id="PUB-26">
+<div class="pub-thumb"><img src="downloads/pics/ECCV2012.jpg" alt="" loading="lazy"></div>
+<div class="pub-meta">
+<div class="pub-title"><strong>Geodesic Propagation for Semantic Labeling</strong></div>
+<div class="pub-authors">Qing Li, Xiaowu Chen, Yafei Song, <strong>Xin Jin</strong>, and Qinping Zhao</div>
+<div class="pub-venue">IEEE Transactions on Image Processing (<strong>TIP</strong>), Vol. 23, No.11, pp. 4812-4825, Nov. 2014</div>
+<div class="pub-extras"><strong>CCF-A</strong>, Top Journal on Image Processing, SCI</div>
+<div class="pub-links"><strong><a href="downloads/papers/010-TIP2014a/Geodesic-Propagation-for-Semantic-Labeling.pdf" target="_blank" rel="noopener">[pdf]</a></strong>(4.7MB) <strong><a href="downloads/bibtex/pub_35.bib" target="_blank" rel="noopener">[Bibtex]</a></strong><br/> <a href="papers/26-geodesic-propagation-for-semantic-labeling.html" target="_blank" rel="noopener"><strong>[Project Page]</strong></a></div>
+</div>
+</li>
+<li class="pub-item" id="PUB-34">
+<div class="pub-thumb"><img src="downloads/pics/CADCG2011.jpg" alt="" loading="lazy"></div>
+<div class="pub-meta">
+<div class="pub-title"><strong>Lighting Virtual Objects in a Single Image via Coarse Scene Understanding</strong></div>
+<div class="pub-authors">Xiaowu Chen, <strong>Xin Jin</strong> * (Corresponding Author) and Ke Wang</div>
+<div class="pub-venue">Science China Information Sciences (<strong>SCIS</strong>). Vol. 57, NO. 9, pp.1-14, 2014</div>
+<div class="pub-extras"><strong>CCF-B</strong>, SCIE</div>
+<div class="pub-links"><strong><a href="downloads/papers/009-SCSI2013/SCIS-2012-0136.R5.pdf" target="_blank" rel="noopener">[pdf]</a></strong>(13.2MB) <strong><a href="downloads/bibtex/pub_36.bib" target="_blank" rel="noopener">[Bibtex]</a></strong><br/> <a href="papers/34-lighting-virtual-objects-in-a-single-image-via-c.html" target="_blank" rel="noopener"><strong>[Project Page]</strong></a></div>
+</div>
+</li>
+<li class="pub-item" id="PUB-27">
+<div class="pub-thumb"><img src="downloads/pics/CVPR2011.jpg" alt="" loading="lazy"></div>
+<div class="pub-meta">
+<div class="pub-title"><strong>Face Illumination Manipulation using a Single Reference Image by Adaptive Layer Decomposition</strong> </div>
+<div class="pub-authors">Xiaowu Chen *, Hongyu Wu, <strong>Xin Jin</strong> * (Corresponding Author) and Qinping Zhao</div>
+<div class="pub-venue">IEEE Transactions on Image Processing (<strong>TIP</strong>), Vol. 2, No. 11, pp. 4249 - 4259, Nov. 2013</div>
+<div class="pub-extras"><strong>CCF-A</strong>, Top Journal on Image Processing, SCI</div>
+<div class="pub-links"><strong><a href="downloads/papers/008-TIP2013/Ill.Man.-TIP2013-Final.pdf" target="_blank" rel="noopener">[pdf]</a></strong>(38.7MB) <strong><a href="downloads/papers/008-TIP2013/VALSE2015.mp4" target="_blank" rel="noopener">[mp4]</a></strong>(20.3M) <strong><a href="downloads/bibtex/pub_37.bib" target="_blank" rel="noopener">[Bibtex]</a></strong><br/> <a href="papers/27-face-illumination-manipulation-using-a-single-re.html" target="_blank" rel="noopener"><strong>[Project Page]</strong></a></div>
+</div>
+</li>
+<li class="pub-item" id="PUB-30">
+<div class="pub-thumb"><img src="downloads/pics/teaser_30.png" alt="" loading="lazy"></div>
+<div class="pub-meta">
+<div class="pub-title"><strong>Supervised Geodesic Propagation for Semantic Label Transfer</strong></div>
+<div class="pub-authors">Xiaowu Chen, Qing Li, Yafei Song, <strong>Xin Jin</strong> and Qinping Zhao</div>
+<div class="pub-venue">European Conference on Computer Vision (<strong>ECCV</strong>), Firenze, Italy, October 7-13, pp.553-565 2012.</div>
+<div class="pub-extras"><strong>CCF-B</strong></div>
+<div class="pub-links"><strong><a href="downloads/papers/007-ECCV2012/ECCV2012_paper759_camera_ready.pdf" target="_blank" rel="noopener">[pdf]</a></strong>(0.8MB) <strong><a href="downloads/papers/007-ECCV2012/ECCV2012.mp4" target="_blank" rel="noopener">[mp4]</a></strong>(10.5M) <strong><a href="downloads/bibtex/pub_38.bib" target="_blank" rel="noopener">[Bibtex]</a></strong> <a href="papers/30-supervised-geodesic-propagation-for-semantic-lab.html" target="_blank" rel="noopener"><strong>[Project Page]</strong></a></div>
+</div>
+</li>
+<li class="pub-item" id="PUB-29">
+<div class="pub-thumb"><img src="downloads/pics/EGSR2012.jpg" alt="" loading="lazy"></div>
+<div class="pub-meta">
+<div class="pub-title"><strong>Artistic Illumination Transfer for Portraits</strong> </div>
+<div class="pub-authors">Xiaowu Chen, <strong>Xin Jin</strong> * (Corresponding Author), Qinping Zhao * and Hongyu Wu</div>
+<div class="pub-venue">Eurographics Symposium on Rendering (<strong>EGSR</strong>). Paris, France, June 27-29, 2012</div>
+<div class="pub-extras">Computer Graphics Forum (<strong>CGF</strong>), Vol. 31, NO. 4, pp.1425-1434, 2012 &nbsp;·&nbsp; <strong>CCF-B</strong>, SCIE</div>
+<div class="pub-links"><strong><a href="downloads/papers/006-EGSR2012/EGSR2012-CameraReady.pdf" target="_blank" rel="noopener">[pdf]</a></strong>(43.3MB) <strong><a href="downloads/papers/006-EGSR2012/demo.avi" target="_blank" rel="noopener">avi</a></strong>(30.8MB) <strong><a href="downloads/papers/006-EGSR2012/paper1013_multimedia_attachments.pdf" target="_blank" rel="noopener">[att.]</a></strong>(6MB) <strong><a href="downloads/papers/006-EGSR2012/yalebresults.zip" target="_blank" rel="noopener">zip</a></strong>(0.8MB) <strong><a href="downloads/bibtex/pub_39.bib" target="_blank" rel="noopener">[Bibtex]</a></strong><br/> <a href="papers/29-artistic-illumination-transfer-for-portraits.html" target="_blank" rel="noopener"><strong>[Project Page]</strong></a></div>
+</div>
+</li>
+<li class="pub-item" id="PUB-35">
+<div class="pub-thumb"><img src="downloads/pics/teaser_35.png" alt="" loading="lazy"></div>
+<div class="pub-meta">
+<div class="pub-title"><strong>Single Image based Illumination Estimation for Lighting Virtual Object in Real Scene</strong></div>
+<div class="pub-authors">Xiaowu Chen, Ke Wang and <strong>Xin Jin</strong> * (Corresponding Author)</div>
+<div class="pub-venue">International CAD/Graphics Conference. Jinan, China, September 15-17, pp.450-455, 2011</div>
+<div class="pub-links"><strong><a href="downloads/papers/005-CADGraphics2011/CadGraphics2011-CameraReady-91.pdf" target="_blank" rel="noopener">[pdf]</a></strong>(4.34MB) <strong><a href="downloads/papers/005-CADGraphics2011/cadcg-lighting-demo.avi" target="_blank" rel="noopener">[avi]</a></strong>(15.5MB) <strong><a href="downloads/bibtex/pub_40.bib" target="_blank" rel="noopener">[Bibtex]</a></strong> <a href="papers/35-single-image-based-illumination-estimation-for-l.html" target="_blank" rel="noopener"><strong>[Project Page]</strong></a></div>
+</div>
+</li>
+<li class="pub-item" id="PUB-40">
+<div class="pub-thumb"><img src="downloads/pics/ChinaGrid2011.jpg" alt="" loading="lazy"></div>
+<div class="pub-meta">
+<div class="pub-title"><strong>Cooperatively Resolving Occlusion between Real and Virtual in Multiple Video Sequences</strong> </div>
+<div class="pub-authors"><strong>Xin Jin</strong>, Xiaowu Chen, Bin Zhou, Hongchang Lin</div>
+<div class="pub-venue">ChinaGrid Annual Conference. Dalian, China, August 22-23, pp. 234-240, 2011</div>
+<div class="pub-links"><strong><a href="downloads/papers/004-ChinaGrid2011/occlusion-ChinaGrid2011.pdf" target="_blank" rel="noopener">[pdf]</a></strong>(1.03MB) <strong><a href="downloads/bibtex/pub_41.bib" target="_blank" rel="noopener">[Bibtex]</a></strong><br/> <a href="papers/40-cooperatively-resolving-occlusion-between-real-a.html" target="_blank" rel="noopener"><strong>[Project Page]</strong></a></div>
+</div>
+</li>
+<li class="pub-item" id="PUB-28">
+<div class="pub-thumb"><img src="downloads/pics/CVPR2011_relit.jpg" alt="" loading="lazy"></div>
+<div class="pub-meta">
+<div class="pub-title"><strong>Face Illumination Transfer through Edge-preserving Filters</strong> </div>
+<div class="pub-authors">Xiaowu Chen, Mengmeng Chen, <strong>Xin Jin</strong> * (Corresponding Author) and Qinping Zhao</div>
+<div class="pub-venue">Computer Vision and Pattern Recognition (<strong>CVPR</strong>), Colorado Springs, June 20-25, pp.281-287, 2011</div>
+<div class="pub-extras"><strong>CCF-A</strong>, Top Conference on Computer Vision and Pattern Recognition</div>
+<div class="pub-links"><strong><a href="downloads/papers/003-CVPR2011/CVPR2011-CameryReady.pdf" target="_blank" rel="noopener">[pdf]</a></strong>(5.03MB) <strong><a href="downloads/papers/003-CVPR2011/0680-supp.avi" target="_blank" rel="noopener">[avi]</a></strong>(3.46MB) <strong><a href="downloads/bibtex/pub_42.bib" target="_blank" rel="noopener">[Bibtex]</a></strong> <a href="papers/28-face-illumination-transfer-through-edge-preservi.html" target="_blank" rel="noopener"><strong>[Project Page]</strong></a></div>
+</div>
+</li>
+<li class="pub-item" id="PUB-31">
+<div class="pub-thumb"><img src="downloads/pics/ECCV2010_templates.jpg" alt="" loading="lazy"></div>
+<div class="pub-meta">
+<div class="pub-title"><strong>Learning Artistic Lighting Template from Portrait Photographs</strong></div>
+<div class="pub-authors"><strong>Xin Jin</strong>, Mingtian Zhao, Xiaowu Chen, Qinping Zhao, and Song-Chun Zhu</div>
+<div class="pub-venue">European Conference on Computer Vision (<strong>ECCV</strong>), Heraklion, Crete, Greece, September 5-11, pp.101-114, 2010</div>
+<div class="pub-extras"><strong>CCF-B</strong></div>
+<div class="pub-links"><strong><a href="downloads/papers/002-ECCV2010/lighting-ECCV2010.pdf" target="_blank" rel="noopener">[pdf]</a></strong>(1.66MB) <strong><a href="downloads/bibtex/pub_43.bib" target="_blank" rel="noopener">[Bibtex]</a></strong> <a href="papers/31-learning-artistic-lighting-template-from-portrai.html" target="_blank" rel="noopener"><strong>[Project Page]</strong></a></div>
+</div>
+</li>
+</ol>
+</div>
+</section>
+
+<section id="JOURNAL-SERVICES">
+<h2><span class="en">Journal Services</span><span class="zh">期刊服务</span></h2>
+<div class="sec-body">
+<div class="en"><ul>
+<li><strong>Associate Editor</strong>, Elsevier Cognitive Robotics, 2020-</li>
+<li><strong>Editorial Board Member</strong>, Journal of Electrical Engineering (JEE), 2019-</li>
+<li><strong>Reviewer</strong>: IEEE Transactions on Image Processing (TIP), IEEE Transactions on Multimedia (TMM), Pattern Recognition (PR), IEEE Internet of Things Journal (IOTJ), Science China Information Sciences (SCIS), and others</li>
+</ul></div><div class="zh"><ul>
+<li><strong>副主编</strong>，Elsevier Cognitive Robotics，2020年至今</li>
+<li><strong>编委</strong>，Journal of Electrical Engineering (JEE)，2019年至今</li>
+<li><strong>审稿人</strong>：IEEE Transactions on Image Processing (TIP)、IEEE Transactions on Multimedia (TMM)、Pattern Recognition (PR)、IEEE Internet of Things Journal (IOTJ)、Science China Information Sciences (SCIS) 等</li>
+</ul></div>
+</div>
+</section>
+
+<section id="CONFERENCE-SERVICES">
+<h2><span class="en">Conference Services</span><span class="zh">会议服务</span></h2>
+<div class="sec-body">
+<div class="en"><ul>
+<li><strong>PC / TPC Member</strong>: AAAI, IJCAI, CVPR, ICCV, ECCV, ACM MM, NeurIPS, ACCV, WACV, ISMAR, PRCV</li>
+<li><strong>Chair / Area Chair</strong>: ISAIR, IWCMC, ROSENET</li>
+</ul></div><div class="zh"><ul>
+<li><strong>程序委员会（PC / TPC）委员</strong>：AAAI、IJCAI、CVPR、ICCV、ECCV、ACM MM、NeurIPS、ACCV、WACV、ISMAR、PRCV</li>
+<li><strong>大会主席 / 领域主席</strong>：ISAIR、IWCMC、ROSENET</li>
+</ul></div>
+</div>
+</section>
+
+<section id="TALKS">
+<h2><span class="en">Selected Invited Talks</span><span class="zh">代表性特邀报告</span></h2>
+<div class="sec-body"><div class="en"><ul>
+<li><p>2026.12.24　"Artificial Intelligence and Art", General Artificial Intelligence Class, Peking University, Lijiao 306, Beijing</p>
+</li>
+<li><p>2026.11.25　"Computational Aesthetics", Special Lecture for the Art Intelligence Course, Nanjing University Suzhou Campus, Suzhou</p>
+</li>
+<li><p>2026.10.23　"Computational Aesthetics and AI Arts", Chongqing Academy of Artificial Intelligence, Chongqing</p>
+</li>
+<li><p>2026.10.22　"Synesthesia and Concentric Resonance: Unified Representation, Interpretation and Alignment across Art Forms", The 2nd General Artificial Intelligence Conference, Chongqing</p>
+</li>
+<li><p>2026.10.10　"Digital Art, Computational Art and Computational Aesthetics", Launch of the Blue Book of Digital Art, Communication University of China</p>
+</li>
+<li><p>2026.09.24　"Computational Aesthetics and Affective Computing: Perception, Understanding, and Generation", Symposium on Affective Computing and Intelligent Art, Beijing University of Technology</p>
+</li>
+<li><p>2026.06.27　"The U-V Theory of AI Music: A New Art Form of Synesthesia and Concentric Resonance", International Innovation, Creativity and Entrepreneurship Ecosystem Conference, Chongqing</p>
+</li>
+<li><p>2025.12.25　"Artificial Intelligence and Art", General Artificial Intelligence Class, Peking University, Beijing</p>
+</li>
+<li><p>2025.11.04　"Computational Aesthetics", Special Lecture for the Art Intelligence Course, Nanjing University, Suzhou</p>
+</li>
+<li><p>2025.10.14　"Computational Aesthetics", CSIG Cloud Lecture, China Society of Image and Graphics, Online</p>
+</li>
+<li><p>2025.08.01　"Computational Aesthetics", Ant Group Beijing T-Space, Beijing</p>
+</li>
+<li><p>2025.06.18　"Computational Aesthetics and Its Applications", 2025 Beijing Primary and Secondary School "Mathematics Festival", Generative AI Forum, Affiliated High School of Arts and Crafts, Beijing</p>
+</li>
+<li><p>2025.05.28　"Building Aesthetic Computational Models and Exploring Aesthetic Education Applications", Virtual Teaching and Research Office on the "Mathematics+" Talent Training Model and Evaluation, Online</p>
+</li>
+<li><p>2025.05.09　"Visual Aesthetic Quality Assessment", China Image and Graphics Conference (CCIG2025), Frontier Forum on Visual Quality Perception and Evaluation, Changsha</p>
+</li>
+<li><p>2024.12.12　"Artificial Intelligence and Art", General Artificial Intelligence Class, Peking University, Teaching Building No. 2, Beijing</p>
+</li>
+<li><p>2024.11.30　"Artificial Intelligence and Art", Hubei Academy of Artificial Intelligence, Wuhan</p>
+</li>
+<li><p>2024.10.30　"Computational Aesthetics", Academy of Arts, Communication University of China, Beijing</p>
+</li>
+<li><p>2024.09.26　"Computational Aesthetics", Beijing Institute for General Artificial Intelligence, Beijing</p>
+</li>
+<li><p>2024.08.17　"Digital Twin and Computational Aesthetics", CCDT2024, Shenyang</p>
+</li>
+<li><p>2024.07.22　"Artificial Intelligence and Art: From Visual Art to the New Art Form of Synesthesia and Concentric Resonance", 20th Anniversary of Lotus Hill Institute, Ezhou</p>
+</li>
+<li><p>2024.06.23　"The U-V Theory of AI Music", Music Artificial Intelligence Symposium, Wuhan Conservatory of Music, Wuhan</p>
+</li>
+<li><p>2024.04.12　"Computational Aesthetics", Microsoft China, Beijing</p>
+</li>
+<li><p>2023.12.09　"The U-V Theory of AI Music", Yangtze Forum on Artificial Intelligence and Art (ARTI2023), Huazhong University of Science and Technology, Wuhan</p>
+</li>
+<li><p>2023.09.04　"Computational Aesthetics and Film Aesthetics", School of Fine Arts, Beijing Film Academy, Huairou, Beijing</p>
+</li>
+<li><p>2023.07.30　"AI Music and Aesthetics", ACM Turing Celebration Conference 2023, SIGAI Forum, Wuhan</p>
+</li>
+<li><p>2023.06.03　"Aesthetic Evaluation Models for AI Music", National Conference on Sound and Music Technology (CSMT2023), Online / Guangzhou</p>
+</li>
+<li><p>2023.01.17　"AI Aesthetics and Music Generation", Creation and Generation Forum, China Film Art Direction Society, Online</p>
+</li>
+<li><p>2022.09.16　"Visual Aesthetic Quality Assessment and Applications", CCF-CV Vision Infinity 2022 (4th Session), Online</p>
+</li>
+<li><p>2022.08.21　"Visual Aesthetic Metrics", VALSE 2022 (Vision And Learning SEminar), Online / Tianjin</p>
+</li>
+<li><p>2022.08.21　"Aesthetics-Based Intelligent Photography", CCIG2022 (China Image and Graphics Conference), Online / Chengdu</p>
+</li>
+<li><p>2021.08.03　"Image and Video Aesthetic Quality Assessment", Huawei Central Media Technology Institute, Shenzhen</p>
+</li>
+<li><p>2021.04.14　"Image and Video Aesthetic Quality Assessment", Guangzhou Research Institute of Xidian University, Online</p>
+</li>
+<li><p>2021.04.02　"Image and Video Aesthetic Quality Assessment", Communication University of China, Beijing</p>
+</li>
+<li><p>2021.02.28　"Image and Video Aesthetic Quality Assessment", University of International Business and Economics, Beijing</p>
+</li>
+<li><p>2020.11.05　"Image and Video Aesthetic Quality Assessment", Alibaba Group, Beijing</p>
+</li>
+<li><p>2020.10.22　"Image and Video Aesthetic Quality Assessment", CNCC2020, Hangzhou</p>
+</li>
+<li><p>2019.11.09　"Robot Visual Aesthetic Cognition", PRCV2019, Xi'an</p>
+</li>
+<li><p>2019.04.24　"Frontiers of Virtual and Augmented Reality", China Central Television, Beijing</p>
+</li>
+<li><p>2016.05.23　"Introduction to Virtual and Augmented Reality", China National Radio New Media, Beijing</p>
+</li>
+<li><p>2015.11.13　"Learning Templates for Artistic Portrait Lighting Analysis", Youth Forum of the Chinese Conference on Biometric Recognition, Tianjin</p>
+</li>
+<li><p>2015.10.08　"Artistic Illumination Assessment &amp; Manipulation for Portraits", VALSE Webinar 2015-31</p>
+</li>
+<li><p>2015.05.09　"Face Illumination Manipulation using a Single Reference Image", Vision And Learning SEminar (VALSE), Chengdu</p>
+</li>
+</ul>
+</div><div class="zh"><ul><li><p>2026.12.24　“人工智能艺术”，北京大学通用人工智能班，理教306，北京</p></li><li><p>2026.11.25　“计算美学”，艺术智能课程专题讲座，南京大学苏州校区，苏州</p></li><li><p>2026.10.23　“计算美学与人工智能艺术”，重庆人工智能学院，重庆</p></li><li><p>2026.10.22　“通感同心共振：多艺术形式统一表达解译与对齐”，第二届通用人工智能大会，重庆</p></li><li><p>2026.10.10　“数字艺术、计算艺术与计算美学”，数字艺术蓝皮书发布会，中国传媒大学</p></li><li><p>2026.09.24　“计算美学与情感计算：感知、理解、生成”，情感计算与智能艺术研讨会，北京工业大学</p></li><li><p>2026.06.27　“音乐的人工智能U-V理论-通感同心共振的新艺术形式”，国际创新创意创业生态大会，重庆</p></li><li><p>2025.12.25　“人工智能艺术”，北京大学通用人工智能班，北京</p></li><li><p>2025.11.04　“计算美学”，艺术智能课程专题讲座，南京大学，苏州</p></li><li><p>2025.10.14　“计算美学”，CSIG云讲堂，中国图象图形学学会，线上</p></li><li><p>2025.08.01　“计算美学”，蚂蚁集团北京T空间，北京</p></li><li><p>2025.06.18　“计算美学及其应用”，2025年北京市中小学“数学节”，生成式人工智能论坛，工美附中，北京</p></li><li><p>2025.05.28　“美学计算模型构建与美育应用探索”，数学+人才培养模式及其评价虚拟教研室，线上</p></li><li><p>2025.05.09　“视觉美学质量评估”，中国图象图形大会（CCIG2025），视觉质量感知与评估前沿论坛，长沙</p></li><li><p>2024.12.12　“人工智能艺术”，北京大学通用人工智能班，北京大学第二教学楼，北京</p></li><li><p>2024.11.30　“人工智能艺术”，湖北人工智能学院，武汉</p></li><li><p>2024.10.30　“计算美学”，中国传媒大学，艺术研究院，北京</p></li><li><p>2024.09.26　“计算美学”，北京通用人工智能研究院，北京</p></li><li><p>2024.08.17　“数字孪生与计算美学”，CCDT2024，沈阳</p></li><li><p>2024.07.22　“人工智能艺术：从视觉艺术到“通感同心共振”的新艺术形式”，莲花山研究院20周年，鄂州</p></li><li><p>2024.06.23　“音乐的人工智能U-V理论”，音乐人工智能研讨会，武汉音乐学院，武汉</p></li><li><p>2024.04.12　“计算美学”，微软中国，北京</p></li><li><p>2023.12.09　“音乐的人工智能U-V理论”，人工智能艺术长江论坛ARTI2023，华中科大，武汉</p></li><li><p>2023.09.04　“计算美学与电影美学”，北京电影学院美术学院，怀柔，北京</p></li><li><p>2023.07.30　“人工智能音乐与美学”，ACM图灵大会2023，SIGAI论坛，武汉</p></li><li><p>2023.06.03　“人工智能音乐的美学评价模型”，全国声音与音乐技术会议CSMT2023，线上/广州</p></li><li><p>2023.01.17　“人工智能美学与音乐生成”，创作与生成，中国电影美术学会论坛，线上</p></li><li><p>2022.09.16　“视觉美学质量评估与应用”，CCF-CV视界无限2022第四期，线上</p></li><li><p>2022.08.21　“视觉美学度量”，Valse2022（视觉与学习青年研讨会），线上/天津</p></li><li><p>2022.08.21　“基于美学的智能拍摄”，CCIG2022（中国图像图形学大会），线上/成都</p></li><li><p>2021.08.03　“图像视频美学质量评价”，华为中央媒体技术院，深圳</p></li><li><p>2021.04.14　“图像视频美学质量评价”，西安电子科技大学广州研究院，线上</p></li><li><p>2021.04.02　“图像视频美学质量评价”，中国传媒大学，北京</p></li><li><p>2021.02.28　“图像视频美学质量评价”，对外经贸大学，北京</p></li><li><p>2020.11.05　“图像视频美学质量评价”，阿里巴巴集团，北京</p></li><li><p>2020.10.22　“图像视频美学质量评价”，CNCC2020，杭州</p></li><li><p>2019.11.09　“机器人视觉美学认知”，PRCV2019，西安</p></li><li><p>2019.04.24　“虚拟现实与增强现实前沿”，中央电视台，北京</p></li><li><p>2016.05.23　“虚拟现实与增强现实简介”，央广新媒体，北京</p></li><li><p>2015.11.13　“Learning Templates for Artistic Portrait Lighting Analysis”，中国生物识别大会青年论坛，天津</p></li><li><p>2015.10.08　“Artistic Illumination Assessment &amp; Manipulation for Portraits”，Valse Webinar 2015-31</p></li><li><p>2015.05.09　“Face Illumination Manipulation using a Single Reference Image”，视觉与学习青年研讨会，成都</p></li></ul></div></div>
+</section>
+
+<section id="HONORS">
+<h2><span class="en">Honors and Awards</span><span class="zh">荣誉与奖励</span></h2>
+<div class="sec-body"><div class="en"><h3>Research Awards</h3>
+<ul>
+<li><p>2026 Best Paper Reward, The 4th QoEVMA of ACM International Conference on Multimedia (ACM MM)</p>
+</li>
+<li><p>2025 Huawei Technology Achievement Application Award, AI-Assisted Composition</p>
+</li>
+<li><p>2025 Beijing Society of Image and Graphics Outstanding Supervisor Award, "Research and Implementation of Multi-Attribute Painting Aesthetic Evaluation"</p>
+</li>
+<li><p>2024 National Archives Administration Outstanding Scientific and Technological Achievement Award, 3rd Prize (Provincial/Ministerial Level), "Key Technologies for Multimodal Retrieval of Digital Photo Archives", Duan Xiaoyi, Jin Xin, Jin Jifang, Si Ying, Zhu Xiaobei; Beijing Electronic Science and Technology Institute, General Office of China Media Group, Technology Bureau of China Media Group</p>
+</li>
+<li><p>2023 China Film Art Direction Society Honor Ceremony Academic and Theoretical Contribution Award, "Intelligent Colorization of Old Films Learned from Modern Historical Films"</p>
+</li>
+<li><p>2023 Golden Seagull Film &amp; Television Honor Works Outstanding Technical Contribution Award Nomination, Automatic Recognition of Film Shot Types</p>
+</li>
+<li><p>2023 Best Presentation Award, The 8th International Symposium on Artificial Intelligence and Robotics</p>
+</li>
+<li><p>2019 Best Paper Award, The 3rd EAI International Conference on Robotic Sensor Networks</p>
+</li>
+<li><p>Outstanding Scientific Research Performance Award, 1st Prize, Beijing Electronic Science and Technology Institute, 2017, 2018, 2019, 2020, 2021, 2022, 2023</p>
+</li>
+<li><p>Advanced Worker, Beijing Electronic Science and Technology Institute, 2020, 2021, 2022, 2023</p>
+</li>
+<li><p>Outstanding Teaching Performance Award, 3rd Prize, Beijing Electronic Science and Technology Institute, 2017, 2022, 2023</p>
+</li>
+</ul>
+<h3>Teaching and Mentoring</h3>
+<ul>
+<li><p>Outstanding Instructor, The 3rd Chinese Graduate Cybersecurity Innovation Competition, 2024</p>
+</li>
+<li><p>"Pillar of Talent" Teacher Award, Ministry of Education – Huawei Intelligent Base Program, 2021, 2022</p>
+</li>
+<li><p>Outstanding Instructor, Industrial Proposition Track, Beijing Regional Semifinal, China International "Internet+" College Students Innovation and Entrepreneurship Competition, 2021, 2022</p>
+</li>
+</ul>
+</div><div class="zh"><h3>获奖经历</h3><ul><li><p>2026年Best Paper Reward, The 4th QoEVMA of ACM International Conference on Multimedia (ACM MM)</p></li><li><p>2025年华为技术成果应用奖，AI辅助构图</p></li><li><p>2025年北京图象图形学学会优秀导师奖，《多属性绘画美学评价及应用研究与实现》</p></li><li><p>2024年度国家档案局优秀科技成果三等奖（省部级），数码照片档案多模态检索关键技术研究，段晓毅、金鑫、靳济方、司颖、朱晓蓓，北京电子科技学院、中央广播电视总台办公厅、中央广播电视总台技术局</p></li><li><p>2023年中国电影美术学会荣誉盛典学术理论贡献奖，从现代历史电影中学习为老电影智能着色</p></li><li><p>2023年金海鸥影视荣誉作品杰出技术贡献奖提名，电影景别自动识别技术</p></li><li><p>2023年Best Presentation Award, The 8th International Symposium on Artificial Intelligence and Robotics</p></li><li><p>2019年Best Paper Award, The 3rd EAI International Conference on Robotic Sensor Networks</p></li><li><p>2017、2018、2019、2020、2021、2022、2023年度北京电子科技学院优秀科研业绩一等奖</p></li><li><p>2020、2021、2022、2023年度北京电子科技学院先进工作者</p></li><li><p>2017、2022、2023年度北京电子科技学院优秀教学业绩三等奖</p></li></ul><h3>教学育人</h3><ul><li><p>2024第三届中国研究生网络安全创新大赛，优秀指导教师</p></li><li><p>2021、2022年度教育部-华为智能基座，栋梁之师</p></li><li><p>2021、2022中国国际“互联网+”大学生创新创业大赛北京赛区复赛产业命题赛道，优秀指导教师</p></li></ul></div></div>
+</section>
+
+<section id="STANDARDS">
+<h2><span class="en">Standards</span><span class="zh">标准</span></h2>
+<div class="sec-body">
+<div class="en"><ul><li><p>Association Standard of the People's Republic of China: Artificial Intelligence — Technical Specifications for Computer Vision and Image Processing, T/CITS 586-2025, 2025-09-08, Principal Drafter, Technical Committee: China Inspection and Testing Society</p></li><li><p>National Standard of the People's Republic of China: Information Technology — Computer Vision — Terminology, GB/T 41864-2022, 2022-10-12, Principal Drafter, Technical Committee: National Information Technology Standardization Technical Committee</p></li></ul></div><div class="zh"><ul><li><p>中华人民共和国团体标准：人工智能 计算机视觉和图像处理技术规范，T/CITS 586-2025，2025-09-08，主要起草人，归口单位：中国检验检测学会</p></li><li><p>中华人民共和国国家标准：信息技术 计算机视觉 术语，GB/T 41864-2022，2022-10-12，主要起草人，归口单位：全国信息技术标准化技术委员会</p></li></ul></div>
+</div>
+</section>
+
+<section id="MEMBERSHIPS">
+<h2><span class="en">Professional Memberships</span><span class="zh">科研任职</span></h2>
+<div class="sec-body"><div class="en"><ul>
+<li><p>Beijing Association for General Artificial Intelligence, Supervisor, Aug. 2024–</p>
+</li>
+<li><p>ACM Member (8946353), May 2023–</p>
+</li>
+<li><p>China Computer Federation (CCF), Technical Committee on Computational Art, Committee Member, Dec. 2022–</p>
+</li>
+<li><p>China Film Art Direction Society, Virtual Space Committee, Committee Member (B-20220064), Apr. 2021–</p>
+</li>
+<li><p>China Society of Image and Graphics (CSIG), Technical Committee of Vision Big Data, Standing Committee Member, Oct. 2020–</p>
+</li>
+<li><p>China Computer Federation (CCF), Senior Member (E200011412S), Sep. 2020–</p>
+</li>
+<li><p>National Information Standardization Technical Committee, Graphics and Image Subcommittee, Computer Vision Working Group, Member, Nov. 2018–</p>
+</li>
+<li><p>China Society of Image and Graphics (CSIG), Technical Committee of Vision Big Data, Committee Member, Nov. 2018–</p>
+</li>
+<li><p>Chinese Association for Artificial Intelligence (CAAI), Technical Committee on Pattern Recognition, Committee Member, Nov. 2018–</p>
+</li>
+<li><p>China Information Industry Chamber of Commerce, Artificial Intelligence Branch, Expert Committee Member, Jul. 2018–</p>
+</li>
+<li><p>Beijing Association for Artificial Intelligence, Member, May 2018–</p>
+</li>
+<li><p>International Society for Artificial Intelligence and Robotics (ISAIR), Council Member, Apr. 2018–</p>
+</li>
+<li><p>Institute of Electrical and Electronics Engineers (IEEE), Computer Society (CS), Member (s586353), Jan. 2018–</p>
+</li>
+<li><p>Chinese Association of Automation (CAA, E1408801868M), Technical Committee on Pattern Recognition and Machine Intelligence, Committee Member and Committee Newsletter Editorial Board Member, Nov. 2017–</p>
+</li>
+<li><p>China Society of Image and Graphics (CSIG), Member (E651100961M), Nov. 2017–</p>
+</li>
+<li><p>International Association for Pattern Recognition (IAPR), Member, Oct. 2017–</p>
+</li>
+<li><p>Chinese Association of Automation (CAA), Member (E148801868M), Oct. 2017–</p>
+</li>
+<li><p>China Computer Federation (CCF), Technical Committee of Computer Vision, Executive Committee Member and Committee Newsletter Editorial Board Member, Oct. 2017–</p>
+</li>
+<li><p>Chinese Association for Artificial Intelligence (CAAI), Member (E663200090M), Apr. 2017–</p>
+</li>
+<li><p>Chinese Institute of Electronics (CIE), Virtual/Augmented Reality Technology and Industry Branch, Committee Member and Deputy Secretary General, Dec. 2016–</p>
+</li>
+<li><p>Chinese Institute of Electronics (CIE), Member (E190014992M), Nov. 2016–</p>
+</li>
+<li><p>Vision And Learning SEminar (VALSE), Online Organizing Committee, Member, Feb. 2016–</p>
+</li>
+<li><p>National Natural Science Foundation of China, Review Expert, May 2015–</p>
+</li>
+<li><p>China Computer Federation (CCF), Member (E200011412M), Jan. 2014–</p>
+</li>
+<li><p>China Computer Federation (CCF), Student Member (E200011412G), Dec. 2012 – Dec. 2013</p>
+</li>
+</ul>
+</div><div class="zh"><ul><li><p>北京通用人工智能学会，监事，2024.08—</p></li><li><p>ACM会员（8946353），2023.5—</p></li><li><p>中国计算机学会，计算艺术专委会，委员，2022.12—</p></li><li><p>中国电影美术学会，虚拟空间专委会，委员（B-20220064），2021.04—</p></li><li><p>中国图象图形学学会，视觉大数据专委会，常务委员，2020.10—</p></li><li><p>中国计算机学会，高级会员（E200011412S），2020.09—</p></li><li><p>全国信标委图形图像分委会计算机视觉工作组，委员，2018.11—</p></li><li><p>中国图象图形学学会，视觉大数据专委会，委员，2018.11—</p></li><li><p>中国人工智能学会，模式识别专委会，委员，2018.11—</p></li><li><p>中国信息产业商会，人工智能分会，专家委员，2018.07—</p></li><li><p>北京人工智能学会，会员，2018.05—</p></li><li><p>国际人工智能与机器人学会（ISAIR），理事，2018.04—</p></li><li><p>国际电子电气工程师学会（IEEE），计算机协会（CS），会员（s586353），2018.01—</p></li><li><p>中国自动化学会（E1408801868M），模式识别与机器智能专委会，委员兼专委通讯编委，2017.11—</p></li><li><p>中国图象图形学学会，会员（E651100961M），2017.11—</p></li><li><p>国际模式识别学会（IAPR），会员，2017.10—</p></li><li><p>中国自动化学会，会员（E148801868M），2017.10—</p></li><li><p>中国计算机学会，计算机视觉专委会，执行委员兼专委简报编委，2017.10—</p></li><li><p>中国人工智能学会，会员（E663200090M），2017.04—</p></li><li><p>中国电子学会，虚拟/增强现实技术与产业分会，委员兼副秘书长，2016.12—</p></li><li><p>中国电子学会，会员（E190014992M），2016.11—</p></li><li><p>视觉与学习青年学者研讨会（VALSE），在线组委会，委员，2016.02—</p></li><li><p>国家自然科学基金，评审专家，2015.05—</p></li><li><p>中国计算机学会，会员（E200011412M），2014.01—</p></li><li><p>中国计算机学会，学生会员（E200011412G），2012.12—2013.12</p></li></ul></div></div>
+</section>
+
+<section id="PRODUCTS">
+<h2><span class="en">Products</span><span class="zh">产品</span></h2>
+<div class="sec-body"><div class="en"><ol>
+<li><p><a href="http://mp.weixin.qq.com/s/rF7_yEh5uKIOKHq9v72JmQ" target="_blank" rel="noopener">ARDraw: Augmented Reality powered Painter for Children Education</a></p>
+<p>-<a href="http://shouji.baidu.com/software/23954867.html" target="_blank" rel="noopener">Android version-Baidu Mobile</a>[Jun. 10 2018]<br/>-<a href="https://itunes.apple.com/cn/app/ar%E7%A5%9E%E7%AC%94%E9%A9%AC%E8%89%AF/id1375829724?mt=8" target="_blank" rel="noopener">iOS version-App. Store</a>[Jun. 10 2018]<br/>-<a href="downloads/products/ARDrawDemo.mp4" target="_blank" rel="noopener">Video Demo</a>(5MB)<br/><img ,="" src="downloads/pics/ARDraw2018.jpg" width="700"/></p>
+</li>
+<li><p><a href="http://mp.weixin.qq.com/s/DpPsWfsMXGHEg2Bpmskg_w" target="_blank" rel="noopener">Makeup Transfer: One key transfer beautiful makeup you wanted to your own face!</a></p>
+<p>-<a href="https://itunes.apple.com/cn/app/%E8%BF%81%E8%BF%81%E9%9D%99%E5%A6%86/id1410094501?mt=8" target="_blank" rel="noopener">iOS version-App. Store</a>[Jan. 8, 2017]<br/><img ,="" src="downloads/pics/MakeupTransferAPP2018.jpg" width="700"/></p>
+</li>
+</ol>
+</div><div class="zh"><ol>
+<li><p><a href="http://mp.weixin.qq.com/s/rF7_yEh5uKIOKHq9v72JmQ" target="_blank" rel="noopener">ARDraw：面向儿童教育的增强现实绘画应用</a></p>
+<p>-<a href="http://shouji.baidu.com/software/23954867.html" target="_blank" rel="noopener">Android版—百度手机助手</a>[2018.06.10]<br/>-<a href="https://itunes.apple.com/cn/app/ar%E7%A5%9E%E7%AC%94%E9%A9%AC%E8%89%AF/id1375829724?mt=8" target="_blank" rel="noopener">iOS版—App Store</a>[2018.06.10]<br/>-<a href="downloads/products/ARDrawDemo.mp4" target="_blank" rel="noopener">演示视频</a>(5MB)<br/><img src="downloads/pics/ARDraw2018.jpg" width="700"/></p>
+</li>
+<li><p><a href="http://mp.weixin.qq.com/s/DpPsWfsMXGHEg2Bpmskg_w" target="_blank" rel="noopener">一键妆容迁移：将心仪妆容一键迁移到自己的脸上</a></p>
+<p>-<a href="https://itunes.apple.com/cn/app/%E8%BF%81%E8%BF%81%E9%9D%99%E5%A6%86/id1410094501?mt=8" target="_blank" rel="noopener">iOS版—App Store</a>[2017.01.08]<br/><img src="downloads/pics/MakeupTransferAPP2018.jpg" width="700"/></p>
+</li>
+</ol></div></div>
+</section>
+
+  <footer>Update : December 23 2026 by Xin Jin &nbsp;·&nbsp; Style preview (revised 2026-12-23; all links and resource paths preserved)</footer>
+</div>
+<script>
+document.querySelectorAll('.navbar a').forEach(a=>a.addEventListener('click',()=>{
+  document.querySelectorAll('.navbar a').forEach(x=>x.classList.remove('active'));a.classList.add('active');
+}));
+var f=document.getElementById('pubFilter'),items=document.querySelectorAll('.pub-item');
+if(f) f.addEventListener('input',function(){var q=this.value.toLowerCase().trim();items.forEach(function(li){li.style.display=(!q||li.textContent.toLowerCase().indexOf(q)>=0)?'flex':'none'})});
 </script>
-
-
-
-  <a href="http://info.flagcounter.com/vTF4"><img src="http://s07.flagcounter.com/count/vTF4/bg_FFFFFF/txt_000000/border_CCCCCC/columns_2/maxflags_12/viewers_0/labels_0/pageviews_0/flags_0/" alt="Flag Counter" border="0"></a>
-
-  <script type="text/javascript">
-var _bdhmProtocol = (("https:" == document.location.protocol) ? " https://" : " http://");
-document.write(unescape("%3Cscript src='" + _bdhmProtocol + "hm.baidu.com/h.js%3Fe9f3096ae01435ffe1fca25d5c09c853' type='text/javascript'%3E%3C/script%3E"));
-</script>
-
-
-<div id="clustrmaps-widget"></div><script type="text/javascript">var _clustrmaps = {'url' : 'http://www.jinxin.me', 'user' : 1123147, 'server' : '2', 'id' : 'clustrmaps-widget', 'version' : 1, 'date' : '2013-11-27', 'lang' : 'zh', 'corners' : 'square' };(function (){ var s = document.createElement('script'); s.type = 'text/javascript'; s.async = true; s.src = 'http://www2.clustrmaps.com/counter/map.js'; var x = document.getElementsByTagName('script')[0]; x.parentNode.insertBefore(s, x);})();</script><noscript><a href="http://www2.clustrmaps.com/user/fff11234b"><img src="http://www2.clustrmaps.com/stats/maps-no_clusters/www.jinxin.me-thumb.jpg" alt="Locations of visitors to this page" /></a></noscript>
-
-
-
 
 <script>
-  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
-
-  ga('create', 'UA-44860370-1', 'jinxin.me');
-  ga('send', 'pageview');
-
+(function(){
+  if(document.getElementById('lightbox'))return;
+  var ov=document.createElement('div');ov.className='lb-overlay';ov.id='lightbox';
+  ov.innerHTML='<button class="lb-close" type="button" aria-label="Close">&times;</button><img alt=""><div class="lb-hint">Click image to toggle original size &middot; Click outside or press Esc to close</div>';
+  document.body.appendChild(ov);
+  var im=ov.querySelector('img'),closeBtn=ov.querySelector('.lb-close');
+  function open(src,alt){
+    ov.classList.remove('zoomed');im.classList.remove('zoomed');
+    im.src=src;im.alt=alt||'';ov.classList.add('open');
+    document.body.style.overflow='hidden';
+  }
+  function close(){
+    ov.classList.remove('open','zoomed');im.classList.remove('zoomed');
+    document.body.style.overflow='';
+  }
+  closeBtn.addEventListener('click',function(e){e.stopPropagation();close();});
+  ov.addEventListener('click',function(e){if(e.target===ov)close();});
+  im.addEventListener('click',function(e){
+    e.stopPropagation();
+    var z=ov.classList.toggle('zoomed');
+    if(z){ov.scrollTop=0;ov.scrollLeft=0;}
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&ov.classList.contains('open'))close();});
+  document.querySelectorAll('.pub-thumb img').forEach(function(t){
+    t.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();open(t.getAttribute('src'),t.alt||'');});
+  });
+  document.querySelectorAll('.hero-media a.image-link').forEach(function(a){
+    a.addEventListener('click',function(e){
+      var pic=a.querySelector('img');if(!pic)return;
+      e.preventDefault();open(pic.getAttribute('src'),pic.alt||'');
+    });
+  });
+})();
 </script>
 
-
-
-
-
-
-
+<script>
+(function(){
+  var labels={
+    '[Project Page]':'[项目主页]','[Bibtex]':'[BibTeX]','[pdf]':'[PDF]',
+    '[Code]':'[代码]','[Data]':'[数据]','[oral presentation]':'[口头报告]',
+    'Published Online':'在线发表','[Official Online]':'[官方主页]',
+    '[att.]':'[附件]','[pdf-HD]':'[高清PDF]','[pdf-LR]':'[压缩PDF]'
+  };
+  var extras=[
+    ['Top Journal on Image Processing, SCI','图像处理领域顶级期刊，SCI'],
+    ['Top Journal on Multimedia, SCI','多媒体领域顶级期刊，SCI'],
+    ['Top International Conference on Artificial Intelligence','人工智能领域顶级国际会议'],
+    ['Top Conference on Artificial Intelligence','人工智能领域顶级会议'],
+    ['Top Conference on Computer Vision and Pattern Recognition','计算机视觉与模式识别领域顶级会议'],
+    ['Top Conference on Multimedia','多媒体领域顶级会议'],
+    ['Technical Demos and Videos Program Track','技术演示与视频专题'],
+    ['Industrial Track','工业界报告'],
+    ['Best Paper Reward','最佳论文奖'],
+    ['Best Paper Award','最佳论文奖'],
+    ['Best Presentation Award','最佳报告奖'],
+    ['Best Student Paper Award!','最佳学生论文奖！']
+  ];
+  function swapElements(selector,dict,origAttr){
+    document.querySelectorAll(selector).forEach(function(el){
+      if(!el.getAttribute(origAttr)) el.setAttribute(origAttr,el.innerHTML);
+      var orig=el.getAttribute(origAttr);
+      if(document.documentElement.classList.contains('lang-zh')){
+        var out=orig;
+        for(var k in dict){ out=out.split(k).join(dict[k]); }
+        el.innerHTML=out;
+      }else{ el.innerHTML=orig; }
+    });
+  }
+  function applyPub(){
+    document.querySelectorAll('.pub-links a').forEach(function(a){
+      var t=a.textContent.trim();
+      if(!a.getAttribute('data-en')) a.setAttribute('data-en',t);
+      var en=a.getAttribute('data-en');
+      a.textContent=document.documentElement.classList.contains('lang-zh')?(labels[en]||en):en;
+    });
+    document.querySelectorAll('.pub-extras').forEach(function(el){
+      if(!el.getAttribute('data-orig')) el.setAttribute('data-orig',el.innerHTML);
+      var orig=el.getAttribute('data-orig');
+      if(document.documentElement.classList.contains('lang-zh')){
+        var out=orig;
+        extras.forEach(function(p){ out=out.split(p[0]).join(p[1]); });
+        el.innerHTML=out;
+      }else{ el.innerHTML=orig; }
+    });
+    var ph=document.getElementById('pubFilter');
+    if(ph) ph.placeholder=document.documentElement.classList.contains('lang-zh')?'按标题 / 会议 / 年份筛选…':'Filter by title / venue / year…';
+  }
+  var btn=document.getElementById('langToggle');
+  try{if(localStorage.getItem('jinxin_site_lang')==='zh')document.documentElement.classList.add('lang-zh');}catch(e){}
+  function update(){
+    var zh=document.documentElement.classList.contains('lang-zh');
+    document.documentElement.lang=zh?'zh-CN':'en';
+    btn.textContent=zh?'EN':'中文';
+    applyPub();
+  }
+  btn.addEventListener('click',function(){
+    document.documentElement.classList.toggle('lang-zh');
+    try{localStorage.setItem('jinxin_site_lang',document.documentElement.classList.contains('lang-zh')?'zh':'en');}catch(e){}
+    update();
+  });
+  update();
+  // When arriving from a paper page (#PUB-XX), clear any filter and scroll to that paper
+  function jumpToPub(){
+    var m=/^#PUB-(\d+)$/.exec(location.hash);
+    if(!m)return;
+    var target=document.getElementById('PUB-'+m[1]);
+    if(!target)return;
+    if(f){f.value='';f.dispatchEvent(new Event('input'));}
+    setTimeout(function(){target.scrollIntoView({behavior:'smooth',block:'start'});},60);
+  }
+  window.addEventListener('hashchange',jumpToPub);
+  jumpToPub();
+})();
+</script>
 </body>
 </html>
