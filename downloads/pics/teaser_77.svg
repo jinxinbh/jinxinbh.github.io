@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="Sun-Sky Model Estimation from Outdoor Images">
+  <defs>
+    <linearGradient id="bg77" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a2222"/><stop offset="0.55" stop-color="#3c2e2e"/><stop offset="1" stop-color="#533d3d"/></linearGradient>
+    <linearGradient id="ac77" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffc9b8" stop-opacity="0.12"/><stop offset="0.5" stop-color="#ffc9b8" stop-opacity="0.9"/><stop offset="1" stop-color="#ffc9b8" stop-opacity="0.12"/></linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg77)"/>
+  <g opacity="0.2" stroke="#ffc9b8" stroke-width="1.2" fill="none">
+    <circle cx="1040" cy="160" r="120"/><circle cx="1040" cy="160" r="200"/><circle cx="1040" cy="160" r="280"/>
+    <line x1="0" y1="120" x2="1200" y2="120"/><line x1="0" y1="680" x2="1200" y2="680"/>
+  </g>
+  <rect x="80" y="78" width="150" height="40" rx="20" fill="none" stroke="#ffc9b8" stroke-width="2"/>
+  <text x="155" y="105" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#ffc9b8">AIHC · 2020</text>
+  <text x="80" y="301" font-family="Georgia,'Times New Roman',serif" font-size="46" font-weight="700" fill="#ffffff">Sun-Sky Model Estimation from</text><text x="80" y="359" font-family="Georgia,'Times New Roman',serif" font-size="46" font-weight="700" fill="#ffffff">Outdoor Images</text>
+  <rect x="80" y="610" width="220" height="8" rx="4" fill="url(#ac77)"/>
+  <text x="80" y="666" font-family="Helvetica,Arial,sans-serif" font-size="26" fill="#e6f4f2" opacity="0.9">AIHC · 2020 · SCI</text>
+  <text x="80" y="712" font-family="Helvetica,Arial,sans-serif" font-size="22" fill="#cfe9e5" opacity="0.78">Xin Jin, Pengyue Deng, Xinxin Li, Kejun Zhang, Xiaodong Li, Quan Zhou, Shujiang Xie, Xi Fang</text>
+</svg>

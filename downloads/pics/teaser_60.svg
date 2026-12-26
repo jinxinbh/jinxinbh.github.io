@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="Language Guidance Generation Using Aesthetic Attribute Comparison for Human Photography and AIGC">
+  <defs>
+    <linearGradient id="bg60" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0e2a2a"/><stop offset="0.55" stop-color="#123b3a"/><stop offset="1" stop-color="#1d4f4b"/></linearGradient>
+    <linearGradient id="ac60" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7fe3d2" stop-opacity="0.12"/><stop offset="0.5" stop-color="#7fe3d2" stop-opacity="0.9"/><stop offset="1" stop-color="#7fe3d2" stop-opacity="0.12"/></linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg60)"/>
+  <g opacity="0.2" stroke="#7fe3d2" stroke-width="1.2" fill="none">
+    <circle cx="1040" cy="160" r="120"/><circle cx="1040" cy="160" r="200"/><circle cx="1040" cy="160" r="280"/>
+    <line x1="0" y1="120" x2="1200" y2="120"/><line x1="0" y1="680" x2="1200" y2="680"/>
+  </g>
+  <rect x="80" y="78" width="150" height="40" rx="20" fill="none" stroke="#7fe3d2" stroke-width="2"/>
+  <text x="155" y="105" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#7fe3d2">ACM MM · 2023</text>
+  <text x="80" y="257" font-family="Georgia,'Times New Roman',serif" font-size="39" font-weight="700" fill="#ffffff">Language Guidance Generation</text><text x="80" y="306" font-family="Georgia,'Times New Roman',serif" font-size="39" font-weight="700" fill="#ffffff">Using Aesthetic Attribute</text><text x="80" y="355" font-family="Georgia,'Times New Roman',serif" font-size="39" font-weight="700" fill="#ffffff">Comparison for Human</text><text x="80" y="404" font-family="Georgia,'Times New Roman',serif" font-size="39" font-weight="700" fill="#ffffff">Photography and AIGC</text>
+  <rect x="80" y="610" width="220" height="8" rx="4" fill="url(#ac60)"/>
+  <text x="80" y="666" font-family="Helvetica,Arial,sans-serif" font-size="26" fill="#e6f4f2" opacity="0.9">ACM MM · 2023 · McGE</text>
+  <text x="80" y="712" font-family="Helvetica,Arial,sans-serif" font-size="22" fill="#cfe9e5" opacity="0.78">Xin Jin, Qianqian Qiao, Qiang Deng, Chaoen Xiao, Heng Huang, Hao Lou</text>
+</svg>

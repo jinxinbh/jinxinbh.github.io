@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="MusicAOG: An Energy-Based Model for Learning and Sampling a Hierarchical Representation of Symbolic Music">
+  <defs>
+    <linearGradient id="bg66" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0e2a2a"/><stop offset="0.55" stop-color="#123b3a"/><stop offset="1" stop-color="#1d4f4b"/></linearGradient>
+    <linearGradient id="ac66" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7fe3d2" stop-opacity="0.12"/><stop offset="0.5" stop-color="#7fe3d2" stop-opacity="0.9"/><stop offset="1" stop-color="#7fe3d2" stop-opacity="0.12"/></linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg66)"/>
+  <g opacity="0.2" stroke="#7fe3d2" stroke-width="1.2" fill="none">
+    <circle cx="1040" cy="160" r="120"/><circle cx="1040" cy="160" r="200"/><circle cx="1040" cy="160" r="280"/>
+    <line x1="0" y1="120" x2="1200" y2="120"/><line x1="0" y1="680" x2="1200" y2="680"/>
+  </g>
+  <rect x="80" y="78" width="150" height="40" rx="20" fill="none" stroke="#7fe3d2" stroke-width="2"/>
+  <text x="155" y="105" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#7fe3d2">TCSS · 2025</text>
+  <text x="80" y="233" font-family="Georgia,'Times New Roman',serif" font-size="39" font-weight="700" fill="#ffffff">MusicAOG: An Energy-Based</text><text x="80" y="282" font-family="Georgia,'Times New Roman',serif" font-size="39" font-weight="700" fill="#ffffff">Model for Learning and</text><text x="80" y="331" font-family="Georgia,'Times New Roman',serif" font-size="39" font-weight="700" fill="#ffffff">Sampling a Hierarchical</text><text x="80" y="380" font-family="Georgia,'Times New Roman',serif" font-size="39" font-weight="700" fill="#ffffff">Representation of Symbolic</text><text x="80" y="428" font-family="Georgia,'Times New Roman',serif" font-size="39" font-weight="700" fill="#ffffff">Music</text>
+  <rect x="80" y="610" width="220" height="8" rx="4" fill="url(#ac66)"/>
+  <text x="80" y="666" font-family="Helvetica,Arial,sans-serif" font-size="26" fill="#e6f4f2" opacity="0.9">TCSS · 2025 · SCI</text>
+  <text x="80" y="712" font-family="Helvetica,Arial,sans-serif" font-size="22" fill="#cfe9e5" opacity="0.78">Yikai Qian, Tianle Wang, Jishang Chen, Peiyang Yu, Duo Xu, Xin Jin, Feng Yu, Song-Chun Zhu</text>
+</svg>
