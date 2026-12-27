@@ -1453,5 +1453,16 @@ if(f) f.addEventListener('input',function(){var q=this.value.toLowerCase().trim(
   document.head.appendChild(s);
 })();
 </script>
+<!-- 51.la site analytics (detailed stats: referrers, visitor regions, China/world maps) -->
+<script charset="UTF-8" id="LA_COLLECT" src="https://sdk.51.la/js-sdk-pro.min.js" async></script>
+<script>
+(function(){
+  var tries=0;
+  (function waitLA(){
+    if(window.LA&&typeof window.LA.init==='function'){window.LA.init({id:"3SGU9uMjsYQjSqIY",ck:"3SGU9uMjsYQjSqIY"});}
+    else if(++tries<100){setTimeout(waitLA,80);}
+  })();
+})();
+</script>
 </body>
 </html>
