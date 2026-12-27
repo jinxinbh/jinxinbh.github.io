@@ -183,10 +183,16 @@
     body{background:#fff;}
     section,.hero,.toc{box-shadow:none;break-inside:avoid-page;}
   }
+
+  .langbar{display:flex;justify-content:flex-end;align-items:center;gap:8px;margin:0 0 12px;font-size:12.5px;color:var(--muted);}
+  .langbar a{display:inline-block;padding:4px 12px;border:1px solid var(--line-strong);border-radius:999px;text-decoration:none;color:var(--ink-2);background:#fffdf8;line-height:1.5;}
+  .langbar a:hover{border-color:var(--accent);color:var(--accent);}
+  .langbar a.cur{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:600;}
 </style>
 </head>
 <body>
 <div class="page">
+  <div class="langbar"><a class="cur" href="2026-12-computational-aesthetics-report.html">中文版</a><a href="2026-12-computational-aesthetics-report-en.html">English</a></div>
 
   <header class="hero">
     <p class="kicker">Research Briefing · 2026.12</p>
