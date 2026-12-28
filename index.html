@@ -71,6 +71,26 @@ section{border-top:1px solid var(--line);padding:28px 0 4px;margin-top:6px}
 .survey-list .s-meta{font-size:13px;color:#444;line-height:1.65}
 .survey-list .s-links{font-size:12.5px;margin-top:5px}
 .survey-list .s-links a{margin-right:10px}
+/* ---- video lectures ---- */
+.lec-intro{font-size:13.5px;color:#444;text-align:left;margin:0 0 16px}
+.video-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 24px}
+.video-card{border:1px solid var(--line);border-radius:6px;overflow:hidden;background:#fff;display:flex;flex-direction:column;transition:box-shadow .18s,border-color .18s}
+.video-card:hover{border-color:#cfd8e3;box-shadow:0 6px 22px rgba(20,30,45,.07)}
+.video-thumb{position:relative;display:block;width:100%;padding:0;border:0;background:#111;cursor:pointer;aspect-ratio:16/9;overflow:hidden}
+.video-thumb img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .25s,opacity .2s}
+.video-card:hover .video-thumb img{transform:scale(1.02)}
+.video-thumb:hover img{opacity:.86}
+.video-thumb iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
+.play-badge{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:56px;height:56px;border-radius:50%;background:rgba(20,24,32,.72);color:#fff;font-size:20px;line-height:56px;text-align:center;padding-left:3px;box-shadow:0 3px 14px rgba(0,0,0,.28);transition:background .18s,transform .18s}
+.video-thumb:hover .play-badge{background:var(--link);transform:translate(-50%,-50%) scale(1.06)}
+.video-dur{position:absolute;right:10px;bottom:10px;background:rgba(12,15,20,.78);color:#fff;font-size:11.5px;font-weight:600;padding:2px 7px;border-radius:3px;font-variant-numeric:tabular-nums;letter-spacing:.02em}
+.video-info{padding:13px 16px 15px;flex:1;display:flex;flex-direction:column;text-align:left}
+.video-title{font-weight:700;font-size:15px;line-height:1.45;margin:0 0 4px;color:var(--ink)}
+.video-meta{font-size:12px;color:var(--muted);margin:0 0 6px}
+.video-desc{font-size:12.5px;color:#444;line-height:1.6;margin:0 0 8px}
+.video-links{font-size:12.5px;margin-top:auto}
+.video-links a{margin-right:12px}
+@media(max-width:740px){.video-grid{grid-template-columns:1fr}}
 details.bio-en{margin-top:14px;border-top:1px dashed var(--line);padding-top:10px}
 details.bio-en summary{cursor:pointer;color:var(--link);font-weight:600;font-size:13px;user-select:none}
 details.bio-en[open] summary{margin-bottom:8px}
@@ -121,7 +141,7 @@ html.lang-zh .en{display:none!important}
 <body>
 <nav class="navbar" role="navigation"><div class="inner">
 <button class="lang-toggle" id="langToggle" type="button" title="Switch Language / 切换语言">中文</button>
-<a href="#HOME" class="active"><span class="en">Home</span><span class="zh">首页</span></a><a href="#SURVEYS" class=""><span class="en">Surveys</span><span class="zh">计算美学综述</span></a><a href="#EDUCATION" class=""><span class="en">Education</span><span class="zh">教育经历</span></a><a href="#PUBLICATIONS" class=""><span class="en">Publications</span><span class="zh">论文</span></a><a href="#TALKS" class=""><span class="en">Invited Talks</span><span class="zh">特邀报告</span></a><a href="#HONORS" class=""><span class="en">Honors &amp; Awards</span><span class="zh">荣誉与奖励</span></a><a href="#STANDARDS" class=""><span class="en">Standards</span><span class="zh">标准</span></a><a href="#MEMBERSHIPS" class=""><span class="en">Memberships</span><span class="zh">学术任职</span></a><a href="#CONTACT" class=""><span class="en">Contact</span><span class="zh">联系方式</span></a>
+<a href="#HOME" class="active"><span class="en">Home</span><span class="zh">首页</span></a><a href="#SURVEYS" class=""><span class="en">Surveys</span><span class="zh">计算美学综述</span></a><a href="#LECTURES" class=""><span class="en">Lectures</span><span class="zh">金老师讲计算美学</span></a><a href="#EDUCATION" class=""><span class="en">Education</span><span class="zh">教育经历</span></a><a href="#PUBLICATIONS" class=""><span class="en">Publications</span><span class="zh">论文</span></a><a href="#TALKS" class=""><span class="en">Invited Talks</span><span class="zh">特邀报告</span></a><a href="#HONORS" class=""><span class="en">Honors &amp; Awards</span><span class="zh">荣誉与奖励</span></a><a href="#STANDARDS" class=""><span class="en">Standards</span><span class="zh">标准</span></a><a href="#MEMBERSHIPS" class=""><span class="en">Memberships</span><span class="zh">学术任职</span></a><a href="#CONTACT" class=""><span class="en">Contact</span><span class="zh">联系方式</span></a>
 </div></nav>
 <div class="wrap" id="HOME">
   <section class="hero"><div class="name">Xin Jin<span class="cn-name">（金鑫，北京电子科技学院）</span></div></section>
@@ -191,6 +211,51 @@ html.lang-zh .en{display:none!important}
 <div class="s-links"><a href="https://zh.wikipedia.org/wiki/%E8%AE%A1%E7%AE%97%E7%BE%8E%E5%AD%A6" target="_blank" rel="noopener"><span class="en">[Open Entry]</span><span class="zh">[打开词条]</span></a></div>
 </li>
 </ul>
+</div>
+</section>
+
+<section id="LECTURES">
+<h2><span class="en">Prof. Jin on Computational Aesthetics</span><span class="zh">金老师讲计算美学</span></h2>
+<div class="sec-body">
+<p class="lec-intro"><span class="en">Course recordings from the Bilibili channel <a href="https://space.bilibili.com/628826586" target="_blank" rel="noopener">"Jin Laoshi on Computational Aesthetics"</a> and the CSIG Cloud Lecture. Click a thumbnail to play here, or open the video on Bilibili.</span><span class="zh">哔哩哔哩<a href="https://space.bilibili.com/628826586" target="_blank" rel="noopener">「金老师讲计算美学」</a>课程录像与 CSIG 云讲堂公开报告。点击封面可在本页播放，也可前往 B 站观看。</span></p>
+<div class="video-grid">
+<article class="video-card">
+<button type="button" class="video-thumb" data-bvid="BV1ppagzcEPz" aria-label="Play video"><img src="downloads/pics/video-BV1ppagzcEPz.jpg" alt="金老师讲计算美学2025年春季"><span class="play-badge">&#9654;</span><span class="video-dur">1:39:00</span></button>
+<div class="video-info">
+<div class="video-title"><span class="en">Prof. Jin on Computational Aesthetics — Spring 2025</span><span class="zh">金老师讲计算美学 2025 年春季</span></div>
+<div class="video-meta"><span class="en">Bilibili "金老师讲计算美学" · 2025.09.03 · 99 min</span><span class="zh">哔哩哔哩「金老师讲计算美学」 · 2025.09.03 · 99 分钟</span></div>
+<p class="video-desc"><span class="en">Course recording from "Science and Art": concepts, research scope, and the task framework of computational aesthetics.</span><span class="zh">《科学与艺术》课程录像：介绍计算美学的概念、研究范畴与任务体系。</span></p>
+<div class="video-links"><a href="https://www.bilibili.com/video/BV1ppagzcEPz/" target="_blank" rel="noopener"><span class="en">[Watch on Bilibili]</span><span class="zh">[在 B 站观看]</span></a></div>
+</div>
+</article>
+<article class="video-card">
+<button type="button" class="video-thumb" data-bvid="BV1Szai6PEgg" aria-label="Play video"><img src="downloads/pics/video-BV1Szai6PEgg.jpg" alt="金老师讲计算美学2026年春季(上)"><span class="play-badge">&#9654;</span><span class="video-dur">1:38:01</span></button>
+<div class="video-info">
+<div class="video-title"><span class="en">Prof. Jin on Computational Aesthetics — Spring 2026, Part 1</span><span class="zh">金老师讲计算美学 2026 年春季（上）</span></div>
+<div class="video-meta"><span class="en">Bilibili "金老师讲计算美学" · 2026.09.28 · 98 min</span><span class="zh">哔哩哔哩「金老师讲计算美学」 · 2026.09.28 · 98 分钟</span></div>
+<p class="video-desc"><span class="en">Course recording, Part 1: computational aesthetics and AI art — definitions, development, and aesthetic perception, understanding, and generation.</span><span class="zh">《科学与艺术》课程录像（上）：计算美学与人工智能艺术，涵盖定义、发展脉络与审美感知、理解、生成。</span></p>
+<div class="video-links"><a href="https://www.bilibili.com/video/BV1Szai6PEgg/" target="_blank" rel="noopener"><span class="en">[Watch on Bilibili]</span><span class="zh">[在 B 站观看]</span></a></div>
+</div>
+</article>
+<article class="video-card">
+<button type="button" class="video-thumb" data-bvid="BV1Sqai6vEdU" aria-label="Play video"><img src="downloads/pics/video-BV1Sqai6vEdU.jpg" alt="金老师讲计算美学2026年春季(下)"><span class="play-badge">&#9654;</span><span class="video-dur">1:35:56</span></button>
+<div class="video-info">
+<div class="video-title"><span class="en">Prof. Jin on Computational Aesthetics — Spring 2026, Part 2</span><span class="zh">金老师讲计算美学 2026 年春季（下）</span></div>
+<div class="video-meta"><span class="en">Bilibili "金老师讲计算美学" · 2026.09.28 · 96 min</span><span class="zh">哔哩哔哩「金老师讲计算美学」 · 2026.09.28 · 96 分钟</span></div>
+<p class="video-desc"><span class="en">Course recording, Part 2: aesthetic evaluation and applications across photography, painting, video, and music.</span><span class="zh">《科学与艺术》课程录像（下）：摄影、绘画、视频与音乐等艺术形式的美学评价与应用。</span></p>
+<div class="video-links"><a href="https://www.bilibili.com/video/BV1Sqai6vEdU/" target="_blank" rel="noopener"><span class="en">[Watch on Bilibili]</span><span class="zh">[在 B 站观看]</span></a></div>
+</div>
+</article>
+<article class="video-card">
+<button type="button" class="video-thumb" data-bvid="BV1ku4tzNE4F" aria-label="Play video"><img src="downloads/pics/video-BV1ku4tzNE4F.jpg" alt="CSIG云讲堂：计算美学"><span class="play-badge">&#9654;</span><span class="video-dur">56:43</span></button>
+<div class="video-info">
+<div class="video-title"><span class="en">CSIG Cloud Lecture: Computational Aesthetics (Replay)</span><span class="zh">CSIG 云讲堂：计算美学（直播回放）</span></div>
+<div class="video-meta"><span class="en">China Society of Image and Graphics · No. 106 · 2025.10.14 · 57 min</span><span class="zh">中国图象图形学学会 · 第 106 期 · 2025.10.14 · 57 分钟</span></div>
+<p class="video-desc"><span class="en">Recorded online talk "Computational Aesthetics" for the CSIG Cloud Lecture series.</span><span class="zh">中国图象图形学学会（CSIG）云讲堂第 106 期「计算美学」特邀报告直播回放。</span></p>
+<div class="video-links"><a href="https://www.bilibili.com/video/BV1ku4tzNE4F/" target="_blank" rel="noopener"><span class="en">[Watch on Bilibili]</span><span class="zh">[在 B 站观看]</span></a><a href="https://www.csig.org.cn/46/202510/52899.html" target="_blank" rel="noopener"><span class="en">[CSIG announcement]</span><span class="zh">[学会预告]</span></a></div>
+</div>
+</article>
+</div>
 </div>
 </section>
 
@@ -1319,6 +1384,19 @@ document.querySelectorAll('.navbar a').forEach(a=>a.addEventListener('click',()=
 }));
 var f=document.getElementById('pubFilter'),items=document.querySelectorAll('.pub-item');
 if(f) f.addEventListener('input',function(){var q=this.value.toLowerCase().trim();items.forEach(function(li){li.style.display=(!q||li.textContent.toLowerCase().indexOf(q)>=0)?'flex':'none'})});
+document.querySelectorAll('.video-thumb[data-bvid]').forEach(function(btn){
+  btn.addEventListener('click',function(){
+    if(btn.querySelector('iframe'))return;
+    var bvid=btn.getAttribute('data-bvid');
+    btn.innerHTML='';
+    var f=document.createElement('iframe');
+    f.src='https://player.bilibili.com/player.html?bvid='+encodeURIComponent(bvid)+'&page=1&high_quality=1&danmaku=0&autoplay=1';
+    f.title='Bilibili '+bvid;
+    f.setAttribute('allow','fullscreen; autoplay; encrypted-media; picture-in-picture');
+    f.setAttribute('allowfullscreen','');
+    btn.appendChild(f);
+  });
+});
 </script>
 
 <script>
