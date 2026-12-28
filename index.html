@@ -1376,7 +1376,7 @@ html.lang-zh .en{display:none!important}
       <a class="stat-item stat-link" id="detailStats" href="https://v6.51.la/s/nPq5EXMJoOKgqNO" target="_blank" rel="noopener" title="51.la visitor statistics: referrers, regions, China / world map"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20v-7"/><path d="M10 20V4"/><path d="M16 20v-10"/><path d="M2 20h20"/></svg><span class="en">Detailed Stats</span><span class="zh">详细统计</span><span class="stat-arrow" aria-hidden="true">→</span></a>
       <span class="stat-since"><span class="en">(counted since Dec 26, 2026)</span><span class="zh">（自 2026-12-26 起统计）</span></span>
     </div>
-    <div>Update : December 23 2026 by Xin Jin &nbsp;·&nbsp; Style preview (revised 2026-12-23; all links and resource paths preserved)</div>
+    <div class="last-updated"><span class="en">Last Update : <span id="lastUpdatedEn">December 28 2026</span> by Xin Jin</span><span class="zh">最后更新：<span id="lastUpdatedZh">2026-12-28</span> · 金鑫</span></div>
   </footer>
 </div>
 <script>
@@ -1517,12 +1517,12 @@ document.querySelectorAll('.video-thumb[data-bvid]').forEach(function(btn){
 </script>
 <script>
 (function(){
-  var pvEl=document.getElementById('sitePv'),uvEl=document.getElementById('siteUv'),box=document.getElementById('siteStats');
+  var pvEl=document.getElementById('sitePv'),uvEl=document.getElementById('siteUv');
   if(!pvEl||!uvEl)return;
   var s=document.createElement('script'),done=false,timer;
   var cb='BusuanziCallback_'+Math.floor(Math.random()*1e9);
   function cleanup(){try{delete window[cb];}catch(e){window[cb]=undefined;}if(s.parentNode)s.parentNode.removeChild(s);clearTimeout(timer);}
-  function fail(){if(done)return;cleanup();if(box)box.style.display='none';}
+  function fail(){if(done)return;cleanup();/* keep the stats row visible with "--" and the 51.la link */}
   window[cb]=function(data){
     done=true;
     if(data&&data.site_pv!==undefined){
@@ -1532,10 +1532,23 @@ document.querySelectorAll('.video-thumb[data-bvid]').forEach(function(btn){
     cleanup();
   };
   s.async=true;
+  s.referrerPolicy='origin';
   s.src='https://busuanzi.ibruce.info/busuanzi?jsonpCallback='+cb;
   s.onerror=fail;
-  timer=setTimeout(fail,10000);
+  timer=setTimeout(fail,15000);
   document.head.appendChild(s);
+})();
+</script>
+<script>
+(function(){
+  var d=new Date(document.lastModified);
+  if(isNaN(d.getTime()))return;
+  var months=['January','February','March','April','May','June','July','August','September','October','November','December'];
+  var en=months[d.getMonth()]+' '+d.getDate()+' '+d.getFullYear();
+  var zh=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+  var e=document.getElementById('lastUpdatedEn'),z=document.getElementById('lastUpdatedZh');
+  if(e)e.textContent=en;
+  if(z)z.textContent=zh;
 })();
 </script>
 <!-- 51.la site analytics (detailed stats: referrers, visitor regions, China/world maps) -->
