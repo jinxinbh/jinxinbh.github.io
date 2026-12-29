@@ -1374,7 +1374,7 @@ html.lang-zh .en{display:none!important}
       <span class="stat-item"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1.5 12S5.5 5.5 12 5.5 22.5 12 22.5 12 18.5 18.5 12 18.5 1.5 12 1.5 12Z"/><circle cx="12" cy="12" r="3"/></svg><span class="en">Total Visits:</span><span class="zh">总访问量：</span><strong id="sitePv">--</strong></span>
       <span class="stat-item"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c0-3.6 3.1-6 7-6s7 2.4 7 6"/></svg><span class="en">Unique Visitors:</span><span class="zh">独立访客：</span><strong id="siteUv">--</strong></span>
       <a class="stat-item stat-link" id="detailStats" href="https://v6.51.la/s/nPq5EXMJoOKgqNO" target="_blank" rel="noopener" title="51.la visitor statistics: referrers, regions, China / world map"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20v-7"/><path d="M10 20V4"/><path d="M16 20v-10"/><path d="M2 20h20"/></svg><span class="en">Detailed Stats</span><span class="zh">详细统计</span><span class="stat-arrow" aria-hidden="true">→</span></a>
-      <span class="stat-since"><span class="en">(counted since Dec 26, 2026)</span><span class="zh">（自 2026-12-26 起统计）</span></span>
+      <span class="stat-since"><span class="en">(counted since Dec 29, 2026)</span><span class="zh">（自 2026-12-29 起统计）</span></span>
     </div>
     <div class="last-updated"><span class="en">Last Update : <span id="lastUpdatedEn">December 28 2026</span> by Xin Jin</span><span class="zh">最后更新：<span id="lastUpdatedZh">2026-12-28</span> · 金鑫</span></div>
   </footer>
@@ -1516,27 +1516,42 @@ document.querySelectorAll('.video-thumb[data-bvid]').forEach(function(btn){
 })();
 </script>
 <script>
+/* Site visit counts via Vercount (busuanzi.ibruce.info backend returned 502).
+   Uses an annual per-host cookie for UV and localStorage as an offline fallback. */
 (function(){
   var pvEl=document.getElementById('sitePv'),uvEl=document.getElementById('siteUv');
   if(!pvEl||!uvEl)return;
-  var s=document.createElement('script'),done=false,timer;
-  var cb='BusuanziCallback_'+Math.floor(Math.random()*1e9);
-  function cleanup(){try{delete window[cb];}catch(e){window[cb]=undefined;}if(s.parentNode)s.parentNode.removeChild(s);clearTimeout(timer);}
-  function fail(){if(done)return;cleanup();/* keep the stats row visible with "--" and the 51.la link */}
-  window[cb]=function(data){
-    done=true;
-    if(data&&data.site_pv!==undefined){
-      pvEl.textContent=Number(data.site_pv).toLocaleString('en-US');
-      if(data.site_uv!==undefined)uvEl.textContent=Number(data.site_uv).toLocaleString('en-US');
-    }
-    cleanup();
-  };
-  s.async=true;
-  s.referrerPolicy='origin';
-  s.src='https://busuanzi.ibruce.info/busuanzi?jsonpCallback='+cb;
-  s.onerror=fail;
-  timer=setTimeout(fail,15000);
-  document.head.appendChild(s);
+  var host=(window.location.host||'unknown-host').replace(/[^a-zA-Z0-9_-]/g,'_');
+  var cookieName='vercount_uv_'+host, cacheKey='vercountCountData', isNewUv=true;
+  try{
+    var has=document.cookie.split('; ').some(function(c){return c.indexOf(cookieName+'=')===0;});
+    isNewUv=!has;
+    if(isNewUv)document.cookie=cookieName+'=1; path=/; max-age=31536000; samesite=lax';
+  }catch(e){}
+  function show(d){
+    if(!d||d.site_pv===undefined)return false;
+    pvEl.textContent=Number(d.site_pv).toLocaleString('en-US');
+    if(d.site_uv!==undefined)uvEl.textContent=Number(d.site_uv).toLocaleString('en-US');
+    return true;
+  }
+  var ctl=new AbortController();
+  var timer=setTimeout(function(){ctl.abort();},8000);
+  fetch('https://events.vercount.one/api/v2/log',{
+    method:'POST',
+    headers:{'Content-Type':'application/json'},
+    body:JSON.stringify({url:window.location.href,isNewUv:isNewUv}),
+    signal:ctl.signal
+  }).then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json();})
+    .then(function(res){
+      clearTimeout(timer);
+      var d=res&&(res.data||res);
+      if(show(d)){try{localStorage.setItem(cacheKey,JSON.stringify(d));}catch(e){}}
+    })
+    .catch(function(){
+      clearTimeout(timer);
+      /* keep the stats row visible with the last cached counts or "--" and the 51.la link */
+      try{var cached=JSON.parse(localStorage.getItem(cacheKey)||'null');show(cached);}catch(e){}
+    });
 })();
 </script>
 <script>
